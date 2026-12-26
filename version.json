@@ -1,12 +1,12 @@
 {
   "app": "Smart Radio",
-  "version": "1.0.5",
-  "versionCode": 7,
-  "channels": 834,
+  "version": "1.0.6",
+  "versionCode": 8,
+  "channels": 1435,
   "pakistanChannels": 162,
-  "indiaChannels": 672,
+  "indiaChannels": 1273,
   "developer": "All Technology Update",
   "downloadUrl": "https://raw.githubusercontent.com/nomanshihzada-lang/Smart-Radio/main/SmartRadio.apk.b64",
   "b64Url": "https://raw.githubusercontent.com/nomanshihzada-lang/Smart-Radio/main/SmartRadio.apk.b64",
-  "notes": "India channels added: 672 curated working channels divided by city. Select India from Select country. Pakistan: 162 channels, more Pakistan search later. Other countries Coming Soon. What's New note added in navigation drawer."
+  "notes": "All India channels added: 1273 channels divided by city. Select India from Select country, then choose a city. Pakistan: 162 channels. Total: 1435 channels. Other countries Coming Soon."
 }
