@@ -1,0 +1,162 @@
+Saut-ul-Quran|Islamabad|https://whmsonic.radio.gov.pk:7002/stream?type=http&nocache=12
+Planet FM 87.6|Islamabad|https://whmsonic.radio.gov.pk:7042/stream?type=http&nocache=12
+Radio Pakistan Islamabad Station|Islamabad|https://whmsonic.radio.gov.pk:7003/stream?type=http&nocache=12
+NCAC News and Current Affairs|Islamabad|https://whmsonic.radio.gov.pk:7004/stream?type=http&nocache=12
+World Service|Islamabad|https://whmsonic.radio.gov.pk:7005/stream?type=http&nocache=12
+External Service|Islamabad|https://whmsonic.radio.gov.pk:7006/stream?type=http&nocache=12
+FM 94 Sports and Health|Islamabad|https://whmsonic.radio.gov.pk:7007/stream?type=http&nocache=12
+FM 101 Islamabad|Islamabad|https://whmsonic.radio.gov.pk:7008/stream?type=http&nocache=12
+FM 101 Bahawalpur|Bahawalpur|https://whmsonic.radio.gov.pk:8020/relay?type=http&nocache=9
+FM 101 Faisalabad|Faisalabad|https://whmsonic.radio.gov.pk:8024/relay?type=http&nocache=9
+FM 101 Lahore|Lahore|https://whmsonic.radio.gov.pk:7000/101lahore
+FM 101 Multan|Multan|https://whmsonic.radio.gov.pk:8032/stream?type=http&nocache=12
+FM 101 Sialkot|Sialkot|https://whmsonic.radio.gov.pk:8038/relay?type=http&nocache=9
+FM 101 Sargodha|Sargodha|https://whmsonic.radio.gov.pk:8040/relay?type=http&nocache=9
+FM 101 Hyderabad|Hyderabad|https://whmsonic.radio.gov.pk:8044/stream?type=http&nocache=12
+FM 101 Karachi|Karachi|https://whmsonic.radio.gov.pk:8048/stream?type=http&nocache=12
+FM 101 Larkana|Larkana|https://whmsonic.radio.gov.pk:8050/stream?type=http&nocache=12
+FM 101 Mithi|Mithi|https://whmsonic.radio.gov.pk:8052/stream?type=http&nocache=12
+FM 101 Khairpur|Khairpur|https://whmsonic.radio.gov.pk:8054/stream?type=http&nocache=12
+FM 101 Quetta|Quetta|https://whmsonic.radio.gov.pk:8058/stream?type=http&nocache=12
+FM 101 Peshawar|Peshawar|https://whmsonic.radio.gov.pk:8070/relay?type=http&nocache=9
+FM 101 Abbottabad|Abbottabad|https://whmsonic.radio.gov.pk:8064/relay?type=http&nocache=9
+FM 101 Mirpur|Mirpur|https://whmsonic.radio.gov.pk:8078/relay?type=http&nocache=9
+FM 93 Faisalabad|Faisalabad|https://whmsonic.radio.gov.pk:8022/relay?type=http&nocache=9
+FM 93 Lahore|Lahore|https://whmsonic.radio.gov.pk:8088/stream?type=http&nocache=4
+FM 93 Mianwali|Mianwali|https://whmsonic.radio.gov.pk:8028/relay?type=http&nocache=9
+FM 93 Multan|Multan|https://whmsonic.radio.gov.pk:7014/stream?type=http&nocache=12
+FM 93 Rawalpindi|Rawalpindi|https://whmsonic.radio.gov.pk:8036/relay?type=http&nocache=9
+FM 93 Karachi|Karachi|https://whmsonic.radio.gov.pk:7022/stream?type=http&nocache=12
+FM 93 Chitral|Chitral|https://whmsonic.radio.gov.pk:8066/relay?type=http&nocache=9
+MW Bahawalpur|Bahawalpur|https://whmsonic.radio.gov.pk:8092/relay?type=http&nocache=9
+Lahore MW|Lahore|https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9
+Multan MW|Multan|https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12
+Hyderabad MW 1008KHz|Hyderabad|https://whmsonic.radio.gov.pk:8042/stream?type=http&nocache=12
+Quetta MW|Quetta|https://whmsonic.radio.gov.pk:8060/relay?type=http&nocache=9
+Khuzdar MW 567|Khuzdar|https://whmsonic.radio.gov.pk:8062/stream?type=http&nocache=12
+Peshawar MW|Peshawar|https://whmsonic.radio.gov.pk:8072/relay?type=http&nocache=9
+AK Radio Mirpur|Mirpur|https://whmsonic.radio.gov.pk:8074/relay?type=http&nocache=9
+AK Radio Tarakhel|Tarakhel|https://whmsonic.radio.gov.pk:8076/relay?type=http&nocache=9
+Azad Kashmir Radio Mirpur|Mirpur|https://whmsonic.radio.gov.pk:8074?type=http&nocache=9
+Gilgit MW 1512Khz|Gilgit|https://whmsonic.radio.gov.pk:8082/relay?type=http&nocache=9
+AAN FM 91.6 Khanewal|Khanewal|http://fusion.shoutca.st:8266/stream
+Aman FM 88.4 Karak|Karak|https://server.mediacast4u.stream:8062/stream
+Apna Karachi FM 107 107.0 FM|Karachi|https://red-sound-c124.thepartnerswork2.workers.dev/
+Awam FM 94 Khushab|Khushab|https://server.mediacast4u.stream:8044/stream
+Awam FM 94 Khushab (Feed 2)|Khushab|https://server.mediacast4u.stream/8010/stream
+BOL FM 88 Chakwal|Chakwal|https://stream.zeno.fm/c65hrxz3llbuv
+City FM 89|Karachi|https://radio.cityfm89.com/stream
+Dabang FM 90.4 Attock|Attock|https://server.mediacast4u.stream:8016/stream
+FM 100 Abbottabad Live Radio|Abbottabad|https://cast4.servcast.net/proxy/fm100islamabad/stream
+FM 100 Hyderabad 100.0 FM|Hyderabad|https://cast4.servcast.net/proxy/karachi/stream
+FM 100 Lahore Pakistan|Lahore|https://cast4.servcast.net/proxy/fm100lhr/stream/1/
+FM 100 Pakistan|Online|http://162.244.80.118:4900/stream.mp3
+FM 100 Pakistan (Feed 2)|Online|http://162.244.80.118:3024/stream.mp3
+Hot FM 105 Hyderabad 105.0 FM|Hyderabad|https://cc.vmakerhost.com/proxy/sc_hyd1?mp=/stream
+Hot FM 105 Karachi|Karachi|https://cc.vmakerhost.com/proxy/sc_khi1?mp=/stream
+Hot FM 105 Karachi (Feed 2)|Karachi|http://172.93.237.106:8000/listen.mp3
+Hot FM 105 Larkana|Larkana|https://cc.vmakerhost.com/proxy/sc_lark?mp=/stream
+Hot FM 105 Quetta 105 FM|Quetta|https://cc.vmakerhost.com/proxy/sc_quta?mp=/stream
+Hot FM 97 Chitral|Chitral|https://cc.vmakerhost.com/proxy/sc_chit?mp=/stream
+Hot FM 98 Jacobabad|Jacobabad|https://cc.vmakerhost.com/proxy/sc_jaco?mp=/stream
+Hot FM 105 Nawabshah|Nawabshah|https://stream.zeno.fm/t961q1d0vp6vv/
+Hum FM 106.2 Islamabad|Islamabad|https://server.mediacast4u.stream/8002/stream
+Jeay FM Sukkur 88.0 FM|Sukkur|https://ssl.rockhost.com/proxy/sukkur?mp=/stream
+Jeay FM 88.8 Larkana|Larkana|https://ssl.rockhost.com/proxy/larkana?mp=/stream
+Jeay FM 90.4 Matli|Matli|https://cc.vmakerhost.com/proxy/jeayfm2?mp=/matli
+Jeay FM 94 Mehrabpur|Mehrabpur|https://cc.vmakerhost.com/proxy/jeayfm?mp=/mehrabpurfm94
+Jeay FM 88 Mirpurkhas|Mirpurkhas|https://ssl.rockhost.com/proxy/mirpurkhas?mp=/stream
+Jeay FM 88 Moro|Moro|https://ssl.rockhost.com/proxy/moro?mp=/stream
+Jeay FM 90.8 Sakrand|Sakrand|https://cc.vmakerhost.com/proxy/jeayfm2?mp=/sakrand
+Karachi FM 96|Karachi|https://cast5.asurahosting.com/proxy/imran/stream
+Mast FM 103 Multan|Multan|https://stream.mastfm103.net/multan
+Mast FM 103 Lahore|Lahore|https://stream.mastfm103.net/lahore
+Mera FM 107.4 Lahore|Lahore|https://samaalhr107-itelservices.radioca.st/stream
+MERA FM 107.4 Bahawalpur|Bahawalpur|https://samaabwp107-itelservices.radioca.st/stream
+MERA FM 107.4 Islamabad 107.4 FM|Islamabad|https://samaaisb107-itelservices.radioca.st/stream
+MERA FM 107.4 Karachi 107.4 FM|Karachi|https://samaakhi107-itelservices.radioca.st/stream
+MERA FM 107.4 Peshawar 107.4 FM|Peshawar|https://samaapew107-itelservices.radioca.st/stream
+MERA FM Sialkot 107.4 FM|Sialkot|https://samaastt107-itelservices.radioca.st/stream
+Radio Awaz 105 FM Gujrat|Gujrat|https://gujratfm105-awazradionetwork.radioca.st/stream
+Radio Awaz 106 FM Gujranwala|Gujranwala|https://gujranwalafm106-awazradionetwork.radioca.st/stream
+Radio Awaz Attock 107.0 FM|Attock|https://attockfm107-awazradionetwork.radioca.st/stream
+Radio Awaz Bahawalpur 105.0 FM|Bahawalpur|https://bwpfm105-awazradionetwork.radioca.st/stream
+Radio Awaz Bhalwal 104.0 FM|Bhalwal|https://bwpfm104-awazradionetwork.radioca.st/stream
+Radio Awaz FM 106 Khanpur|Khanpur|http://khanpurfm106-awazradionetwork.radioca.st:8000/stream
+Radio Awaz Hyderabad 99.4 FM|Hyderabad|https://jamshorofm994-awazradionetwork.radioca.st/stream
+Radio Awaz Karachi 99 FM|Karachi|https://karachifm99-awazradionetwork.radioca.st/stream
+Radio Awaz Pakpattan 107 FM|Pakpattan|http://pakpatanfm107-awazradionetwork.radioca.st:8000/stream
+Radio Awaz Rajanpur 104 FM|Rajanpur|http://rajanpurfm104-awazradionetwork.radioca.st:8000/stream
+Radio Awaz Sadiqabad 105 FM|Sadiqabad|http://sdkfm105-awazradionetwork.radioca.st:8000/stream
+Radio Watan FM 90.8 Takht Bhai|Takht Bhai|https://stream.zeno.fm/whcbgwswqq4vv
+Sachal FM 105.4 Nawabshah|Nawabshah|https://stream.zeno.fm/i6jkjurd9oquv
+Smile FM 88.6 Haripur|Haripur|https://cc.vmakerhost.com/proxy/smile?mp=/live
+Suno Pakistan Balochi 89.4 FM Islamabad|Islamabad|https://stream.zeno.fm/nvvbgyewxksuv
+Suno Pakistan Saraiki 89.4 FM|Islamabad|https://stream.zeno.fm/evbchqja5oetv
+The Hit FM Islamabad|Islamabad|https://stream.rcast.net/69464?thehitfm.mp3
+99 HipHop Station|Online|https://stream.zeno.fm/ytw2qvau0v8uv
+All4Masti|Online|https://stream.zeno.fm/bahhkuge5zhvv
+Ashbel Radio Ash FM Karachi|Karachi|https://ashfm.radioca.st/stream
+DJ Live|Online|https://stream.rcast.net/71089?djlive=type.mp3
+Dostii4ever FM Karachi|Karachi|https://stream.zeno.fm/srioe7d4q8uuv
+FM World Pakistan|Online|https://stream.zeno.fm/tty4gmu30ehvv
+FunCafe Radio|Online|https://radio.fun.cafe/listen/funcafe/stream
+FunCafe Radio (Feed 2)|Online|https://radio.fun.cafe/radio/8800/radio.mp3
+FunChatCorner Radio|Online|https://panel.radiochatcorner.com/listen/funchatcorner/radio.mp3
+Kompis FM|Online|https://eu2.fastcast4u.com/proxy/kompisfm?mp=%2F1
+Kompis FM Radio Listen Live Online Pakistan|Online|https://eu2.fastcast4u.com/proxy/kompisfm?mp=/1
+Liberty Beats Radio Lahore|Lahore|https://cast5.my-control-panel.com/proxy/libertybeats/stream
+Liberty Lo-fi Beats Radio|Online|https://cast5.my-control-panel.com/proxy/libertylofibeats/stream
+Life Style Radio Karachi|Karachi|https://cast6.asurahosting.com/proxy/lifestyleradio/stream
+Love Islam Radio Lahore|Lahore|https://stream.zeno.fm/f9h69cgbu68uv
+Mix Chat Room Online Radio|Online|https://radio.friendchatzone.com/listen/friendchatzone/radio.mp3
+mychatcafe Islamabad|Islamabad|https://stream.zeno.fm/8na18w2mcq8uv
+Pakistani Chat Rooms Radio|Online|https://radio.pakistanichatrooms.com/listen/funcafe/stream
+PakistaniRoom Fm Radio|Online|https://radio.pakistaniroom.com/listen/pakistaniroom/radio.mp3
+Peoples Point FM|Online|https://stream.zeno.fm/roir2zmyiewvv
+Radio Bakwas Karachi|Karachi|https://stream.zeno.fm/9htu0k0vsuquv
+Radio Pak Filmi|Online|https://stream.zeno.fm/qfx17k977f8uv
+Sachal FM 105 Nawabshah (Sport Feed)|Nawabshah|http://167.114.131.90:2758/stream2
+Shopen Anime Radio Station Lahore|Lahore|https://s97.radiolize.com:8040/radio.mp3
+Shopen Pop Studio Lahore|Lahore|https://cast5.my-control-panel.com/proxy/shopen_pop_studio/stream
+Sachal FM 105 Nawabshah (Feed 2)|Nawabshah|http://167.114.131.90:2758/
+Universal Sound Radio|Online|https://cast5.my-control-panel.com/proxy/wrenwest/stream
+Rose FM 90 Mirpur AJK|Mirpur|https://stream.zeno.fm/it0dtirqvaluv
+Radio Dilber FM94 Swabi|Swabi|https://cc.vmakerhost.com/proxy/swabi?mp=/stream
+Radio Awaz FM107 Mandi Bahauddin|Mandi Bahauddin|http://fusion.shoutca.st:8096/stream/
+Radio Awaz FM107 Sheikhupura|Sheikhupura|https://skpfm107-awazradionetwork.radioca.st/stream
+Buzz FM|Online|http://fusion.shoutca.st:8112/stream
+Suno FM Timergara|Timergara|https://stream.zeno.fm/9qqtf5tqwwxuv
+Spice FM107|Online|https://stream.zeno.fm/7h2gbp077f8uv
+Radio Aman 88.4 Tank|Tank|https://server.mediacast4u.stream/8038/stream
+CoastFunk Karachi|Karachi|https://coastfunk.com/listen/live/radio.mp3
+Awaz-e-Haq World Radio|Online|https://ahwr.out.airtime.pro/ahwr_a
+Alkaram Radio|Online|https://listen.radioking.com/radio/778829/stream/846380
+Ethnc Radio|Online|https://listen.radioking.com/radio/955781/stream/1027586
+The Musical Echoes Islamabad|Islamabad|https://usa16.fastcast4u.com/proxy/farrukh?mp=/1
+Love Quran Radio|Online|https://canada1.reliastream.com/proxy/umfarooq?mp=/stream
+Highrise 24/7 Radio Pakistan|Online|http://78.154.103.2:9326/stream
+The Mysticism Podcast / Unknown Realms|Online|https://cast5.my-control-panel.com/proxy/unknownrealms/stream
+Rays Music|Online|https://stream.zeno.fm/wem3ycogu2huv
+All About Music|Online|https://stream.zeno.fm/g9e6s3bkbchvv
+God Stands TV Radio|Online|https://radio.godstands.tv:8443/stream
+Mashaal Radio|Online|https://stream.radiojar.com/x9zb3ycpn3quv
+Ziauddin FM98.2 Karachi|Karachi|http://radio.itelservices.net:8102/stream
+LUMHS FM96.6 Jamshoro|Jamshoro|http://s2.free-shoutcast.com:18200/stream
+Sindh Police FM88.6 Karachi|Karachi|http://sindhpolice-awazradionetwork.radioca.st:8556/stream/
+Benazir Health Radio 90.6 Larkana|Larkana|https://s3.free-shoutcast.com/stream/18100
+FM101.8 Foundation University Islamabad|Islamabad|https://stream.zeno.fm/a5a3qh7tz1zuv
+Radio Kinnaird 97.6 Lahore|Lahore|https://radio.kinnaird.edu.pk/radio/8000/radio.mp3
+Road Safety FM95 Islamabad|Islamabad|http://37.157.242.104:22002/;
+Radio Dilber FM93 Charsadda|Charsadda|http://cc.vmakerhost.com:8040/stream
+Radio Awaz FM105.4 Okara|Okara|https://okarafm1054-awazradionetwork.radioca.st/stream
+Jazba FM90.4 Burewala|Burewala|http://europa.shoutca.st:8118/stream
+Hot FM Badin|Badin|https://cc.vmakerhost.com/proxy/sc_badi?mp=/stream
+Hot FM Sanghar|Sanghar|https://cc.vmakerhost.com/proxy/sc_sang?mp=/stream
+Hot FM Tando Allahyar|Tando Allahyar|https://cc.vmakerhost.com/proxy/sc_tando?mp=/stream
+Hot FM Quran channel|Online|https://cc.vmakerhost.com/proxy/hotback2?mp=/stream
+Radio Awaz FM105 Jhang|Jhang|https://jhangfm105-awazradionetwork.radioca.st/stream
+Mast FM103 Faisalabad|Faisalabad|https://stream.mastfm103.net/faisalabad
+Jeay FM 91.6 Matiari|Matiari|https://cc.vmakerhost.com/proxy/jeayfm?mp=/matiari
+Radio Pakistan D.I. Khan MW|D.I. Khan|https://whmsonic.radio.gov.pk:7000/Dikhan
+Rock City Lahore online|Lahore|https://eu1.fastcast4u.com/proxy/sludgey/stream
