@@ -1,162 +1,834 @@
-Saut-ul-Quran|Islamabad|https://whmsonic.radio.gov.pk:7002/stream?type=http&nocache=12
-Planet FM 87.6|Islamabad|https://whmsonic.radio.gov.pk:7042/stream?type=http&nocache=12
-Radio Pakistan Islamabad Station|Islamabad|https://whmsonic.radio.gov.pk:7003/stream?type=http&nocache=12
-NCAC News and Current Affairs|Islamabad|https://whmsonic.radio.gov.pk:7004/stream?type=http&nocache=12
-World Service|Islamabad|https://whmsonic.radio.gov.pk:7005/stream?type=http&nocache=12
-External Service|Islamabad|https://whmsonic.radio.gov.pk:7006/stream?type=http&nocache=12
-FM 94 Sports and Health|Islamabad|https://whmsonic.radio.gov.pk:7007/stream?type=http&nocache=12
-FM 101 Islamabad|Islamabad|https://whmsonic.radio.gov.pk:7008/stream?type=http&nocache=12
-FM 101 Bahawalpur|Bahawalpur|https://whmsonic.radio.gov.pk:8020/relay?type=http&nocache=9
-FM 101 Faisalabad|Faisalabad|https://whmsonic.radio.gov.pk:8024/relay?type=http&nocache=9
-FM 101 Lahore|Lahore|https://whmsonic.radio.gov.pk:7000/101lahore
-FM 101 Multan|Multan|https://whmsonic.radio.gov.pk:8032/stream?type=http&nocache=12
-FM 101 Sialkot|Sialkot|https://whmsonic.radio.gov.pk:8038/relay?type=http&nocache=9
-FM 101 Sargodha|Sargodha|https://whmsonic.radio.gov.pk:8040/relay?type=http&nocache=9
-FM 101 Hyderabad|Hyderabad|https://whmsonic.radio.gov.pk:8044/stream?type=http&nocache=12
-FM 101 Karachi|Karachi|https://whmsonic.radio.gov.pk:8048/stream?type=http&nocache=12
-FM 101 Larkana|Larkana|https://whmsonic.radio.gov.pk:8050/stream?type=http&nocache=12
-FM 101 Mithi|Mithi|https://whmsonic.radio.gov.pk:8052/stream?type=http&nocache=12
-FM 101 Khairpur|Khairpur|https://whmsonic.radio.gov.pk:8054/stream?type=http&nocache=12
-FM 101 Quetta|Quetta|https://whmsonic.radio.gov.pk:8058/stream?type=http&nocache=12
-FM 101 Peshawar|Peshawar|https://whmsonic.radio.gov.pk:8070/relay?type=http&nocache=9
-FM 101 Abbottabad|Abbottabad|https://whmsonic.radio.gov.pk:8064/relay?type=http&nocache=9
-FM 101 Mirpur|Mirpur|https://whmsonic.radio.gov.pk:8078/relay?type=http&nocache=9
-FM 93 Faisalabad|Faisalabad|https://whmsonic.radio.gov.pk:8022/relay?type=http&nocache=9
-FM 93 Lahore|Lahore|https://whmsonic.radio.gov.pk:8088/stream?type=http&nocache=4
-FM 93 Mianwali|Mianwali|https://whmsonic.radio.gov.pk:8028/relay?type=http&nocache=9
-FM 93 Multan|Multan|https://whmsonic.radio.gov.pk:7014/stream?type=http&nocache=12
-FM 93 Rawalpindi|Rawalpindi|https://whmsonic.radio.gov.pk:8036/relay?type=http&nocache=9
-FM 93 Karachi|Karachi|https://whmsonic.radio.gov.pk:7022/stream?type=http&nocache=12
-FM 93 Chitral|Chitral|https://whmsonic.radio.gov.pk:8066/relay?type=http&nocache=9
-MW Bahawalpur|Bahawalpur|https://whmsonic.radio.gov.pk:8092/relay?type=http&nocache=9
-Lahore MW|Lahore|https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9
-Multan MW|Multan|https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12
-Hyderabad MW 1008KHz|Hyderabad|https://whmsonic.radio.gov.pk:8042/stream?type=http&nocache=12
-Quetta MW|Quetta|https://whmsonic.radio.gov.pk:8060/relay?type=http&nocache=9
-Khuzdar MW 567|Khuzdar|https://whmsonic.radio.gov.pk:8062/stream?type=http&nocache=12
-Peshawar MW|Peshawar|https://whmsonic.radio.gov.pk:8072/relay?type=http&nocache=9
-AK Radio Mirpur|Mirpur|https://whmsonic.radio.gov.pk:8074/relay?type=http&nocache=9
-AK Radio Tarakhel|Tarakhel|https://whmsonic.radio.gov.pk:8076/relay?type=http&nocache=9
-Azad Kashmir Radio Mirpur|Mirpur|https://whmsonic.radio.gov.pk:8074?type=http&nocache=9
-Gilgit MW 1512Khz|Gilgit|https://whmsonic.radio.gov.pk:8082/relay?type=http&nocache=9
-AAN FM 91.6 Khanewal|Khanewal|http://fusion.shoutca.st:8266/stream
-Aman FM 88.4 Karak|Karak|https://server.mediacast4u.stream:8062/stream
-Apna Karachi FM 107 107.0 FM|Karachi|https://red-sound-c124.thepartnerswork2.workers.dev/
-Awam FM 94 Khushab|Khushab|https://server.mediacast4u.stream:8044/stream
-Awam FM 94 Khushab (Feed 2)|Khushab|https://server.mediacast4u.stream/8010/stream
-BOL FM 88 Chakwal|Chakwal|https://stream.zeno.fm/c65hrxz3llbuv
-City FM 89|Karachi|https://radio.cityfm89.com/stream
-Dabang FM 90.4 Attock|Attock|https://server.mediacast4u.stream:8016/stream
-FM 100 Abbottabad Live Radio|Abbottabad|https://cast4.servcast.net/proxy/fm100islamabad/stream
-FM 100 Hyderabad 100.0 FM|Hyderabad|https://cast4.servcast.net/proxy/karachi/stream
-FM 100 Lahore Pakistan|Lahore|https://cast4.servcast.net/proxy/fm100lhr/stream/1/
-FM 100 Pakistan|Online|http://162.244.80.118:4900/stream.mp3
-FM 100 Pakistan (Feed 2)|Online|http://162.244.80.118:3024/stream.mp3
-Hot FM 105 Hyderabad 105.0 FM|Hyderabad|https://cc.vmakerhost.com/proxy/sc_hyd1?mp=/stream
-Hot FM 105 Karachi|Karachi|https://cc.vmakerhost.com/proxy/sc_khi1?mp=/stream
-Hot FM 105 Karachi (Feed 2)|Karachi|http://172.93.237.106:8000/listen.mp3
-Hot FM 105 Larkana|Larkana|https://cc.vmakerhost.com/proxy/sc_lark?mp=/stream
-Hot FM 105 Quetta 105 FM|Quetta|https://cc.vmakerhost.com/proxy/sc_quta?mp=/stream
-Hot FM 97 Chitral|Chitral|https://cc.vmakerhost.com/proxy/sc_chit?mp=/stream
-Hot FM 98 Jacobabad|Jacobabad|https://cc.vmakerhost.com/proxy/sc_jaco?mp=/stream
-Hot FM 105 Nawabshah|Nawabshah|https://stream.zeno.fm/t961q1d0vp6vv/
-Hum FM 106.2 Islamabad|Islamabad|https://server.mediacast4u.stream/8002/stream
-Jeay FM Sukkur 88.0 FM|Sukkur|https://ssl.rockhost.com/proxy/sukkur?mp=/stream
-Jeay FM 88.8 Larkana|Larkana|https://ssl.rockhost.com/proxy/larkana?mp=/stream
-Jeay FM 90.4 Matli|Matli|https://cc.vmakerhost.com/proxy/jeayfm2?mp=/matli
-Jeay FM 94 Mehrabpur|Mehrabpur|https://cc.vmakerhost.com/proxy/jeayfm?mp=/mehrabpurfm94
-Jeay FM 88 Mirpurkhas|Mirpurkhas|https://ssl.rockhost.com/proxy/mirpurkhas?mp=/stream
-Jeay FM 88 Moro|Moro|https://ssl.rockhost.com/proxy/moro?mp=/stream
-Jeay FM 90.8 Sakrand|Sakrand|https://cc.vmakerhost.com/proxy/jeayfm2?mp=/sakrand
-Karachi FM 96|Karachi|https://cast5.asurahosting.com/proxy/imran/stream
-Mast FM 103 Multan|Multan|https://stream.mastfm103.net/multan
-Mast FM 103 Lahore|Lahore|https://stream.mastfm103.net/lahore
-Mera FM 107.4 Lahore|Lahore|https://samaalhr107-itelservices.radioca.st/stream
-MERA FM 107.4 Bahawalpur|Bahawalpur|https://samaabwp107-itelservices.radioca.st/stream
-MERA FM 107.4 Islamabad 107.4 FM|Islamabad|https://samaaisb107-itelservices.radioca.st/stream
-MERA FM 107.4 Karachi 107.4 FM|Karachi|https://samaakhi107-itelservices.radioca.st/stream
-MERA FM 107.4 Peshawar 107.4 FM|Peshawar|https://samaapew107-itelservices.radioca.st/stream
-MERA FM Sialkot 107.4 FM|Sialkot|https://samaastt107-itelservices.radioca.st/stream
-Radio Awaz 105 FM Gujrat|Gujrat|https://gujratfm105-awazradionetwork.radioca.st/stream
-Radio Awaz 106 FM Gujranwala|Gujranwala|https://gujranwalafm106-awazradionetwork.radioca.st/stream
-Radio Awaz Attock 107.0 FM|Attock|https://attockfm107-awazradionetwork.radioca.st/stream
-Radio Awaz Bahawalpur 105.0 FM|Bahawalpur|https://bwpfm105-awazradionetwork.radioca.st/stream
-Radio Awaz Bhalwal 104.0 FM|Bhalwal|https://bwpfm104-awazradionetwork.radioca.st/stream
-Radio Awaz FM 106 Khanpur|Khanpur|http://khanpurfm106-awazradionetwork.radioca.st:8000/stream
-Radio Awaz Hyderabad 99.4 FM|Hyderabad|https://jamshorofm994-awazradionetwork.radioca.st/stream
-Radio Awaz Karachi 99 FM|Karachi|https://karachifm99-awazradionetwork.radioca.st/stream
-Radio Awaz Pakpattan 107 FM|Pakpattan|http://pakpatanfm107-awazradionetwork.radioca.st:8000/stream
-Radio Awaz Rajanpur 104 FM|Rajanpur|http://rajanpurfm104-awazradionetwork.radioca.st:8000/stream
-Radio Awaz Sadiqabad 105 FM|Sadiqabad|http://sdkfm105-awazradionetwork.radioca.st:8000/stream
-Radio Watan FM 90.8 Takht Bhai|Takht Bhai|https://stream.zeno.fm/whcbgwswqq4vv
-Sachal FM 105.4 Nawabshah|Nawabshah|https://stream.zeno.fm/i6jkjurd9oquv
-Smile FM 88.6 Haripur|Haripur|https://cc.vmakerhost.com/proxy/smile?mp=/live
-Suno Pakistan Balochi 89.4 FM Islamabad|Islamabad|https://stream.zeno.fm/nvvbgyewxksuv
-Suno Pakistan Saraiki 89.4 FM|Islamabad|https://stream.zeno.fm/evbchqja5oetv
-The Hit FM Islamabad|Islamabad|https://stream.rcast.net/69464?thehitfm.mp3
-99 HipHop Station|Online|https://stream.zeno.fm/ytw2qvau0v8uv
-All4Masti|Online|https://stream.zeno.fm/bahhkuge5zhvv
-Ashbel Radio Ash FM Karachi|Karachi|https://ashfm.radioca.st/stream
-DJ Live|Online|https://stream.rcast.net/71089?djlive=type.mp3
-Dostii4ever FM Karachi|Karachi|https://stream.zeno.fm/srioe7d4q8uuv
-FM World Pakistan|Online|https://stream.zeno.fm/tty4gmu30ehvv
-FunCafe Radio|Online|https://radio.fun.cafe/listen/funcafe/stream
-FunCafe Radio (Feed 2)|Online|https://radio.fun.cafe/radio/8800/radio.mp3
-FunChatCorner Radio|Online|https://panel.radiochatcorner.com/listen/funchatcorner/radio.mp3
-Kompis FM|Online|https://eu2.fastcast4u.com/proxy/kompisfm?mp=%2F1
-Kompis FM Radio Listen Live Online Pakistan|Online|https://eu2.fastcast4u.com/proxy/kompisfm?mp=/1
-Liberty Beats Radio Lahore|Lahore|https://cast5.my-control-panel.com/proxy/libertybeats/stream
-Liberty Lo-fi Beats Radio|Online|https://cast5.my-control-panel.com/proxy/libertylofibeats/stream
-Life Style Radio Karachi|Karachi|https://cast6.asurahosting.com/proxy/lifestyleradio/stream
-Love Islam Radio Lahore|Lahore|https://stream.zeno.fm/f9h69cgbu68uv
-Mix Chat Room Online Radio|Online|https://radio.friendchatzone.com/listen/friendchatzone/radio.mp3
-mychatcafe Islamabad|Islamabad|https://stream.zeno.fm/8na18w2mcq8uv
-Pakistani Chat Rooms Radio|Online|https://radio.pakistanichatrooms.com/listen/funcafe/stream
-PakistaniRoom Fm Radio|Online|https://radio.pakistaniroom.com/listen/pakistaniroom/radio.mp3
-Peoples Point FM|Online|https://stream.zeno.fm/roir2zmyiewvv
-Radio Bakwas Karachi|Karachi|https://stream.zeno.fm/9htu0k0vsuquv
-Radio Pak Filmi|Online|https://stream.zeno.fm/qfx17k977f8uv
-Sachal FM 105 Nawabshah (Sport Feed)|Nawabshah|http://167.114.131.90:2758/stream2
-Shopen Anime Radio Station Lahore|Lahore|https://s97.radiolize.com:8040/radio.mp3
-Shopen Pop Studio Lahore|Lahore|https://cast5.my-control-panel.com/proxy/shopen_pop_studio/stream
-Sachal FM 105 Nawabshah (Feed 2)|Nawabshah|http://167.114.131.90:2758/
-Universal Sound Radio|Online|https://cast5.my-control-panel.com/proxy/wrenwest/stream
-Rose FM 90 Mirpur AJK|Mirpur|https://stream.zeno.fm/it0dtirqvaluv
-Radio Dilber FM94 Swabi|Swabi|https://cc.vmakerhost.com/proxy/swabi?mp=/stream
-Radio Awaz FM107 Mandi Bahauddin|Mandi Bahauddin|http://fusion.shoutca.st:8096/stream/
-Radio Awaz FM107 Sheikhupura|Sheikhupura|https://skpfm107-awazradionetwork.radioca.st/stream
-Buzz FM|Online|http://fusion.shoutca.st:8112/stream
-Suno FM Timergara|Timergara|https://stream.zeno.fm/9qqtf5tqwwxuv
-Spice FM107|Online|https://stream.zeno.fm/7h2gbp077f8uv
-Radio Aman 88.4 Tank|Tank|https://server.mediacast4u.stream/8038/stream
-CoastFunk Karachi|Karachi|https://coastfunk.com/listen/live/radio.mp3
-Awaz-e-Haq World Radio|Online|https://ahwr.out.airtime.pro/ahwr_a
-Alkaram Radio|Online|https://listen.radioking.com/radio/778829/stream/846380
-Ethnc Radio|Online|https://listen.radioking.com/radio/955781/stream/1027586
-The Musical Echoes Islamabad|Islamabad|https://usa16.fastcast4u.com/proxy/farrukh?mp=/1
-Love Quran Radio|Online|https://canada1.reliastream.com/proxy/umfarooq?mp=/stream
-Highrise 24/7 Radio Pakistan|Online|http://78.154.103.2:9326/stream
-The Mysticism Podcast / Unknown Realms|Online|https://cast5.my-control-panel.com/proxy/unknownrealms/stream
-Rays Music|Online|https://stream.zeno.fm/wem3ycogu2huv
-All About Music|Online|https://stream.zeno.fm/g9e6s3bkbchvv
-God Stands TV Radio|Online|https://radio.godstands.tv:8443/stream
-Mashaal Radio|Online|https://stream.radiojar.com/x9zb3ycpn3quv
-Ziauddin FM98.2 Karachi|Karachi|http://radio.itelservices.net:8102/stream
-LUMHS FM96.6 Jamshoro|Jamshoro|http://s2.free-shoutcast.com:18200/stream
-Sindh Police FM88.6 Karachi|Karachi|http://sindhpolice-awazradionetwork.radioca.st:8556/stream/
-Benazir Health Radio 90.6 Larkana|Larkana|https://s3.free-shoutcast.com/stream/18100
-FM101.8 Foundation University Islamabad|Islamabad|https://stream.zeno.fm/a5a3qh7tz1zuv
-Radio Kinnaird 97.6 Lahore|Lahore|https://radio.kinnaird.edu.pk/radio/8000/radio.mp3
-Road Safety FM95 Islamabad|Islamabad|http://37.157.242.104:22002/;
-Radio Dilber FM93 Charsadda|Charsadda|http://cc.vmakerhost.com:8040/stream
-Radio Awaz FM105.4 Okara|Okara|https://okarafm1054-awazradionetwork.radioca.st/stream
-Jazba FM90.4 Burewala|Burewala|http://europa.shoutca.st:8118/stream
-Hot FM Badin|Badin|https://cc.vmakerhost.com/proxy/sc_badi?mp=/stream
-Hot FM Sanghar|Sanghar|https://cc.vmakerhost.com/proxy/sc_sang?mp=/stream
-Hot FM Tando Allahyar|Tando Allahyar|https://cc.vmakerhost.com/proxy/sc_tando?mp=/stream
-Hot FM Quran channel|Online|https://cc.vmakerhost.com/proxy/hotback2?mp=/stream
-Radio Awaz FM105 Jhang|Jhang|https://jhangfm105-awazradionetwork.radioca.st/stream
-Mast FM103 Faisalabad|Faisalabad|https://stream.mastfm103.net/faisalabad
-Jeay FM 91.6 Matiari|Matiari|https://cc.vmakerhost.com/proxy/jeayfm?mp=/matiari
-Radio Pakistan D.I. Khan MW|D.I. Khan|https://whmsonic.radio.gov.pk:7000/Dikhan
-Rock City Lahore online|Lahore|https://eu1.fastcast4u.com/proxy/sludgey/stream
+Saut-ul-Quran|Islamabad|Pakistan|https://whmsonic.radio.gov.pk:7002/stream?type=http&nocache=12
+Planet FM 87.6|Islamabad|Pakistan|https://whmsonic.radio.gov.pk:7042/stream?type=http&nocache=12
+Radio Pakistan Islamabad Station|Islamabad|Pakistan|https://whmsonic.radio.gov.pk:7003/stream?type=http&nocache=12
+NCAC News and Current Affairs|Islamabad|Pakistan|https://whmsonic.radio.gov.pk:7004/stream?type=http&nocache=12
+World Service|Islamabad|Pakistan|https://whmsonic.radio.gov.pk:7005/stream?type=http&nocache=12
+External Service|Islamabad|Pakistan|https://whmsonic.radio.gov.pk:7006/stream?type=http&nocache=12
+FM 94 Sports and Health|Islamabad|Pakistan|https://whmsonic.radio.gov.pk:7007/stream?type=http&nocache=12
+FM 101 Islamabad|Islamabad|Pakistan|https://whmsonic.radio.gov.pk:7008/stream?type=http&nocache=12
+FM 101 Bahawalpur|Bahawalpur|Pakistan|https://whmsonic.radio.gov.pk:8020/relay?type=http&nocache=9
+FM 101 Faisalabad|Faisalabad|Pakistan|https://whmsonic.radio.gov.pk:8024/relay?type=http&nocache=9
+FM 101 Lahore|Lahore|Pakistan|https://whmsonic.radio.gov.pk:7000/101lahore
+FM 101 Multan|Multan|Pakistan|https://whmsonic.radio.gov.pk:8032/stream?type=http&nocache=12
+FM 101 Sialkot|Sialkot|Pakistan|https://whmsonic.radio.gov.pk:8038/relay?type=http&nocache=9
+FM 101 Sargodha|Sargodha|Pakistan|https://whmsonic.radio.gov.pk:8040/relay?type=http&nocache=9
+FM 101 Hyderabad|Hyderabad|Pakistan|https://whmsonic.radio.gov.pk:8044/stream?type=http&nocache=12
+FM 101 Karachi|Karachi|Pakistan|https://whmsonic.radio.gov.pk:8048/stream?type=http&nocache=12
+FM 101 Larkana|Larkana|Pakistan|https://whmsonic.radio.gov.pk:8050/stream?type=http&nocache=12
+FM 101 Mithi|Mithi|Pakistan|https://whmsonic.radio.gov.pk:8052/stream?type=http&nocache=12
+FM 101 Khairpur|Khairpur|Pakistan|https://whmsonic.radio.gov.pk:8054/stream?type=http&nocache=12
+FM 101 Quetta|Quetta|Pakistan|https://whmsonic.radio.gov.pk:8058/stream?type=http&nocache=12
+FM 101 Peshawar|Peshawar|Pakistan|https://whmsonic.radio.gov.pk:8070/relay?type=http&nocache=9
+FM 101 Abbottabad|Abbottabad|Pakistan|https://whmsonic.radio.gov.pk:8064/relay?type=http&nocache=9
+FM 101 Mirpur|Mirpur|Pakistan|https://whmsonic.radio.gov.pk:8078/relay?type=http&nocache=9
+FM 93 Faisalabad|Faisalabad|Pakistan|https://whmsonic.radio.gov.pk:8022/relay?type=http&nocache=9
+FM 93 Lahore|Lahore|Pakistan|https://whmsonic.radio.gov.pk:8088/stream?type=http&nocache=4
+FM 93 Mianwali|Mianwali|Pakistan|https://whmsonic.radio.gov.pk:8028/relay?type=http&nocache=9
+FM 93 Multan|Multan|Pakistan|https://whmsonic.radio.gov.pk:7014/stream?type=http&nocache=12
+FM 93 Rawalpindi|Rawalpindi|Pakistan|https://whmsonic.radio.gov.pk:8036/relay?type=http&nocache=9
+FM 93 Karachi|Karachi|Pakistan|https://whmsonic.radio.gov.pk:7022/stream?type=http&nocache=12
+FM 93 Chitral|Chitral|Pakistan|https://whmsonic.radio.gov.pk:8066/relay?type=http&nocache=9
+MW Bahawalpur|Bahawalpur|Pakistan|https://whmsonic.radio.gov.pk:8092/relay?type=http&nocache=9
+Lahore MW|Lahore|Pakistan|https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9
+Multan MW|Multan|Pakistan|https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12
+Hyderabad MW 1008KHz|Hyderabad|Pakistan|https://whmsonic.radio.gov.pk:8042/stream?type=http&nocache=12
+Quetta MW|Quetta|Pakistan|https://whmsonic.radio.gov.pk:8060/relay?type=http&nocache=9
+Khuzdar MW 567|Khuzdar|Pakistan|https://whmsonic.radio.gov.pk:8062/stream?type=http&nocache=12
+Peshawar MW|Peshawar|Pakistan|https://whmsonic.radio.gov.pk:8072/relay?type=http&nocache=9
+AK Radio Mirpur|Mirpur|Pakistan|https://whmsonic.radio.gov.pk:8074/relay?type=http&nocache=9
+AK Radio Tarakhel|Tarakhel|Pakistan|https://whmsonic.radio.gov.pk:8076/relay?type=http&nocache=9
+Azad Kashmir Radio Mirpur|Mirpur|Pakistan|https://whmsonic.radio.gov.pk:8074?type=http&nocache=9
+Gilgit MW 1512Khz|Gilgit|Pakistan|https://whmsonic.radio.gov.pk:8082/relay?type=http&nocache=9
+AAN FM 91.6 Khanewal|Khanewal|Pakistan|http://fusion.shoutca.st:8266/stream
+Aman FM 88.4 Karak|Karak|Pakistan|https://server.mediacast4u.stream:8062/stream
+Apna Karachi FM 107 107.0 FM|Karachi|Pakistan|https://red-sound-c124.thepartnerswork2.workers.dev/
+Awam FM 94 Khushab|Khushab|Pakistan|https://server.mediacast4u.stream:8044/stream
+Awam FM 94 Khushab (Feed 2)|Khushab|Pakistan|https://server.mediacast4u.stream/8010/stream
+BOL FM 88 Chakwal|Chakwal|Pakistan|https://stream.zeno.fm/c65hrxz3llbuv
+City FM 89|Karachi|Pakistan|https://radio.cityfm89.com/stream
+Dabang FM 90.4 Attock|Attock|Pakistan|https://server.mediacast4u.stream:8016/stream
+FM 100 Abbottabad Live Radio|Abbottabad|Pakistan|https://cast4.servcast.net/proxy/fm100islamabad/stream
+FM 100 Hyderabad 100.0 FM|Hyderabad|Pakistan|https://cast4.servcast.net/proxy/karachi/stream
+FM 100 Lahore Pakistan|Lahore|Pakistan|https://cast4.servcast.net/proxy/fm100lhr/stream/1/
+FM 100 Pakistan|Online|Pakistan|http://162.244.80.118:4900/stream.mp3
+FM 100 Pakistan (Feed 2)|Online|Pakistan|http://162.244.80.118:3024/stream.mp3
+Hot FM 105 Hyderabad 105.0 FM|Hyderabad|Pakistan|https://cc.vmakerhost.com/proxy/sc_hyd1?mp=/stream
+Hot FM 105 Karachi|Karachi|Pakistan|https://cc.vmakerhost.com/proxy/sc_khi1?mp=/stream
+Hot FM 105 Karachi (Feed 2)|Karachi|Pakistan|http://172.93.237.106:8000/listen.mp3
+Hot FM 105 Larkana|Larkana|Pakistan|https://cc.vmakerhost.com/proxy/sc_lark?mp=/stream
+Hot FM 105 Quetta 105 FM|Quetta|Pakistan|https://cc.vmakerhost.com/proxy/sc_quta?mp=/stream
+Hot FM 97 Chitral|Chitral|Pakistan|https://cc.vmakerhost.com/proxy/sc_chit?mp=/stream
+Hot FM 98 Jacobabad|Jacobabad|Pakistan|https://cc.vmakerhost.com/proxy/sc_jaco?mp=/stream
+Hot FM 105 Nawabshah|Nawabshah|Pakistan|https://stream.zeno.fm/t961q1d0vp6vv/
+Hum FM 106.2 Islamabad|Islamabad|Pakistan|https://server.mediacast4u.stream/8002/stream
+Jeay FM Sukkur 88.0 FM|Sukkur|Pakistan|https://ssl.rockhost.com/proxy/sukkur?mp=/stream
+Jeay FM 88.8 Larkana|Larkana|Pakistan|https://ssl.rockhost.com/proxy/larkana?mp=/stream
+Jeay FM 90.4 Matli|Matli|Pakistan|https://cc.vmakerhost.com/proxy/jeayfm2?mp=/matli
+Jeay FM 94 Mehrabpur|Mehrabpur|Pakistan|https://cc.vmakerhost.com/proxy/jeayfm?mp=/mehrabpurfm94
+Jeay FM 88 Mirpurkhas|Mirpurkhas|Pakistan|https://ssl.rockhost.com/proxy/mirpurkhas?mp=/stream
+Jeay FM 88 Moro|Moro|Pakistan|https://ssl.rockhost.com/proxy/moro?mp=/stream
+Jeay FM 90.8 Sakrand|Sakrand|Pakistan|https://cc.vmakerhost.com/proxy/jeayfm2?mp=/sakrand
+Karachi FM 96|Karachi|Pakistan|https://cast5.asurahosting.com/proxy/imran/stream
+Mast FM 103 Multan|Multan|Pakistan|https://stream.mastfm103.net/multan
+Mast FM 103 Lahore|Lahore|Pakistan|https://stream.mastfm103.net/lahore
+Mera FM 107.4 Lahore|Lahore|Pakistan|https://samaalhr107-itelservices.radioca.st/stream
+MERA FM 107.4 Bahawalpur|Bahawalpur|Pakistan|https://samaabwp107-itelservices.radioca.st/stream
+MERA FM 107.4 Islamabad 107.4 FM|Islamabad|Pakistan|https://samaaisb107-itelservices.radioca.st/stream
+MERA FM 107.4 Karachi 107.4 FM|Karachi|Pakistan|https://samaakhi107-itelservices.radioca.st/stream
+MERA FM 107.4 Peshawar 107.4 FM|Peshawar|Pakistan|https://samaapew107-itelservices.radioca.st/stream
+MERA FM Sialkot 107.4 FM|Sialkot|Pakistan|https://samaastt107-itelservices.radioca.st/stream
+Radio Awaz 105 FM Gujrat|Gujrat|Pakistan|https://gujratfm105-awazradionetwork.radioca.st/stream
+Radio Awaz 106 FM Gujranwala|Gujranwala|Pakistan|https://gujranwalafm106-awazradionetwork.radioca.st/stream
+Radio Awaz Attock 107.0 FM|Attock|Pakistan|https://attockfm107-awazradionetwork.radioca.st/stream
+Radio Awaz Bahawalpur 105.0 FM|Bahawalpur|Pakistan|https://bwpfm105-awazradionetwork.radioca.st/stream
+Radio Awaz Bhalwal 104.0 FM|Bhalwal|Pakistan|https://bwpfm104-awazradionetwork.radioca.st/stream
+Radio Awaz FM 106 Khanpur|Khanpur|Pakistan|http://khanpurfm106-awazradionetwork.radioca.st:8000/stream
+Radio Awaz Hyderabad 99.4 FM|Hyderabad|Pakistan|https://jamshorofm994-awazradionetwork.radioca.st/stream
+Radio Awaz Karachi 99 FM|Karachi|Pakistan|https://karachifm99-awazradionetwork.radioca.st/stream
+Radio Awaz Pakpattan 107 FM|Pakpattan|Pakistan|http://pakpatanfm107-awazradionetwork.radioca.st:8000/stream
+Radio Awaz Rajanpur 104 FM|Rajanpur|Pakistan|http://rajanpurfm104-awazradionetwork.radioca.st:8000/stream
+Radio Awaz Sadiqabad 105 FM|Sadiqabad|Pakistan|http://sdkfm105-awazradionetwork.radioca.st:8000/stream
+Radio Watan FM 90.8 Takht Bhai|Takht Bhai|Pakistan|https://stream.zeno.fm/whcbgwswqq4vv
+Sachal FM 105.4 Nawabshah|Nawabshah|Pakistan|https://stream.zeno.fm/i6jkjurd9oquv
+Smile FM 88.6 Haripur|Haripur|Pakistan|https://cc.vmakerhost.com/proxy/smile?mp=/live
+Suno Pakistan Balochi 89.4 FM Islamabad|Islamabad|Pakistan|https://stream.zeno.fm/nvvbgyewxksuv
+Suno Pakistan Saraiki 89.4 FM|Islamabad|Pakistan|https://stream.zeno.fm/evbchqja5oetv
+The Hit FM Islamabad|Islamabad|Pakistan|https://stream.rcast.net/69464?thehitfm.mp3
+99 HipHop Station|Online|Pakistan|https://stream.zeno.fm/ytw2qvau0v8uv
+All4Masti|Online|Pakistan|https://stream.zeno.fm/bahhkuge5zhvv
+Ashbel Radio Ash FM Karachi|Karachi|Pakistan|https://ashfm.radioca.st/stream
+DJ Live|Online|Pakistan|https://stream.rcast.net/71089?djlive=type.mp3
+Dostii4ever FM Karachi|Karachi|Pakistan|https://stream.zeno.fm/srioe7d4q8uuv
+FM World Pakistan|Online|Pakistan|https://stream.zeno.fm/tty4gmu30ehvv
+FunCafe Radio|Online|Pakistan|https://radio.fun.cafe/listen/funcafe/stream
+FunCafe Radio (Feed 2)|Online|Pakistan|https://radio.fun.cafe/radio/8800/radio.mp3
+FunChatCorner Radio|Online|Pakistan|https://panel.radiochatcorner.com/listen/funchatcorner/radio.mp3
+Kompis FM|Online|Pakistan|https://eu2.fastcast4u.com/proxy/kompisfm?mp=%2F1
+Kompis FM Radio Listen Live Online Pakistan|Online|Pakistan|https://eu2.fastcast4u.com/proxy/kompisfm?mp=/1
+Liberty Beats Radio Lahore|Lahore|Pakistan|https://cast5.my-control-panel.com/proxy/libertybeats/stream
+Liberty Lo-fi Beats Radio|Online|Pakistan|https://cast5.my-control-panel.com/proxy/libertylofibeats/stream
+Life Style Radio Karachi|Karachi|Pakistan|https://cast6.asurahosting.com/proxy/lifestyleradio/stream
+Love Islam Radio Lahore|Lahore|Pakistan|https://stream.zeno.fm/f9h69cgbu68uv
+Mix Chat Room Online Radio|Online|Pakistan|https://radio.friendchatzone.com/listen/friendchatzone/radio.mp3
+mychatcafe Islamabad|Islamabad|Pakistan|https://stream.zeno.fm/8na18w2mcq8uv
+Pakistani Chat Rooms Radio|Online|Pakistan|https://radio.pakistanichatrooms.com/listen/funcafe/stream
+PakistaniRoom Fm Radio|Online|Pakistan|https://radio.pakistaniroom.com/listen/pakistaniroom/radio.mp3
+Peoples Point FM|Online|Pakistan|https://stream.zeno.fm/roir2zmyiewvv
+Radio Bakwas Karachi|Karachi|Pakistan|https://stream.zeno.fm/9htu0k0vsuquv
+Radio Pak Filmi|Online|Pakistan|https://stream.zeno.fm/qfx17k977f8uv
+Sachal FM 105 Nawabshah (Sport Feed)|Nawabshah|Pakistan|http://167.114.131.90:2758/stream2
+Shopen Anime Radio Station Lahore|Lahore|Pakistan|https://s97.radiolize.com:8040/radio.mp3
+Shopen Pop Studio Lahore|Lahore|Pakistan|https://cast5.my-control-panel.com/proxy/shopen_pop_studio/stream
+Sachal FM 105 Nawabshah (Feed 2)|Nawabshah|Pakistan|http://167.114.131.90:2758/
+Universal Sound Radio|Online|Pakistan|https://cast5.my-control-panel.com/proxy/wrenwest/stream
+Rose FM 90 Mirpur AJK|Mirpur|Pakistan|https://stream.zeno.fm/it0dtirqvaluv
+Radio Dilber FM94 Swabi|Swabi|Pakistan|https://cc.vmakerhost.com/proxy/swabi?mp=/stream
+Radio Awaz FM107 Mandi Bahauddin|Mandi Bahauddin|Pakistan|http://fusion.shoutca.st:8096/stream/
+Radio Awaz FM107 Sheikhupura|Sheikhupura|Pakistan|https://skpfm107-awazradionetwork.radioca.st/stream
+Buzz FM|Online|Pakistan|http://fusion.shoutca.st:8112/stream
+Suno FM Timergara|Timergara|Pakistan|https://stream.zeno.fm/9qqtf5tqwwxuv
+Spice FM107|Online|Pakistan|https://stream.zeno.fm/7h2gbp077f8uv
+Radio Aman 88.4 Tank|Tank|Pakistan|https://server.mediacast4u.stream/8038/stream
+CoastFunk Karachi|Karachi|Pakistan|https://coastfunk.com/listen/live/radio.mp3
+Awaz-e-Haq World Radio|Online|Pakistan|https://ahwr.out.airtime.pro/ahwr_a
+Alkaram Radio|Online|Pakistan|https://listen.radioking.com/radio/778829/stream/846380
+Ethnc Radio|Online|Pakistan|https://listen.radioking.com/radio/955781/stream/1027586
+The Musical Echoes Islamabad|Islamabad|Pakistan|https://usa16.fastcast4u.com/proxy/farrukh?mp=/1
+Love Quran Radio|Online|Pakistan|https://canada1.reliastream.com/proxy/umfarooq?mp=/stream
+Highrise 24/7 Radio Pakistan|Online|Pakistan|http://78.154.103.2:9326/stream
+The Mysticism Podcast / Unknown Realms|Online|Pakistan|https://cast5.my-control-panel.com/proxy/unknownrealms/stream
+Rays Music|Online|Pakistan|https://stream.zeno.fm/wem3ycogu2huv
+All About Music|Online|Pakistan|https://stream.zeno.fm/g9e6s3bkbchvv
+God Stands TV Radio|Online|Pakistan|https://radio.godstands.tv:8443/stream
+Mashaal Radio|Online|Pakistan|https://stream.radiojar.com/x9zb3ycpn3quv
+Ziauddin FM98.2 Karachi|Karachi|Pakistan|http://radio.itelservices.net:8102/stream
+LUMHS FM96.6 Jamshoro|Jamshoro|Pakistan|http://s2.free-shoutcast.com:18200/stream
+Sindh Police FM88.6 Karachi|Karachi|Pakistan|http://sindhpolice-awazradionetwork.radioca.st:8556/stream/
+Benazir Health Radio 90.6 Larkana|Larkana|Pakistan|https://s3.free-shoutcast.com/stream/18100
+FM101.8 Foundation University Islamabad|Islamabad|Pakistan|https://stream.zeno.fm/a5a3qh7tz1zuv
+Radio Kinnaird 97.6 Lahore|Lahore|Pakistan|https://radio.kinnaird.edu.pk/radio/8000/radio.mp3
+Road Safety FM95 Islamabad|Islamabad|Pakistan|http://37.157.242.104:22002/;
+Radio Dilber FM93 Charsadda|Charsadda|Pakistan|http://cc.vmakerhost.com:8040/stream
+Radio Awaz FM105.4 Okara|Okara|Pakistan|https://okarafm1054-awazradionetwork.radioca.st/stream
+Jazba FM90.4 Burewala|Burewala|Pakistan|http://europa.shoutca.st:8118/stream
+Hot FM Badin|Badin|Pakistan|https://cc.vmakerhost.com/proxy/sc_badi?mp=/stream
+Hot FM Sanghar|Sanghar|Pakistan|https://cc.vmakerhost.com/proxy/sc_sang?mp=/stream
+Hot FM Tando Allahyar|Tando Allahyar|Pakistan|https://cc.vmakerhost.com/proxy/sc_tando?mp=/stream
+Hot FM Quran channel|Online|Pakistan|https://cc.vmakerhost.com/proxy/hotback2?mp=/stream
+Radio Awaz FM105 Jhang|Jhang|Pakistan|https://jhangfm105-awazradionetwork.radioca.st/stream
+Mast FM103 Faisalabad|Faisalabad|Pakistan|https://stream.mastfm103.net/faisalabad
+Jeay FM 91.6 Matiari|Matiari|Pakistan|https://cc.vmakerhost.com/proxy/jeayfm?mp=/matiari
+Radio Pakistan D.I. Khan MW|D.I. Khan|Pakistan|https://whmsonic.radio.gov.pk:7000/Dikhan
+Rock City Lahore online|Lahore|Pakistan|https://eu1.fastcast4u.com/proxy/sludgey/stream
+Shiva Radio|Abu Road|India|https://icecast.bkwsu.eu/shiva-radio.mp3
+Akashvani Adilabad|Adilabad|India|https://radio.wavespb.com/live/e47c5f0cec4af335/e47c5f0cec4af335.m3u8
+Akashvani Agartala|Agartala|India|https://radio.wavespb.com/live/8e8696f98500ad60/8e8696f98500ad60.m3u8
+FM Ujjayanta Agartala|Agartala|India|https://radio.wavespb.com/live/d65912ef9829b8c9/d65912ef9829b8c9.m3u8
+Akashvani Agra|Agra|India|https://radio.wavespb.com/live/94e6de05aa9b04b0/94e6de05aa9b04b0.m3u8
+Akashvani Ahilyanagar|Ahilyanagar|India|https://radio.wavespb.com/live/e52945b98fa63678/e52945b98fa63678.m3u8
+Akashwani Gujarati|Ahmedabad|India|https://radio.wavespb.com/live/8a1bb2ca9d2a6741/8a1bb2ca9d2a6741.m3u8
+Guruvani 90.8 FM|Ahmedabad|India|https://streamasiacdn.atc-labs.com/radioguruwani.aac
+Radio Komal|Ahmedabad|India|https://sp14.instainternet.com/8226/stream
+Radio Saavan|Ahmedabad|India|https://sp14.instainternet.com/8268/stream
+VBS Ahmedabad|Ahmedabad|India|https://radio.wavespb.com/live/983903b6acb669f3/983903b6acb669f3.m3u8
+Radio Nagar 90.4 FM|Ahmednagar|India|https://centova87.shoutcastservices.com/proxy/nagar90/stream
+Akashvani Aizawl|Aizawl|India|https://radio.wavespb.com/live/6893614bef61d497/6893614bef61d497.m3u8
+FM Zoawi Aizawl|Aizawl|India|https://radio.wavespb.com/live/443b0a952fbbe057/443b0a952fbbe057.m3u8
+Akashvani Akola|Akola|India|https://radio.wavespb.com/live/5dd27f81c839f0f5/5dd27f81c839f0f5.m3u8
+Radio Neythal 107.8|Alappuzha|India|https://s2.myradiostream.com/5538/listen.mp3
+Akashvani Almora|Almora|India|https://radio.wavespb.com/live/38719309b3b91cdc/38719309b3b91cdc.m3u8
+Akashvani Alwar|Alwar|India|https://radio.wavespb.com/live/67a9516c2ccd3fd5/67a9516c2ccd3fd5.m3u8
+Connect FM 107.8|Alwar|India|https://c34.radioboss.fm:8716/live
+FM 24 90.8 Bhiwadi|Alwar|India|https://dz1aqwz3bmbil.cloudfront.net/mgmradio.m3u8
+Akashvani Ambikapur|Ambikapur|India|https://radio.wavespb.com/live/d212d057ad2d0fcb/d212d057ad2d0fcb.m3u8
+Akathkatha Radio|Amritsar|India|https://cast1.my-control-panel.com/proxy/akath/stream
+Akashvani Anantapur|Anantapur|India|https://radio.wavespb.com/live/3bcd83926d6c3cca/3bcd83926d6c3cca.m3u8
+Radio APJ|Arakkonam|India|https://centova47.instainternet.com/proxy/radioapj/stream
+Saaral FM|Arani|India|https://saaralfm-adithyamedia.radioca.st/stream
+Akashvani Ayodhya|Ayodhya|India|https://radio.wavespb.com/live/750c49044bde8cfe/750c49044bde8cfe.m3u8
+Akashvani Balaghat|Balaghat|India|https://radio.wavespb.com/live/971411cf78525ddb/971411cf78525ddb.m3u8
+Akashvani Balangir|Balangir|India|https://radio.wavespb.com/live/6a8a1c15dc441c4e/6a8a1c15dc441c4e.m3u8
+Radio Palanpur 90.4 FM|Banaskantha|India|https://streamasiacdn.atc-labs.com/bkdmradio.aac
+V V Radio|Bangalore|India|https://player.vvradio.co.in/proxy/vvradio/stream
+Akashvani Banswara|Banswara|India|https://radio.wavespb.com/live/775687c68323aecb/775687c68323aecb.m3u8
+Akashvani Bareilly|Bareilly|India|https://radio.wavespb.com/live/e323812d96d7881d/e323812d96d7881d.m3u8
+Akashvani Baripada|Baripada|India|https://radio.wavespb.com/live/9a5be453a1319cad/9a5be453a1319cad.m3u8
+Akashvani Barmer|Barmer|India|https://radio.wavespb.com/live/a19c91113515497c/a19c91113515497c.m3u8
+Akashvani Beed|Beed|India|https://radio.wavespb.com/live/3f62bdf39635ed61/3f62bdf39635ed61.m3u8
+Akashvani Belonia|Belonia|India|https://radio.wavespb.com/live/00ff79c493fe8353/00ff79c493fe8353.m3u8
+Akashvani Karnataka|Bengaluru|India|https://d3r9rhourdc02u.cloudfront.net/assets/radio/airbang01/air033_Auto.m3u8
+Amrutvarshini|Bengaluru|India|https://d3r9rhourdc02u.cloudfront.net/assets/radio/airbang05/air037_Auto.m3u8
+FEBA Online Radio|Bengaluru|India|https://listen.radioking.com/radio/557210/stream/618317
+Radio Lemon Live|Bengaluru|India|https://live.sarrit.com:8040/radio.mp3
+Rainbow Kannada Kaamanbilu|Bengaluru|India|https://d3r9rhourdc02u.cloudfront.net/assets/radio/airbang02/air034_Auto.m3u8
+VB KANNADA|Bengaluru|India|https://d3r9rhourdc02u.cloudfront.net/assets/radio/airbang03/air035_Auto.m3u8
+Shalom Beats Malayalam|Bengaluru, Karnataka|India|http://rd.shalombeatsradio.com:8006/stream
+Akashvani Berhampur|Berhampur|India|https://radio.wavespb.com/live/9ff9e2581893d28d/9ff9e2581893d28d.m3u8
+Akashvani Betul|Betul|India|https://radio.wavespb.com/live/4cfe5f1045c8a0d9/4cfe5f1045c8a0d9.m3u8
+Akashvani Bhaderwah|Bhaderwah|India|https://radio.wavespb.com/live/92100ec0c2058b1a/92100ec0c2058b1a.m3u8
+Radio Suravi 89.6 FM|Bhadrak|India|https://dhkxi1xp7j48l.cloudfront.net/suravifmodisha.aac
+Akashvani Bhadravati|Bhadravati|India|https://radio.wavespb.com/live/ad5b1f0e1fd2e000/ad5b1f0e1fd2e000.m3u8
+90.8 FM Green|Bhagalpur|India|https://d11pscvtcm3dd5.cloudfront.net/fmgreen.m3u8
+Akashvani Bhagalpur|Bhagalpur|India|https://radio.wavespb.com/live/a8c78a8fe3ebebb9/a8c78a8fe3ebebb9.m3u8
+Akashvani Bhatinda|Bhatinda|India|https://radio.wavespb.com/live/8651d3d0c2021750/8651d3d0c2021750.m3u8
+Akashvani Bhawanipatna|Bhawanipatna|India|https://radio.wavespb.com/live/01249e3a4e4625bf/01249e3a4e4625bf.m3u8
+Akashvani Bhopal|Bhopal|India|https://radio.wavespb.com/live/db4d6ae2847afb5e/db4d6ae2847afb5e.m3u8
+LakeCity Voice Radio|Bhopal|India|https://lcvradio.duckdns.org:8000/radio.mp3
+VBS Bhopal|Bhopal|India|https://radio.wavespb.com/live/f717aeec095b1dd3/f717aeec095b1dd3.m3u8
+Jay Jagannath Odia Radio|Bhubaneswar|India|https://usa3.fastcast4u.com/proxy/odiaradio/stream
+Kalinga Bharati 90.0 FM (KIIT University)|Bhubaneswar|India|https://azura.kiit.ac.in/listen/kalinga_bharati/radio.mp3
+Akashvani Bhuj|Bhuj|India|https://radio.wavespb.com/live/39f1810f00b8172a/39f1810f00b8172a.m3u8
+Akashvani Bijapur|Bijapur|India|https://radio.wavespb.com/live/8a8894314ac7be31/8a8894314ac7be31.m3u8
+Akashvani Bikaner|Bikaner|India|https://radio.wavespb.com/live/e2588cb0ff825cd9/e2588cb0ff825cd9.m3u8
+Akashvani Bilaspur|Bilaspur|India|https://radio.wavespb.com/live/10dd6162d75fb6a4/10dd6162d75fb6a4.m3u8
+Akashvani Chandigarh|Chandigarh|India|https://radio.wavespb.com/live/db4a912ff7882d9d/db4a912ff7882d9d.m3u8
+Desh Bhagat Radio 107.8|Chandigarh|India|https://securestreams7.autopo.st/?uri=http://mehramedia.com:9304/;
+Punjabi Beats Radio|Chandigarh|India|https://stream.zenolive.com/qcy86xwg65quv
+Akashvani Chandrapur|Chandrapur|India|https://radio.wavespb.com/live/8469b942291df38f/8469b942291df38f.m3u8
+Maac Radio|Changanassery|India|https://s5.radio.co/s6372f685b/listen
+Akashvani Tamil Nadu|Chennai|India|https://radio.wavespb.com/live/d533f2af4f49bd6f/d533f2af4f49bd6f.m3u8
+Bakthi FM Tamil|Chennai|India|https://listen.openstream.co/3641/audio
+BIG FM 92.7|Chennai|India|http://radios.crabdance.com:8002/4
+ClubHouse Tamil Remix Radio 24/7|Chennai|India|https://liveradio.swaggerbeat.com:8024/stream
+Comforter Radio|Chennai|India|https://s4.radio.co/sd9738032b/listen
+FM Gold Chennai|Chennai|India|https://radio.wavespb.com/live/84ad819b3f45dc08/84ad819b3f45dc08.m3u8
+FM Rainbow Chennai|Chennai|India|https://radio.wavespb.com/live/b20ff2fc0bb34b3d/b20ff2fc0bb34b3d.m3u8
+Global FM 92.3|Chennai|India|https://centova71.instainternet.com/proxy/globalfm?mp=/stream
+Hello FM 106.4|Chennai|India|https://listen.openstream.co/4428/audio
+Radio Beat Extra|Chennai|India|https://listen.openstream.co/4172/audio
+Radio Beat Hindi and Punjabi|Chennai|India|https://listen.openstream.co/7028/audio
+Radio Beat Love Tamil|Chennai|India|https://listen.openstream.co/5770/audio
+Radio Beat Retro|Chennai|India|https://listen.openstream.co/4732/audio
+Radio City 91.1|Chennai|India|http://radios.crabdance.com:8002/5
+Radio Mirchi 98.3|Chennai|India|https://listen.openstream.co/4543/audio
+Suryan FM 93.5|Chennai|India|https://listen.openstream.co/6714/audio
+Tamil Bible Radio|Chennai|India|https://centova71.instainternet.com/proxy/tamilbible?mp=/stream
+Vaanmalar FM|Chennai|India|https://cast4.my-control-panel.com/proxy/vaanmalar2/stream
+VB Tamil Chennai|Chennai|India|https://radio.wavespb.com/live/f893db91dedcb4ab/f893db91dedcb4ab.m3u8
+Akashvani Chhatarpur|Chhatarpur|India|https://radio.wavespb.com/live/f2085bd3baa1df6e/f2085bd3baa1df6e.m3u8
+Radio Deogiri 91.2 FM|Chhatrapati Sambhajinagar|India|https://a7.asurahosting.com/listen/radio_deogiri/radio.mp3
+Akashvani Chhindwara|Chhindwara|India|https://radio.wavespb.com/live/cd036f6c29b7c386/cd036f6c29b7c386.m3u8
+Akashvani Chitradurga|Chitradurga|India|https://radio.wavespb.com/live/c0b739e6443d99be/c0b739e6443d99be.m3u8
+Akashvani Chittorgarh|Chittorgarh|India|https://radio.wavespb.com/live/227618c9892db107/227618c9892db107.m3u8
+Akashvani Churachandpur|Churachandpur|India|https://radio.wavespb.com/live/1b5f328e785c8cf2/1b5f328e785c8cf2.m3u8
+Akashvani Churu|Churu|India|https://radio.wavespb.com/live/c6506b14b519d47c/c6506b14b519d47c.m3u8
+Akashvani Coimbatore|Coimbatore|India|https://radio.wavespb.com/live/a6eec8ec7d6ee49d/a6eec8ec7d6ee49d.m3u8
+FM Rainbow Coimbatore|Coimbatore|India|https://radio.wavespb.com/live/3622d8d5aa1809b2/3622d8d5aa1809b2.m3u8
+Akashvani Cuttack|Cuttack|India|https://radio.wavespb.com/live/fbcc67ea837b6ea7/fbcc67ea837b6ea7.m3u8
+FM Rainbow Cuttack|Cuttack|India|https://radio.wavespb.com/live/e0ad71c249a45867/e0ad71c249a45867.m3u8
+VBS Cuttack|Cuttack|India|https://radio.wavespb.com/live/cde7bdd265f54e70/cde7bdd265f54e70.m3u8
+Radio Awaj 90.8 FM|Dahod|India|https://d25763qrelh4os.cloudfront.net/radioawaj.m3u8
+Akashvani Daltonganj|Daltonganj|India|https://radio.wavespb.com/live/d94a676236c31713/d94a676236c31713.m3u8
+Akashvani Daman|Daman|India|https://radio.wavespb.com/live/c124a58382e75a46/c124a58382e75a46.m3u8
+Akashvani Darbhanga|Darbhanga|India|https://radio.wavespb.com/live/8e074285599ed45d/8e074285599ed45d.m3u8
+Akashvani Dehradun|Dehradun|India|https://radio.wavespb.com/live/355939733d28e2e7/355939733d28e2e7.m3u8
+AmbeCine Radio|Dehradun|India|https://a.tunzilla.com/http://65.109.81.84:8435/stream/;
+Walktalk Radio|Dehradun|India|https://streamasiacdn.atc-labs.com/walktalkradio.aac
+Akashvani Aaradhana|Delhi|India|https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi05/air005_Auto.m3u8
+Awaz-e-Haq World Radio|Delhi|India|https://ahwr.out.airtime.pro/ahwr_a
+FM Gold Delhi|Delhi|India|https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi03/air003_Auto.m3u8
+FM Rainbow Delhi|Delhi|India|https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi02/air002_Auto.m3u8
+Indraprastha|Delhi|India|https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi06/air006_Auto.m3u8
+Radio Divya Jyoti|Delhi|India|https://cast6.asurahosting.com/proxy/divyajyo/stream
+VBS Delhi|Delhi|India|https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi04/air004_Auto.m3u8
+Akashvani Devikulam|Devikulam|India|https://radio.wavespb.com/live/e97acc829da9bf2a/e97acc829da9bf2a.m3u8
+Akashvani Dharamshala|Dharamshala|India|https://radio.wavespb.com/live/c3ae5f110a14d3ba/c3ae5f110a14d3ba.m3u8
+KONGU SAARAL FM|Dharapuram|India|https://a1.asurahosting.com/listen/kongu_saaral_fm/radio.mp3
+Akashvani Dharashiv|Dharashiv|India|https://radio.wavespb.com/live/9292ab34adae1d38/9292ab34adae1d38.m3u8
+Akashvani Dharmapuri|Dharmapuri|India|https://radio.wavespb.com/live/36378083c1be092b/36378083c1be092b.m3u8
+Akashvani Dharwad|Dharwad|India|https://radio.wavespb.com/live/449dcf0b33491e65/449dcf0b33491e65.m3u8
+Akashvani Dhule|Dhule|India|https://radio.wavespb.com/live/c0040b54233d76a1/c0040b54233d76a1.m3u8
+Akashvani Dibrugarh|Dibrugarh|India|https://radio.wavespb.com/live/6db6683f71f6df13/6db6683f71f6df13.m3u8
+Pasumai FM 90.4|Dindigul|India|https://cast6.asurahosting.com/proxy/pasumaifm/stream
+Akashvani Diphu|Diphu|India|https://radio.wavespb.com/live/24092163948ab5d8/24092163948ab5d8.m3u8
+Radio GupShup 94.3 FM|Dispur|India|https://internetradio.gupshupradio.com:8080/?type=mp3
+Radio Dras 90.4 FM|Dras Ghati|India|https://streamasiahlscdn.atc-labs.com/radiodras.m3u8
+Radio Kochi 90 FM|Ernakulam|India|https://streamasiacdn.atc-labs.com/radiokochi.aac
+Radio Maharani 89.6 FM|Faridabad|India|https://streamasiacdn.atc-labs.com/radiomaharani.aac
+Radio Manav Rachna 107.8 FM|Faridabad|India|https://streamasiacdn.atc-labs.com/manavrachna.aac
+Sahakar Radio Gadag|Gadag|India|https://streamasiacdn.atc-labs.com/kvkhulkoti.aac
+Akashvani Gangtok|Gangtok|India|https://radio.wavespb.com/live/a2fa73a479445b3d/a2fa73a479445b3d.m3u8
+Inner Voice Radio|Ghaziabad|India|https://d1ns0xege3ef9w.cloudfront.net/niscortradio.m3u8
+Akashvani Godhra|Godhra|India|https://radio.wavespb.com/live/3fa69e2c950b70e8/3fa69e2c950b70e8.m3u8
+Radio Gyansthali 89.6 FM|Gonda|India|https://streamasiacdn.atc-labs.com/gyansthali.aac
+Radio Rimjhim 90.4 FM|Gopalganj|India|https://streamasiacdn.atc-labs.com/radiorimjhim.aac
+Radio Varsha 90.8 FM|Gopalganj|India|https://mars.streamerr.co/8292/stream
+Akashvani Gorakhpur|Gorakhpur|India|https://radio.wavespb.com/live/90f2250fec262bde/90f2250fec262bde.m3u8
+JIPMER Radio|Gorimedu|India|https://d1d1ao70vmf9ux.cloudfront.net/jipmer.m3u8
+Akashvani Guna|Guna|India|https://radio.wavespb.com/live/e1d62b96207fe4b7/e1d62b96207fe4b7.m3u8
+Gurgaon Ki Awaaz 107.8 FM|Gurugram|India|https://gurgaonradio.out.airtime.pro/gurgaonradio_a
+Radio Read India|Gurugram|India|https://cdn1.mediaisyou.com/readindia.mp3
+Akashvani Guwahati Mahabahu|Guwahati|India|https://radio.wavespb.com/live/d1712a1355f27abb/d1712a1355f27abb.m3u8
+Akashvani Guwahati Pragjyotishpur|Guwahati|India|https://radio.wavespb.com/live/c8a130239e27ded0/c8a130239e27ded0.m3u8
+Akashvani Gwalior|Gwalior|India|https://radio.wavespb.com/live/4934ba16034cf481/4934ba16034cf481.m3u8
+Akashvani Hamirpur FM|Hamirpur|India|https://radio.wavespb.com/live/51244bb8a94ec8ec/51244bb8a94ec8ec.m3u8
+Dhatwal Ki Awaaj|Hamirpur|India|https://streamasiahlscdn.atc-labs.com/radiodhatwal.m3u8
+Akashvani Hassan|Hassan|India|https://radio.wavespb.com/live/9b1044084099f01c/9b1044084099f01c.m3u8
+Akashvani Hazaribagh|Hazaribagh|India|https://radio.wavespb.com/live/db054b48293b8eb4/db054b48293b8eb4.m3u8
+Akashvani Hisar|Hisar|India|https://radio.wavespb.com/live/d3f37eacc0dc6495/d3f37eacc0dc6495.m3u8
+Radio Indradhanush|Hisar|India|https://a12.asurahosting.com/listen/radio_indradhanush/radio.mp3
+Doaba Radio|Hoshiarpur|India|https://cast5.asurahosting.com/proxy/doabarad/stream
+Akashvani Hospet|Hospet|India|https://radio.wavespb.com/live/113d144f4ecf1dd5/113d144f4ecf1dd5.m3u8
+Akashvani Telangana|Hyderabad|India|https://radio.wavespb.com/live/1c701f7b70df2568/1c701f7b70df2568.m3u8
+FM Rainbow Hyderabad|Hyderabad|India|https://radio.wavespb.com/live/3a02c5c035815bb9/3a02c5c035815bb9.m3u8
+Melody Radio|Hyderabad|India|https://a1.asurahosting.com:9580/radio.mp3
+Telugu NRI Radio|Hyderabad|India|https://cast5.asurahosting.com:2199/proxy/telugunr?mp=/stream
+VB Telugu Hyderabad|Hyderabad|India|https://radio.wavespb.com/live/89969ad91f106dde/89969ad91f106dde.m3u8
+Akashvani Imphal Sangai|Imphal|India|https://radio.wavespb.com/live/405d96a245accd64/405d96a245accd64.m3u8
+Akashvani Indore|Indore|India|https://radio.wavespb.com/live/da462cf24c40a65a/da462cf24c40a65a.m3u8
+VBS Indore|Indore|India|https://radio.wavespb.com/live/69e63fd82c38e06a/69e63fd82c38e06a.m3u8
+Akashvani Itanagar|Itanagar|India|https://radio.wavespb.com/live/098c57a7f382c0d4/098c57a7f382c0d4.m3u8
+FM Arun Itanagar|Itanagar|India|https://radio.wavespb.com/live/174624e09dbdcdde/174624e09dbdcdde.m3u8
+Akashvani Jabalpur|Jabalpur|India|https://radio.wavespb.com/live/ccb18878a5e0399a/ccb18878a5e0399a.m3u8
+Akashvani Jabalpur FM|Jabalpur|India|https://radio.wavespb.com/live/aacc7664f1a72d2b/aacc7664f1a72d2b.m3u8
+Akashvani Jagdalpur|Jagdalpur|India|https://radio.wavespb.com/live/aa855ed471f04f02/aa855ed471f04f02.m3u8
+Ajay Radio|Jaipur|India|https://ajayradio.com/stream/radioajay.m3u8
+Akashvani Jaipur|Jaipur|India|https://radio.wavespb.com/live/ad081b4086797344/ad081b4086797344.m3u8
+Box FM Radio|Jaipur|India|https://dhkxi1xp7j48l.cloudfront.net/boxfm.aac
+Jaipur Radio|Jaipur|India|https://streamasiacdn.atc-labs.com/jaipurradio.aac
+Radio Taj|Jaipur|India|https://a9.asurahosting.com/listen/radio_taj/radio.mp3
+VBS Jaipur|Jaipur|India|https://radio.wavespb.com/live/72d34573791c739b/72d34573791c739b.m3u8
+Akashvani Jaisalmer|Jaisalmer|India|https://radio.wavespb.com/live/54f9c9d68de4282b/54f9c9d68de4282b.m3u8
+Akashvani Punjabi|Jalandhar|India|https://radio.wavespb.com/live/5adc4acbbdd1f6cf/5adc4acbbdd1f6cf.m3u8
+Avtar Radio FM 90.4|Jalandhar|India|https://radio.sanbroz.com/radio/8020/radio.mp3
+FM Rainbow Jalandhar|Jalandhar|India|https://radio.wavespb.com/live/027744169f5fad66/027744169f5fad66.m3u8
+Akashvani Jalgaon|Jalgaon|India|https://radio.wavespb.com/live/bd41e24a31710397/bd41e24a31710397.m3u8
+Akashvani Jammu|Jammu|India|https://radio.wavespb.com/live/42c7dca503e95fec/42c7dca503e95fec.m3u8
+Radio Sharda 90.4 FM|Jammu|India|http://s8.voscast.com:7738/
+Akashvani Jamshedpur|Jamshedpur|India|https://radio.wavespb.com/live/c27e3dffec59b473/c27e3dffec59b473.m3u8
+VBS Jamshedpur|Jamshedpur|India|https://radio.wavespb.com/live/ce9c6a3206b624a7/ce9c6a3206b624a7.m3u8
+Akashvani Jeypore|Jeypore|India|https://radio.wavespb.com/live/d59a448c8fa48c21/d59a448c8fa48c21.m3u8
+Akashvani Jhalawar|Jhalawar|India|https://radio.wavespb.com/live/fdba5613a31b678b/fdba5613a31b678b.m3u8
+Akashvani Jhansi|Jhansi|India|https://radio.wavespb.com/live/f8f027390a964141/f8f027390a964141.m3u8
+Akashvani Jodhpur|Jodhpur|India|https://radio.wavespb.com/live/520ec0fb4a9139a7/520ec0fb4a9139a7.m3u8
+Akashvani Jodhpur Sun City FM|Jodhpur|India|https://radio.wavespb.com/live/23ae73f45ccdd42d/23ae73f45ccdd42d.m3u8
+Akashvani Jorhat|Jorhat|India|https://radio.wavespb.com/live/202fb3b9e2e3f6f1/202fb3b9e2e3f6f1.m3u8
+Akashvani Jowai|Jowai|India|https://radio.wavespb.com/live/56465e7d42632ff1/56465e7d42632ff1.m3u8
+Radio IBEX Tarana 88.4 FM|Jyotirmath|India|https://streamasiahlscdn.atc-labs.com/radiotarana.m3u8
+Akashvani Kadapa|Kadapa|India|https://radio.wavespb.com/live/26ec521ec4f7c684/26ec521ec4f7c684.m3u8
+Akashvani Kailashahar|Kailashahar|India|https://radio.wavespb.com/live/c84f390b94a07703/c84f390b94a07703.m3u8
+Radio Ala 90.8 FM|Kakinada|India|https://mahi.radioca.st/stream
+Akashvani Kalaburgi (Gulbarga)|Kalaburagi|India|https://radio.wavespb.com/live/9b085f63b2c25275/9b085f63b2c25275.m3u8
+Akashvani Kannur|Kannur|India|https://radio.wavespb.com/live/b82c91a395fc4a7d/b82c91a395fc4a7d.m3u8
+Akashvani Kanpur|Kanpur|India|https://radio.wavespb.com/live/278ca8613f27411e/278ca8613f27411e.m3u8
+FM Rainbow Kanpur|Kanpur|India|https://radio.wavespb.com/live/c0df5324304ad39e/c0df5324304ad39e.m3u8
+Radio Sandesh 90.0 FM|Kantabanji|India|https://streamasiacdn.atc-labs.com/radiosandesh.aac
+Akashvani Karaikal|Karaikal|India|https://radio.wavespb.com/live/51065e9e2f00e83e/51065e9e2f00e83e.m3u8
+Akashvani Kargil|Kargil|India|https://radio.wavespb.com/live/283b994f330d1e21/283b994f330d1e21.m3u8
+Akashvani Karwar|Karwar|India|https://radio.wavespb.com/live/723ab703b250900f/723ab703b250900f.m3u8
+MuthNabi Radio|Kasaragod|India|https://cast4.my-control-panel.com/proxy/muthnabi/stream
+Radio Chinar 90.4 FM|Kashmir|India|https://d3413g2ooyoexr.cloudfront.net/radiochinar.m3u8
+Akashvani Kathua|Kathua|India|https://radio.wavespb.com/live/b4173082e8f5e716/b4173082e8f5e716.m3u8
+Akashvani Keonjhar|Keonjhar|India|https://radio.wavespb.com/live/e1afe27f9ccb5046/e1afe27f9ccb5046.m3u8
+Honey Chat FM|Kerala|India|https://honeychat.in/radio/8010/radio.mp3
+Karala FM|kerala|India|https://sp14.instainternet.com/8074/;
+Akashvani Khandwa|Khandwa|India|https://radio.wavespb.com/live/76260628792d0528/76260628792d0528.m3u8
+Radionev|Khor|India|https://a7.asurahosting.com/listen/radionev/radio.mp3
+Akashvani Kochi|Kochi|India|https://radio.wavespb.com/live/70400e7510e87cdf/70400e7510e87cdf.m3u8
+FM Rainbow Kochi|Kochi|India|https://radio.wavespb.com/live/7df6f2a8c3c4d33b/7df6f2a8c3c4d33b.m3u8
+Green Radio|Kochi|India|https://gains.reviveradio.net/proxy/greenradio?mp=/stream
+Zone Malayalam Radio|Kochi|India|https://lovecareradio.radioca.st/stream
+Akashvani Kodaikanal|Kodaikanal|India|https://radio.wavespb.com/live/eef8fc0421c2cc48/eef8fc0421c2cc48.m3u8
+Kodai Aruvi FM Kodaikanal|Kodaikanal|India|https://cast6.asurahosting.com/proxy/kodaiaruvifm/stream
+Kodai City FM|Kodaikanal|India|https://listen.openstream.co/6812/audio
+Kodai Saral FM|Kodaikanal, Tamil Nadu|India|https://server1.mahamediacast.com/proxy/kodaisaralfm/stream
+Akashvani Kohima|Kohima|India|https://radio.wavespb.com/live/f5861f9687811aae/f5861f9687811aae.m3u8
+FM Tragopan Kohima|Kohima|India|https://radio.wavespb.com/live/fff99886b825e2ae/fff99886b825e2ae.m3u8
+Akashvani Kokrajhar|Kokrajhar|India|https://radio.wavespb.com/live/f6fa349221f25803/f6fa349221f25803.m3u8
+Akashvani Kolhapur|Kolhapur|India|https://radio.wavespb.com/live/7f050cef66718f7a/7f050cef66718f7a.m3u8
+Akashvani Bangla|Kolkata|India|https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol07/air071_Auto.m3u8
+Akashvani Kolkata Geetanjali|Kolkata|India|https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol01/air065_Auto.m3u8
+Akashvani Kolkata Sanchayita|Kolkata|India|https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol02/air066_Auto.m3u8
+FM Gold Kolkata|Kolkata|India|https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol06/air070_Auto.m3u8
+FM Rainbow Kolkata|Kolkata|India|https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol05/air069_Auto.m3u8
+FNF.FM Radio|Kolkata|India|https://eu6.fastcast4u.com/proxy/arrahm00?mp=/1
+Hindi Desi Bollywood Evergreen Hits|Kolkata|India|https://cast2.asurahosting.com/proxy/hindi/stream
+VBS Kolkata|Kolkata|India|https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol04/air068_Auto.m3u8
+Akashvani Maitree|Kolkata (Chinsurah)|India|https://d3r9rhourdc02u.cloudfront.net/assets/radio/airkol03/air067_Auto.m3u8
+Community Radio Benziger 107.8|Kollam|India|https://icecast.octosignals.com/benziger
+Rafa Radio|Kollam|India|https://gains.reviveradio.net/proxy/rafaradio?mp=/stream
+Akashvani Kota|Kota|India|https://radio.wavespb.com/live/b5004d73a5aa6787/b5004d73a5aa6787.m3u8
+Akashvani Kothagudem|Kothagudem|India|https://radio.wavespb.com/live/8416764ec0889597/8416764ec0889597.m3u8
+Akashvani Kotputli|Kotputli|India|https://radio.wavespb.com/live/db62c9a589f741ac/db62c9a589f741ac.m3u8
+Ashraya FM 90|Kottarakara|India|https://fm.ashrayafm90.com/ashrayafm
+Radio Mangalam 91.2|Kottayam|India|http://radiomangalam.in:8000/stream
+Vani Online Radio Kovilpatti|Kovilpatti|India|https://cast6.asurahosting.com/proxy/vaniradi/stream
+Akashvani Calicut|Kozhikode|India|https://radio.wavespb.com/live/8321393de70015fc/8321393de70015fc.m3u8
+Akashvani Kozhikode Real FM|Kozhikode|India|https://radio.wavespb.com/live/b69c296065db7627/b69c296065db7627.m3u8
+Radio Kullu 90.4 FM|Kullu|India|https://dhkxi1xp7j48l.cloudfront.net/radiokullu.aac
+Radio Kundapura 89.6 FM|Kundapura|India|https://streamasiacdn.atc-labs.com/kundapura.aac
+Akashvani Kurnool|Kurnool|India|https://radio.wavespb.com/live/57d77b93b7580e24/57d77b93b7580e24.m3u8
+Akashvani Kurseong|Kurseong|India|https://radio.wavespb.com/live/1f781b48497e67d3/1f781b48497e67d3.m3u8
+Akashvani Kurukshetra|Kurukshetra|India|https://radio.wavespb.com/live/f71ea3f12ae3111c/f71ea3f12ae3111c.m3u8
+Akashvani Leh|Leh|India|https://radio.wavespb.com/live/f0dd9a4b04d3df3f/f0dd9a4b04d3df3f.m3u8
+Akashvani Lucknow|Lucknow|India|https://radio.wavespb.com/live/75c01e54cb46ad29/75c01e54cb46ad29.m3u8
+BBD 90.8 FM|Lucknow|India|https://d2mikqnsfbn9hw.cloudfront.net/bbdradioone.m3u8
+BBD FM 90.8 (BBD University)|Lucknow|India|http://streamasiacdn.atc-labs.com/bbdradioone.aac
+FM Rainbow Lucknow|Lucknow|India|https://radio.wavespb.com/live/81c465a355a1ea65/81c465a355a1ea65.m3u8
+Akashvani Ludhiana|Ludhiana|India|https://radio.wavespb.com/live/1a7150879f9e362c/1a7150879f9e362c.m3u8
+Gurdwara Dukh Niwaran Sahib|Ludhiana|India|https://radio.sikhnet.com/proxy/channel10/live
+Akashvani Lunglei|Lunglei|India|https://radio.wavespb.com/live/3ab311dc7cdb60a1/3ab311dc7cdb60a1.m3u8
+MITS Radio 90.8 CR|Madanapalle|India|https://streamasiacdn.atc-labs.com/mitsradio.aac
+Akashvani Madikeri|Madikeri|India|https://radio.wavespb.com/live/5f58506ab7d090ec/5f58506ab7d090ec.m3u8
+Aaruthal FM|Madurai|India|https://centova71.instainternet.com/proxy/aaruthalfm?mp=/stream
+Akashvani Madurai|Madurai|India|https://radio.wavespb.com/live/5c28fdbb318c1f13/5c28fdbb318c1f13.m3u8
+Akashvani Madurai FM|Madurai|India|https://radio.wavespb.com/live/f910c4cf0415b953/f910c4cf0415b953.m3u8
+Madurai Voice FM|Madurai|India|https://maduraivoicefm-prabak78.radioca.st/stream
+A.R. Rahman|maharashtra|India|https://drive.uber.radio/uber/bollywoodarrahman/icecast.audio
+Amit Trivedi|maharashtra|India|https://drive.uber.radio/uber/bollywoodamittrivedi/icecast.audio
+Radio CU|Malappuram|India|https://cast1.my-control-panel.com/proxy/radioculive/stream.mp3
+Radio Me Classic|Malappuram|India|https://freestream.hu:9500/radiome
+Revive Radio English|Manali|India|https://gains.reviveradio.net/proxy/reviveradioenglish/stream
+Revive Radio Hindi|Manali|India|https://gains.reviveradio.net/proxy/reviveradiohindi/stream
+Radio Mattoli 90.4 FM|Mananthavady|India|https://cast1.my-control-panel.com/proxy/radiomattoli/stream
+Akashvani Mangalore|Mangalore|India|https://radio.wavespb.com/live/3c522579906d4dcb/3c522579906d4dcb.m3u8
+Radio Daijiworld|Mangalore|India|https://26343.live.streamtheworld.com/SAM08AAC013_SC
+Radio Sarang 107.8 FM|Mangaluru|India|https://cast1.asurahosting.com/proxy/deltaast/stream
+Akashvani Manjeri|Manjeri|India|https://radio.wavespb.com/live/58390a2ed33cea4a/58390a2ed33cea4a.m3u8
+Sargakshetra FM 89.6|Mannanam|India|https://icecast.octosignals.com/sargakshetrafm
+Brahm Bunga Dodra Radio|Mansa|India|https://s8.voscast.com:8475/stream
+Akashvani Markapur|Markapur|India|https://radio.wavespb.com/live/b11784e3b37b7620/b11784e3b37b7620.m3u8
+Akashvani Mathura|Mathura|India|https://radio.wavespb.com/live/5e42265becd8a816/5e42265becd8a816.m3u8
+Radio Sanskriti 91.2 FM|Mathura|India|https://www.sanskriti.edu.in/pdf/jingle1.wav
+Radio Uday 89.6 FM|Miraj|India|https://dhkxi1xp7j48l.cloudfront.net/radiouday.aac
+Akashvani Mokokchung|Mokokchung|India|https://radio.wavespb.com/live/4bf7a85c38f41705/4bf7a85c38f41705.m3u8
+FM Moradabad 89.6 MHz|Moradabad|India|https://streamasiacdn.atc-labs.com/fmmoradabad.aac
+Akashvani Mount Abu|Mount Abu|India|https://radio.wavespb.com/live/550cfb9bbee7b16d/550cfb9bbee7b16d.m3u8
+Acharya 90 FM|Mumbai|India|https://streamasiacdn.atc-labs.com/acharya90fmmum.aac
+Akashvani Marathi Mumbai Asmita|Mumbai|India|https://d3r9rhourdc02u.cloudfront.net/assets/radio/airmum04/air052_Auto.m3u8
+BBM Radio Baaton Baaton Mein (Amity Mumbai)|Mumbai|India|https://gains.reviveradio.net/proxy/bbmradio/stream
+Big FM 106.2 Radio|Mumbai|India|https://funasia.streamguys1.com/live4
+Bollyhits Gold Radio|Mumbai|India|https://radio.bollyhitsradio.com/listen/bollyhits_gold/radio.mp3
+Bollyhits Joy Radio|Mumbai|India|https://radio.bollyhitsradio.com/listen/bollyhits_joy/radio.mp3
+Bollyhits Nadeem Shravan Melodies|Mumbai|India|https://radio.bollyhitsradio.com/listen/bollyhits_-_nadeem_shravan_melodies/radio.mp3
+BollyHits Radio|Mumbai|India|http://radio.bollyhitsradio.com:8020/192kbps.mp3
+Bollywood Mix Radio|Mumbai|India|https://drive.uber.radio/uber/bollywoodmix/icecast.audio
+Bombay Hott Radio|Mumbai|India|https://ec5.yesstreaming.net:2555/stream
+Cricket Commentary|Mumbai|India|https://a12.asurahosting.com:7100/radio.mp3
+Easy 70's radio|Mumbai|India|https://streaming.exclusive.radio/uber/easy70/icecast.audio
+FM Gold Mumbai|Mumbai|India|https://d3r9rhourdc02u.cloudfront.net/assets/radio/airmum01/air049_Auto.m3u8
+FM Rainbow Mumbai|Mumbai|India|https://d3r9rhourdc02u.cloudfront.net/assets/radio/airmum02/air050_Auto.m3u8
+Radio Zindagi Devotional|Mumbai|India|https://us9.maindigitalstream.com/ssl/7011
+Samvadita Mumbai|Mumbai|India|https://d3r9rhourdc02u.cloudfront.net/assets/radio/airmum03/air051_Auto.m3u8
+VBS Mumbai|Mumbai|India|https://d3r9rhourdc02u.cloudfront.net/assets/radio/airmum05/air053_Auto.m3u8
+Akashvani Murshidabad|Murshidabad|India|https://radio.wavespb.com/live/47a45f818dd9203b/47a45f818dd9203b.m3u8
+Radio SD 90.8 FM|Muzaffarnagar|India|https://uk2.internet-radio.com/proxy/radiosdapp?mp=/stream
+Akashvani Mysuru|Mysuru|India|https://radio.wavespb.com/live/9d18e57ddfb1d4b4/9d18e57ddfb1d4b4.m3u8
+Jnana Dhwani 90.8 FM|Mysuru|India|https://streamasiacdn.atc-labs.com/metradio.aac
+Akashvani Nagaon|Nagaon|India|https://radio.wavespb.com/live/f2619d605f469c55/f2619d605f469c55.m3u8
+Akashvani Nagaur|Nagaur|India|https://radio.wavespb.com/live/09cb9a0f39768901/09cb9a0f39768901.m3u8
+FM Nagercoil Kumari|Nagercoil|India|https://radio.wavespb.com/live/10c64309264eb009/10c64309264eb009.m3u8
+ISKCON Nagercoil Radio|Nagercoil|India|https://iskconnagercoil.com/webdio
+Radio Naggar 89.6 FM|Naggar|India|http://s3.voscast.com:11194/stream
+Akashvani Nagpur|Nagpur|India|https://radio.wavespb.com/live/84ad8273437552d7/84ad8273437552d7.m3u8
+VBS Nagpur|Nagpur|India|https://radio.wavespb.com/live/019f90c3d79daeb9/019f90c3d79daeb9.m3u8
+Akashvani Najibabad|Najibabad|India|https://radio.wavespb.com/live/4aaa85cab056e9c1/4aaa85cab056e9c1.m3u8
+Akashvani Nanded|Nanded|India|https://radio.wavespb.com/live/111df0bc650820de/111df0bc650820de.m3u8
+Akashvani Nasik|Nasik|India|https://radio.wavespb.com/live/810a1db2ef684745/810a1db2ef684745.m3u8
+Live News 24x7|National|India|https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi01/air001_Auto.m3u8
+Raagam|National|India|https://d3r9rhourdc02u.cloudfront.net/assets/radio/airbang04/air036_Auto.m3u8
+Vividh Bharati|National|India|https://radio.wavespb.com/live/146ed6ec6dea5a24/146ed6ec6dea5a24.m3u8
+FM Simahapuri Nellore|Nellore|India|https://radio.wavespb.com/live/8bc9175bb717c13b/8bc9175bb717c13b.m3u8
+Akhand Path Radio|New Delhi|India|https://punjabrocks.com:9968/;
+Dream Pop Radio|New Delhi|India|https://tower.hayva.ru/pcz9a-96
+Hello Telugu radio|New Delhi|India|https://play.radioking.io/hello-telugu
+Ibiza Club radio|New Delhi|India|https://tower.hayva.ru/daczk-96
+Radio Masih|New Delhi|India|https://gains.reviveradio.net/proxy/radiomasih?mp=/stream
+Sikh Katha Radio|New Delhi|India|https://punjabrocks.com:9978/;
+Sikh Kirtan Radio|New Delhi|India|https://punjabrocks.com:9958/;
+Sports Flashes Bangla Radio|New Delhi|India|https://s3.voscast.com:11173/1
+Vogue Dance Radio|New Delhi|India|https://tower.hayva.ru/laade-96
+Akashvani Nizamabad|Nizamabad|India|https://radio.wavespb.com/live/5d9989b5189a8f4a/5d9989b5189a8f4a.m3u8
+Aajtak News Radio|NOIDA|India|https://aajtaklive-amd.akamaized.net/hls/live/2014416/aajtak/aajtaklive/live_180p/chunks.m3u8
+Akashvani Obra|Obra|India|https://radio.wavespb.com/live/6a6133146118961c/6a6133146118961c.m3u8
+4 lobos bollywood radio|Online|India|https://puma.streemlion.com:4130/stream
+89-4-tamil-fm|Online|India|https://centova.aarenworld.com/proxy/894tamilfm/stream
+93.5 jamshedpur|Online|India|https://stream-281.surfernetwork.com/9phrkb1e3v8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5cGhya2IxZTN2OHV2IiwiaG9zdCI6InN0cmVhbS0yODEuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJIc2hqLVN5dVJoMm5ZZ0Fvbi1Fbm13IiwiaWF0IjoxNzkzMTE2MDcxLCJleHAiOjE3OTMxMTYxMzF9.NyLqCeI1zRJzbG5WcSSBHDNUC07p0mSR-O9hsmopGUk
+a9radionewhits|Online|India|https://a9newhits-a9media.radioca.st/stream
+a9radiooldhits|Online|India|https://a9oldhits-a9media.radioca.st/stream
+aaha-radio|Online|India|https://s2.radio.co/s3801784f1/listen
+Aanmeega_Sudar|Online|India|https://stream-289.surfernetwork.com/ymkr7th4f2zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5bWtyN3RoNGYyenV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJZNmNQQ3AteVJVbXRTSks2dVdlNXVBIiwiaWF0IjoxNzg0NTI4NzY1LCJleHAiOjE3ODQ1Mjg4MjV9.-PYWGdeUiHa1nlERt-tUNoOnxWj-FgqTK3i2Oi5sQ9s
+aasmanradio|Online|India|https://aasman_radio.ice.infomaniak.ch/aasmanradio.mp3
+abeeradio|Online|India|https://abee.radioca.st/stream
+abinayamfm|Online|India|https://usa11.fastcast4u.com/proxy/ajaydk?mp=/;
+aby_tamil_fm|Online|India|https://stream-179.surfernetwork.com/nam8d1h6gxquv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJuYW04ZDFoNmd4cXV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJuWWNjVVJsWFNLV0dIdmRrS1ZKQXpBIiwiaWF0IjoxNzg0NTMwOTk3LCJleHAiOjE3ODQ1MzEwNTd9.K7Ee7vExj1audPeIkkO4lbFBr7LXgNwoG4pkwD4d1kE
+Acoustic Alternative|Online|India|https://usa3.fastcast4u.com/proxy/jkpanda06/stream/
+AIR Nagercoil|Online|India|https://air.pc.cdn.bitgravity.com/air/live/pbaudio129/chunklist.m3u8
+airmalayalam|Online|India|https://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8
+airtelugu|Online|India|https://air.pc.cdn.bitgravity.com/air/live/pbaudio032/playlist.m3u8
+Aivox|Online|India|https://usa14.fastcast4u.com/proxy/aivox?mp=/1
+akaramradio|Online|India|https://globalwebmusic.com/akaram.mp3
+Akashvani Chhatrapati Sambhaji Nagar|Online|India|https://radio.wavespb.com/live/0aa149c510dd74a3/0aa149c510dd74a3.m3u8
+Akashvani FM Raipur|Online|India|https://radio.wavespb.com/live/425403fbfe2280f4/425403fbfe2280f4.m3u8
+amenradio|Online|India|https://ice7.securenetsystems.net/AMENFM
+americantamilradio|Online|India|https://cp11.serverse.com/proxy/hgsmgluv?mp=/stream
+Amma-Fm|Online|India|https://stream-176.surfernetwork.com/amp1qadecchvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhbXAxcWFkZWNjaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJfUHA1bE93NlNRMk55bTg2bG9uMHV3IiwiaWF0IjoxNzg0NTI2Mjg1LCJleHAiOjE3ODQ1MjYzNDV9.Ofe0vRsrMX41iMh9rZe_LNXFMu99ZReEIt6qaY8Pzjw
+amorfm|Online|India|https://amorfm_192.streampartner.nl/stream
+Ananthapuri FM|Online|India|https://air.pc.cdn.bitgravity.com/air/live/pbaudio229/chunklist.m3u8
+Anurata_FM|Online|India|https://stream-175.surfernetwork.com/ozta21if4wiuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJvenRhMjFpZjR3aXV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJyUkd6M0tLZFNyMlBZZGsyVnhnZjVnIiwiaWF0IjoxNzg0NTMwMTc0LCJleHAiOjE3ODQ1MzAyMzR9.Khjm_0DYMavj313kQ8M2rYQZDPcBu-rj5u9LKtSdsw8
+AR RADIO|Online|India|https://free.rcast.net/200660
+Arijit Singh|Online|India|https://drive.uber.radio/uber/bollywoodaruitsingh/icecast.audio
+arnicityfm|Online|India|https://usa9.fastcast4u.com/proxy/arnifm?mp=/1
+Arul vakku FM|Online|India|https://stream.arulvakku.com/radio/8000/radio.mp3
+asianfeverfm|Online|India|https://radio.canstream.co.uk:8115/live.mp3
+Best fm.|Online|India|https://radio.mbconline.xyz/hls/bestfm.m3u8
+Bhajans Radio Guyana|Online|India|https://s5.citrus3.com:8148/stream
+Bhakti World Media Shri Ram|Online|India|https://dard.out.airtime.pro/dard_a
+Bhaktisudha|Online|India|https://n0a.radiojar.com/cfqyfcspcv8uv
+Bhaktiworld Media Hanuman Ji|Online|India|https://2bhanuman.out.airtime.pro:8000/2bhanuman_a
+Bhaktiworld Media Sai Baba|Online|India|https://iskon2b.out.airtime.pro:8000/iskon2b_a
+bharatfm|Online|India|https://s2.radio.co/s44bb88930/listen#.mp3?ver=997168
+Bollywood 2000's|Online|India|https://2.mystreaming.net/uber/bollywood2000s/icecast.audio
+Bollywood 2000's Radio|Online|India|https://drive.uber.radio/uber/bollywood2000s/icecast.audio
+Bollywood 2010's|Online|India|https://drive.uber.radio/uber/bollywood2010s/icecast.audio
+Bollywood Alka yagnik|Online|India|https://drive.uber.radio/uber/bollywoodalkayagnik/icecast.audio
+Bollywood Armaan malik|Online|India|https://drive.uber.radio/uber/bollywoodarmaanmalik/icecast.audio
+Bollywood Diwali party|Online|India|https://drive.uber.radio/uber/bollywooddiwali/icecast.audio
+Bollywood Gold Revivals|Online|India|https://stream.zenolive.com/0xsvm1nr7a5tv
+Bollywood Neha kakkar|Online|India|https://drive.uber.radio/uber/bollywoodneharkakkar/icecast.audio
+bollywood Shahrukh khan|Online|India|https://2.mystreaming.net/uber/bollywoodshahrukhkhan/icecast.audio
+Bollywood Shreya ghosal|Online|India|https://drive.uber.radio/uber/bollywoodshreyaghosal/icecast.audio
+bollywood Sonu nigam|Online|India|https://streaming.exclusive.radio/uber/bollywoodsonunigam/icecast.audio
+Bollywood Vishal Shekhar|Online|India|https://drive.uber.radio/uber/bollywoodvishalandshekhar/icecast.audio
+Bollywood Workout|Online|India|https://drive.uber.radio/uber/bollywoodworkout/icecast.audio
+bollywoodandbeyond|Online|India|https://s6.yesstreaming.net/proxy/john1237?mp=/live
+bollywooddance|Online|India|https://drive.uber.radio/uber/bollywooddance/icecast.audio
+bolpunjabi|Online|India|https://bolpunjabi-ekamsoftware.radioca.st/stream
+bombaybeats|Online|India|https://strmreg.1.fm/bombaybeats_mobile_mp3
+Brisvaani Radio|Online|India|https://centova71.instainternet.com/proxy/brisvaaniradio?mp=/stream
+Calm|Online|India|https://drive.uber.radio/uber/calm/icecast.audio
+chellam-fm|Online|India|https://sugu.radioca.st/stream/;stream/1
+Club Asia Radio|Online|India|https://s3.citrus3.com:8320/stream
+Dance Asia Radio|Online|India|https://s1.citrus3.com:8124/stream
+Desi Hits 2000s|Online|India|https://www.desizoneradio.com/relay2
+Desi World Radio|Online|India|https://stream.zenolive.com/4mbfcn4mf24tv
+DesiZone Radio|Online|India|https://www.desizoneradio.com/relay1
+Diverse FM|Online|India|https://carol.epichosts.co.uk:8570/;
+dreamzzpunjabiradio|Online|India|https://c7.radioboss.fm/stream/52
+dvnradio|Online|India|https://ice31.securenetsystems.net/DVN
+eaglefm|Online|India|https://streaming.radio.co/sf833cd785/listen
+eastcoastradio|Online|India|https://ecrfm-prabak78.radioca.st/stream
+Easy 96 Radio|Online|India|https://ice8.securenetsystems.net/EASY96
+easy96fm|Online|India|https://ice8.securenetsystems.net/EASY96?type=.mp3
+ebcradio|Online|India|https://ice7.securenetsystems.net/WWTR?
+enteradio|Online|India|https://cast1.my-control-panel.com/proxy/enteradio/stream
+eye-tamil-radio|Online|India|https://streams.radio.co/s937ac5492/listen
+FEBA Online|Online|India|https://listen.radioking.com/radio/557210/stream/616676
+fnffmbollywood|Online|India|https://usa1.fastcast4u.com/proxy/qrekthei?mp=/1
+friendstamilchatfm|Online|India|https://usa3.fastcast4u.com/proxy/dhayanib?mp=/;
+friendstamilfm|Online|India|https://usa15.fastcast4u.com/proxy/tammus00?mp=/;
+funasia|Online|India|https://funasia.streamguys1.com/live-1?_=1596332823914
+Gazal Radio London|Online|India|https://streaming.webhostnepal.com/8018/stream
+germantamilfm|Online|India|https://gtr-unicast2u.radioca.st/stream
+GunjanRadio|Online|India|https://streamasiacdn.atc-labs.com/gunjanradio.aac
+Gurbani Kirtan|Online|India|https://gurbanikirtan.radioca.st/start.mp3
+Hallos Radio|Online|India|https://usa8.fastcast4u.com/proxy/auralradio?mp=/1
+himalradio|Online|India|https://streaming.webhostnepal.com/8020/stream
+Hindi Bible|Online|India|https://stream.zenolive.com/92dg9vsfnueuv
+Hindi Gold Radio|Online|India|https://azuracast.vibesounds.in:8010/radio.mp3
+humsafar|Online|India|https://ice2.securenetsystems.net/HUMSAFAR
+imaifm|Online|India|https://centova71.instainternet.com/proxy/imaifmradio?mp=/stream
+Inbam fm|Online|India|https://stream.radio.co/sf55ced545/listen
+inbathamiloli|Online|India|https://usa7.fastcast4u.com/proxy/ozmediae?mp=/1
+instrumental-music-radio|Online|India|https://azuracast.vibesounds.in:8030/radio.mp3
+isaiolifm|Online|India|https://centova71.instainternet.com/proxy/isaiolifmadmin?mp=/stream&1691245966241
+Jay Maa Tarini Radio|Online|India|https://usa3.fastcast4u.com/proxy/lopita00086/stream
+jcbroadcast|Online|India|https://eu9.fastcast4u.com/proxy/simon?mp=/1
+jeifm|Online|India|https://usa3.fastcast4u.com/proxy/jeifm?mp=/1
+Just Odisha Radio|Online|India|https://stream-282.surfernetwork.com/06k46a9mk98uv
+Kaathoram Live|Online|India|https://c30.radioboss.fm/stream/560
+Kalai Fm-TAMIL|Online|India|https://stream.zenolive.com/2vghnwshsqzuv.aac
+kolkata|Online|India|https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio055/hlspbaudio05564kbps.m3u8
+Kripalu Bhakti Dhara Radio|Online|India|https://kbd.out.airtime.pro/kbd_b
+KRPI Ferndale 1550 AM|Online|India|https://playerservices.streamtheworld.com/api/livestream-redirect/KRPIAM_SC
+London Telugu Radio|Online|India|https://c8.radioboss.fm/stream/33
+luminous-radio|Online|India|https://patmos.cdnstream.com/proxy/luminous/?mp=/stream
+magizhchifm|Online|India|https://usa15.fastcast4u.com/proxy/magizhchifm?mp=/1
+minnalfm|Online|India|https://playerservices.streamtheworld.com/api/livestream-redirect/MINNAL_FMAAC.aac
+Mirchi Love (web feed, not a city simulcast)|Online|India|https://drive.uber.radio/uber/bollywoodlove/icecast.audio
+Mirchi Love Hindi (web feed lrbollywood)|Online|India|https://drive.uber.radio/uber/lrbollywood/icecast.audio
+Mirchi Top 20 (web channel, not a city simulcast)|Online|India|https://drive.uber.radio/uber/bollywoodnow/icecast.audio
+mixify|Online|India|https://server.mixify.in/listen/evergreen/radio.mp3
+Mixify 90's Hits|Online|India|https://server.mixify.in/listen/listen/radio.mp3
+Mixify Bengali Hits|Online|India|https://server.mixify.in/listen/bangla/radio.mp3
+Mixify English Hits|Online|India|https://server.mixify.in/listen/english/radio.mp3
+Mixify Hindi Hits|Online|India|https://server.mixify.in/listen/new_hits/radio.mp3
+Mohan Radio|Online|India|https://psrlive4.listenon.in/mohan?station=mohanradio
+muthamil-fm-88-9-hd3|Online|India|https://ec4.yesstreaming.net:1990/stream
+nakshatraradio|Online|India|https://playerservices.streamtheworld.com/api/livestream-redirect/NAKSHATRA_S01AAC_SC
+Namm radio Kannada|Online|India|https://stream.zenolive.com/bbs8prb015quv
+nanban-fm|Online|India|https://nanbanfm-unicast2u.radioca.st/stream
+nesaganam|Online|India|https://usa9.fastcast4u.com/proxy/nesaganam?mp=/1
+New Hits of Bollywood|Online|India|https://stream-291.surfernetwork.com/rqqps6cbe3quv
+News Radio Hindi (न्यूज़ रेडियो हिंदी)|Online|India|https://a1.asurahosting.com/listen/news_radio_hindi/radio.mp3
+News Radio Malayalam (ന്യൂസ് റേഡിയോ മലയാളം)|Online|India|https://a1.asurahosting.com/listen/news_radio_malayalam/radio.mp3
+njsunriseradio|Online|India|https://njsunrise.out.airtime.pro/njsunrise_a
+Nostalgic Bollywood 90s|Online|India|https://www.desizoneradio.com/relay3
+oli-fm|Online|India|https://playerservices.streamtheworld.com/api/livestream-redirect/OLI968FMAAC.aac
+Om Radio Singapore|Online|India|https://playerservices.streamtheworld.com/api/livestream-redirect/OMRADIO_S01AAC_SC
+Peace Radio|Online|India|https://peaceradio.out.airtime.pro/peaceradio_a
+Pew Hits Desi|Online|India|https://pewhits.duckdns.org/stream/pewhitsdesi
+Pew_Hits|Online|India|https://pewhits.duckdns.org/stream/pewhits
+pudugai-isai-fm|Online|India|https://pudhugaisaifm-prabak78.radioca.st/stream
+Radio 24|Online|India|https://s7.everestcast.com:1155/stream
+Radio 4 Public Health|Online|India|https://cast4.my-control-panel.com/proxy/demo4usv/live
+Radio 90.5 FM|Online|India|https://ice42.securenetsystems.net/CR90
+Radio AmchiKONKANI|Online|India|https://eu9.fastcast4u.com/proxy/alfagodwin?mp=/1
+Radio AMR Kannada|Online|India|https://stream.zenolive.com/7g8axtgtsg0uv
+Radio Azad|Online|India|https://usa2.fastcast4u.com/proxy/jgivvimk?mp=/1
+Radio Bangla Net|Online|India|https://playerservices.streamtheworld.com/api/livestream-redirect/SP_R3563475_SC
+Radio Beat Malayalam|Online|India|https://listen.openstream.co/3372/audio
+RADIO daijiworld Konkani (कोन्कनि ಕೊ೦ಕಣಿ )|Online|India|https://radio.garden/api/ara/content/listen/wnpDPXNr/channel.mp3
+Radio Dhanjee|Online|India|https://mars.streamerr.co/8154/stream
+Radio Digital Malayali|Online|India|https://radio.digitalmalayali.in/listen/stream/radio.mp3
+Radio DS mumbai|Online|India|https://streamasiacdn.atc-labs.com/radiods.aac
+RADIO FUERZA 3|Online|India|https://vivo.miradio.in:7039/live
+Radio Gaana|Online|India|https://sp14.instainternet.com/8044/stream
+Radio Hotstar|Online|India|https://leo.streamerr.co/8004/stream
+Radio Islam|Online|India|https://radioislamin.out.airtime.pro/radioislamin_a
+Radio Keral|Online|India|https://ice31.securenetsystems.net/RADIOKERAL
+Radio Khushbu|Online|India|https://radio.pblab.in/radiokhushbu
+Radio Krishna|Online|India|https://millenniumhits.out.airtime.pro:8000/millenniumhits_a?fbclid=IwAR0qP_F8RgDCq3gX8g7U8Dmm_uZedtPrqxCf8iIDAW5Jcd5ktA0XMs6BJu4
+Radio Manpasand|Online|India|https://c5.radioboss.fm:18125/stream
+Radio Mata Ji (Durga Laxmi)|Online|India|https://ibadat.out.airtime.pro/ibadat_a?fbclid=IwAR2lnBbSVZVTRowXxo0eAfNP98LktcxgsqUaxNrCBmqjgmkGYWoDj11Zy7o
+Radio Nagpur Live|Online|India|https://a6.asurahosting.com:8360/radio.mp3
+Radio Naya Andaz|Online|India|https://radionayaandaz.out.airtime.pro/radionayaandaz_a
+Radio Nyra USA|Online|India|https://streams.radio.co/s8d06d0298/listen
+Radio Raibar Live|Online|India|https://cdn1.mediaisyou.com/radioraibar.mp3
+Radio sgmasti|Online|India|https://streamasiacdn.atc-labs.com/radiosgmasti.aac
+Radio Suno 1024 FM|Online|India|https://eu8.fastcast4u.com/proxy/clyedupq/stream
+Radio Terna 90.4 FM|Online|India|https://radio.garden/api/ara/content/listen/MzpZd2nQ/channel.mp3
+Radio Tirur|Online|India|https://sonic01.instainternet.com/8002/stream
+Radio Udaan|Online|India|https://stream.radioudaan.com/listen/radio_udaan/radio.mp3
+radio90fm|Online|India|https://ice42.securenetsystems.net/CR90?type=.mp3
+radiocaravan|Online|India|https://stream.voxx.pro/radio/8260/radio.mp3
+radiocentral|Online|India|https://casper.radioca.st/stream
+radiofaza|Online|India|https://radiocast.cr8tive-digital.com/radiofaza
+radiogirmit|Online|India|https://stream.radiojar.com/g6dgm6m6p3hvv
+radiomediavillage|Online|India|https://443-1.autopo.st/183/stream
+radioparamankurichi|Online|India|https://vpmurugun.radioca.st/stream
+radiosangamuk|Online|India|https://streaming.radio.co/s58948a3f0/listen
+radiozindagi|Online|India|https://us9.maindigitalstream.com/ssl/RadioZindagi
+Rangeela Radio|Online|India|https://rangeelaradio.radioca.st/;
+Recast FM|Online|India|https://usa8.fastcast4u.com/proxy/auralradio?mp=/1/;stream.mp3
+RED FM Vancouver 89.1 FM / 93.1FM|Online|India|https://ice24.securenetsystems.net/CKYE
+REPLAY NEWS - हिन्दी 【हर 5 मिनट पर खबरों वाला रेडियो】|Online|India|https://replaynewshi.ice.infomaniak.ch/replaynewshi-128.mp3
+roobam-fm|Online|India|https://s3.radio.co/sadfae7495/listen
+sahara-fm|Online|India|https://azuracast.vibesounds.in:8000/radio.mp3
+Sangeet Samvaad|Online|India|https://ample.radiojar.com/7mh06pa8uwzuv
+sangeetfm|Online|India|https://www.radiomast.io/stream/22e2c991-fc0c-4242-8cba-0a64d0aea809/listen?_=1
+Shaiva Lahari|Online|India|https://15113.live.streamtheworld.com/SP_R2925215_SC
+Shaivam|Online|India|https://playerservices.streamtheworld.com/api/livestream-redirect/SP_R2925215_SC
+ShripadRadio|Online|India|https://custom-azura1.asurahosting.com/listen/shripadradio/radio.mp3
+Shuddh Desi Radio|Online|India|https://streamer.radio.co/se30891e37/listen
+sirpifm|Online|India|https://sirpifmhd-unicast2u.radioca.st/stream
+Sivan Radio|Online|India|https://sivanradio.radioca.st/stream
+spicefmuk|Online|India|https://spice988fm.radioca.st/stream
+SS Radio Natham|Online|India|https://cast6.asurahosting.com/proxy/ssradio/stream
+subikshafm|Online|India|https://usa8.fastcast4u.com/proxy/subikshafm?mp=/1
+sunriseradio|Online|India|https://stream1.themediasite.co.uk/8070/stream
+Sweety FM|Online|India|https://centova71.instainternet.com/proxy/sweetyfm?mp=/stream2
+swiss-tamil-radio|Online|India|https://usa19.fastcast4u.com/swiss
+taalfm|Online|India|https://radio.mbconline.xyz/hls/tallfm.m3u8
+Taj 92.3 FM|Online|India|https://ice66.securenetsystems.net/TAJ
+Tamil Catholic Radio தமிழ் கத்தோலிக்க வானொலி|Online|India|https://listen.radioking.com/radio/224683/stream/268186
+tamil-panpalai|Online|India|https://tamilpanpalai.radioca.st/ind
+tamilkaterumbufm|Online|India|https://tamilkaterumbufm-prabak78.radioca.st/stream
+tamilrockyfm|Online|India|https://centova71.instainternet.com/proxy/tamilrockyfm?mp=/stream
+thayagamradio|Online|India|https://s3.yesstreaming.net:17045/stream
+thenaruvifm|Online|India|https://thenaruvivaanoli.radioca.st/stream
+thentamilradio|Online|India|https://usa9.fastcast4u.com/proxy/thentamilfm?mp=/;
+Theophony Christian Music Radio|Online|India|https://panel.theophony.com/listen/theophony_tamil_radio/radio.aac
+Theophony English Christian Radio|Online|India|https://stream.theophony.com/listen/theophony_gospel_radio/radio.aac
+Theophony Tamil Christian Radio|Online|India|https://stream.theophony.com/listen/theophony_tamil_radio/radio.aac
+ThirudaN FM|Online|India|https://usa3.fastcast4u.com/proxy/thirudanfm?mp=/1
+tuneindiaradio|Online|India|https://s2.radio.co/se5e166e2f/listen
+Ujala Radio|Online|India|https://stream.ujala.nl/ujala
+Universal Health Radio (हिन्दी)|Online|India|https://radio.universalhealthradio.org/uhr-hi.mp3
+Universal Health Radio (தமிழ்)|Online|India|https://radio.universalhealthradio.org/uhr-ta.mp3
+Universal Health Radio (తెలుగు)|Online|India|https://radio.universalhealthradio.org/uhr-te.mp3
+vagai-tamil-fm|Online|India|https://vtfm2020-vtfm.radioca.st/stream
+vasantham-fm|Online|India|https://cp12.serverse.com/proxy/vasanthamfm?mp=/stream
+VIJAYFM|Online|India|https://vijayfm-prabak78.radioca.st/stream
+worldtoworldradio|Online|India|https://streaming.radio.co/s4f2cc35de/listen
+yugamradio|Online|India|https://s6.yesstreaming.net:19012/stream;
+Akashvani Ooty|Ooty|India|https://radio.wavespb.com/live/e2ac3971fdada7d1/e2ac3971fdada7d1.m3u8
+Ahalia FM 90.4|Palakkad|India|https://cast1.my-control-panel.com/proxy/ahaliafm/stream
+Banas Radio|Palanpur|India|https://d1kddbxhain4yt.cloudfront.net/bkdmradio.m3u8
+FM Rainbow Goa|Panaji|India|https://radio.wavespb.com/live/39dd51a3e97b19b1/39dd51a3e97b19b1.m3u8
+VBS Panaji|Panaji|India|https://radio.wavespb.com/live/b81bbbde96b8e2b9/b81bbbde96b8e2b9.m3u8
+Janvani 90.8 FM|Panoor|India|https://radiosavre.com:8060/radio.mp3
+Magizh FM|Paramakudi|India|https://magizhfm-prabak78.radioca.st/stream
+Akashvani Parbhani|Parbhani|India|https://radio.wavespb.com/live/825fdd17744384f5/825fdd17744384f5.m3u8
+Radio Parbhani 90.8 FM|Parbhani|India|http://85.25.185.202:8074/stream
+Akashvani Pasighat|Pasighat|India|https://radio.wavespb.com/live/464360d5ed44082b/464360d5ed44082b.m3u8
+Akashvani Patiala|Patiala|India|https://radio.wavespb.com/live/8d1636496b33c77e/8d1636496b33c77e.m3u8
+Akashvani Patna|Patna|India|https://radio.wavespb.com/live/c398958b3874b441/c398958b3874b441.m3u8
+FM Rainbow Patna|Patna|India|https://radio.wavespb.com/live/cef8ad34fec1c9d9/cef8ad34fec1c9d9.m3u8
+VBS Patna|Patna|India|https://radio.wavespb.com/live/e82b2584f0277bda/e82b2584f0277bda.m3u8
+Akashvani Pauri|Pauri|India|https://radio.wavespb.com/live/101ea47cdd9c59df/101ea47cdd9c59df.m3u8
+Golden Goa|Ponda|India|https://radio.rixcast.com/radio/8000/radio.mp3
+Akashvani Prayagraj|Prayagraj|India|https://radio.wavespb.com/live/7427fdb9d3f69c5d/7427fdb9d3f69c5d.m3u8
+Akashvani Puducherry|Puducherry|India|https://radio.wavespb.com/live/6b93ba50696fddcd/6b93ba50696fddcd.m3u8
+Divyavani Sanskrit Radio|Puducherry|India|https://divyavani.radioca.st/stream
+FM Rainbow Puducherry|Puducherry|India|https://radio.wavespb.com/live/0e2a3509c6d25e11/0e2a3509c6d25e11.m3u8
+Holy Cross Radio|Puducherry|India|https://s30.radiolize.com/radio/8070/radio.mp3
+Akashvani Pune|Pune|India|https://radio.wavespb.com/live/39d650ca0476a1fe/39d650ca0476a1fe.m3u8
+Akashvani Pune FM|Pune|India|https://radio.wavespb.com/live/7b3a089ab67dcf3c/7b3a089ab67dcf3c.m3u8
+Puneri Awaz 107.8 FM|Pune|India|https://icecast.bkwsu.eu/radio-awaz-pune.mp3
+TGF Radio|Pune|India|https://centova32.instainternet.com/proxy/tejgyan?mp=/stream
+Dhol Radio|Punjab|India|https://radio.dholradio.in/radio
+Hot Now Punjabi Radio|punjab|India|https://s8.voscast.com:7021/stream
+Akashvani Puri FM|Puri|India|https://radio.wavespb.com/live/82893b35c7d1fa49/82893b35c7d1fa49.m3u8
+Akashvani Purnia Bihar|Purnia|India|https://radio.wavespb.com/live/2d4feb204790b6e3/2d4feb204790b6e3.m3u8
+Radio Sai FM Telugu|Puttaparthi|India|https://stream.sssmediacentre.org:8443/telugu
+Akashvani Raichur|Raichur|India|https://radio.wavespb.com/live/e39bab8a1a843e9e/e39bab8a1a843e9e.m3u8
+Akashvani Raigarh|Raigarh|India|https://radio.wavespb.com/live/23671ec22696bc20/23671ec22696bc20.m3u8
+Radio Dhoom 89.6 FM|Raigarh|India|https://servidor37.brlogic.com:7502/live
+Akashvani Chhattisgarh|Raipur|India|https://radio.wavespb.com/live/5ed52a2deec8534e/5ed52a2deec8534e.m3u8
+89.6 FM Radio Rajkot|Rajkot|India|https://a11.asurahosting.com:9210/radio.mp3
+Akashvani Rajkot|Rajkot|India|https://radio.wavespb.com/live/a70ba921067c93ce/a70ba921067c93ce.m3u8
+VBS Rajkot|Rajkot|India|https://radio.wavespb.com/live/0387680fa6c6da33/0387680fa6c6da33.m3u8
+Radio Rocking Rajsamand|Rajsamand|India|https://dhkxi1xp7j48l.cloudfront.net/radiorocking.aac
+Kadal Osai 90.4 FM|Ramanathapuram|India|https://streamasiacdn.atc-labs.com/kadalosaifm.aac
+Akashvani Rampur|Rampur|India|https://radio.wavespb.com/live/bc3b1ad27f1e2fda/bc3b1ad27f1e2fda.m3u8
+Aapan Radio|Ranchi|India|https://radio.aapanradio.com/listen/aapan_radio/radio.mp3
+Akashvani Ranchi|Ranchi|India|https://radio.wavespb.com/live/66b77f1dfee894bc/66b77f1dfee894bc.m3u8
+FM Rainbow Ranchi|Ranchi|India|https://radio.wavespb.com/live/af6f533f997d4ae1/af6f533f997d4ae1.m3u8
+VBS Ranchi|Ranchi|India|https://radio.wavespb.com/live/d839e1ea3f3fd644/d839e1ea3f3fd644.m3u8
+Akashvani Ratnagiri|Ratnagiri|India|https://radio.wavespb.com/live/615b82703c7e8a4c/615b82703c7e8a4c.m3u8
+Radio Garden 90.4 FM|Rayagada|India|https://streamasiahlscdn.atc-labs.com/radiogarden.m3u8
+Akashvani Rewa|Rewa|India|https://radio.wavespb.com/live/f1fadabe736fb80d/f1fadabe736fb80d.m3u8
+Radio Rishikesh FM 90.0|Rishkesh|India|https://s4.voscast.com:9339/stream
+Akashvani Rohtak|Rohtak|India|https://radio.wavespb.com/live/d617676f1e7ac0a1/d617676f1e7ac0a1.m3u8
+Akashvani Rourkela|Rourkela|India|https://radio.wavespb.com/live/6f4b24b6ac501e88/6f4b24b6ac501e88.m3u8
+Radio Kedar 91.2 FM|Rudraprayag|India|https://streamasiacdn.atc-labs.com/radiokedar.aac
+Akashvani Sagar|Sagar|India|https://radio.wavespb.com/live/b60eae3df5a29197/b60eae3df5a29197.m3u8
+Sona FM 107.8|Salem|India|https://streamasiacdn.atc-labs.com/valliapparadio.aac
+Akashvani Mahanadi Sambalpur|Sambalpur|India|https://radio.wavespb.com/live/a6aee9a607d6b17a/a6aee9a607d6b17a.m3u8
+Chetna Radio 90.4 FM|Sangaria|India|https://d2rtzjijbmgh8y.cloudfront.net/chetnaradio.m3u8
+Akashvani Sangli|Sangli|India|https://radio.wavespb.com/live/545fd5bb6cc5929b/545fd5bb6cc5929b.m3u8
+Radio Sugar 90.8 FM|Sangli|India|https://streamasiahlscdn.atc-labs.com/radiosugar.m3u8
+Akoisahib Radio|Sangrur|India|https://eu4.fastcast4u.com/proxy/vijay?mp=/1/;
+Pendu Chamaar|Sangrur|India|https://eu1.fastcast4u.com/proxy/satpal?mp=/1/index;
+Janadhwani 90.8 FM|Saragur|India|https://d3n2o48cmfppr2.cloudfront.net/svymradio.m3u8
+Akashvani Sasaram|Sasaram|India|https://radio.wavespb.com/live/cd626d48acead509/cd626d48acead509.m3u8
+Akashvani Satara|Satara|India|https://radio.wavespb.com/live/6878cc031c86befd/6878cc031c86befd.m3u8
+Mann Deshi Tarang Vahini|Satara|India|https://streamasiahlscdn.atc-labs.com/radiomanndeshi.m3u8
+AKS Radio 90.4 FM|Satna|India|https://servidor40-3.brlogic.com:7232/live
+Akashvani Sawai Madhopur|Sawai Madhopur|India|https://radio.wavespb.com/live/9f2c9cb132d3ae49/9f2c9cb132d3ae49.m3u8
+Akashvani Shahdol|Shahdol|India|https://radio.wavespb.com/live/0f046e291da2017b/0f046e291da2017b.m3u8
+Akashvani Shantiniketan|Shantiniketan|India|https://radio.wavespb.com/live/66249dfecaf80241/66249dfecaf80241.m3u8
+Akashvani North East Livestream|Shillong|India|https://radio.wavespb.com/live/0ce240322bab1873/0ce240322bab1873.m3u8
+Akashvani Shillong|Shillong|India|https://radio.wavespb.com/live/8d920d17847ba75e/8d920d17847ba75e.m3u8
+FM Jongphi Shillong|Shillong|India|https://radio.wavespb.com/live/989abf4a5fee9240/989abf4a5fee9240.m3u8
+Akashvani Shimla|Shimla|India|https://radio.wavespb.com/live/0b6f48bb61b49957/0b6f48bb61b49957.m3u8
+Akashvani Shimla FM|Shimla|India|https://radio.wavespb.com/live/66f234a8585d2fe0/66f234a8585d2fe0.m3u8
+Radio Shivamogga 90.8 FM|Shivamogga|India|https://streamasiacdn.atc-labs.com/radioshivmogga.aac
+Akashvani Shivpuri|Shivpuri|India|https://radio.wavespb.com/live/db8c03f2dcb2e896/db8c03f2dcb2e896.m3u8
+Akashvani Silchar|Silchar|India|https://radio.wavespb.com/live/389a55127e012f97/389a55127e012f97.m3u8
+Akashvani Siliguri|Siliguri|India|https://radio.wavespb.com/live/165856ba98ca031a/165856ba98ca031a.m3u8
+Akashvani Sindhudurg|Sindhudurg|India|https://radio.wavespb.com/live/77aa8f10f47897a3/77aa8f10f47897a3.m3u8
+SS Tamil Radio Sivagangai|Sivaganga|India|https://cast6.asurahosting.com/proxy/sstamilradio/stream
+Sivagangai City FM|Sivaganga, Tamil Nadu|India|https://centova1.dribbcast.com/proxy/sivagangaicityfm?mp=/stream
+Radio Badal Bhojpuri|Siwan|India|https://listen.openstream.co/7423/audio
+Akashvani Solapur|Solapur|India|https://radio.wavespb.com/live/2792d5e06dbdc800/2792d5e06dbdc800.m3u8
+Radio Mangal Dhwani|Solapur|India|https://2radio.shoutcastservices.com/proxy/radiomangal/stream
+Akashvani Sri Vijaya Puram (Port Blair)|Sri Vijaya Puram (Port Blair)|India|https://radio.wavespb.com/live/dc9ff2a05098df5b/dc9ff2a05098df5b.m3u8
+Akashvani Srinagar|Srinagar|India|https://radio.wavespb.com/live/01e2be674a0543a6/01e2be674a0543a6.m3u8
+CITY FM|Srinagar|India|https://stream.aiir.com/hls/kzszmau34jgvv
+Akashvani Surat|Surat|India|https://radio.wavespb.com/live/fc6ce69c53a3d739/fc6ce69c53a3d739.m3u8
+Akashvani Suratgarh|Suratgarh|India|https://radio.wavespb.com/live/1c07d04e88eb31c8/1c07d04e88eb31c8.m3u8
+Akashvani Tawang|Tawang|India|https://radio.wavespb.com/live/0ab7e5a9701ec9e2/0ab7e5a9701ec9e2.m3u8
+Akashvani Tezpur|Tezpur|India|https://radio.wavespb.com/live/9260e7a38d76ffda/9260e7a38d76ffda.m3u8
+Akashvani Tezu|Tezu|India|https://radio.wavespb.com/live/7579db5ef9660a6e/7579db5ef9660a6e.m3u8
+Epphatha Radio|Thalassery|India|https://ephphatha.radioca.st/stream
+Adirai FM 90.4|Thanjavur|India|https://listen.radioking.com/radio/188161/stream/230320
+Deivigam Radio|Thanjavur|India|https://dheivegam-unicast2u.radioca.st/stream
+BAFA Radio|Thiruvalla|India|https://gains.reviveradio.net/proxy/bafaradio/stream
+Radio Kripatheeram|Thiruvalla|India|https://usa3.fastcast4u.com/proxy/radiovoxa?mp=/stream
+Radio Macfast 90.4 FM|Thiruvalla|India|https://icecast.octosignals.com/radiomacfast
+Akashvani Kerala|Thiruvananthapuram|India|https://radio.wavespb.com/live/6ff13de7ea9b53d7/6ff13de7ea9b53d7.m3u8
+Karunasai Radio 91.2 FM|Thiruvananthapuram|India|https://streamasiacdn.atc-labs.com/karunasairadio.aac
+Radio Nellikka|Thiruvananthapuram|India|https://usa20.fastcast4u.com:2130/;
+VB MALAYALAM|Thiruvananthapuram|India|https://radio.wavespb.com/live/ad3a8436a329e2d6/ad3a8436a329e2d6.m3u8
+Luminous Radio English|Thiruvananthapuram, Kerala|India|https://patmos.cdnstream.com/proxy/luminousenglish/?mp=/stream
+Luminous Radio Hindi|Thiruvananthapuram, Kerala|India|https://patmos.cdnstream.com/proxy/luminoushindi/?mp=/stream
+Luminous Radio Live|Thiruvananthapuram, Kerala|India|https://patmos.cdnstream.com/proxy/luminousradiolive/?mp=/stream
+Luminous Radio Tamil|Thiruvananthapuram, Kerala|India|https://patmos.cdnstream.com/proxy/luminousradiotamil/?mp=/stream
+Amudham FM|Thiruvarur|India|https://listen.openstream.co/6789/audio
+June FM 90.8|Thodupuzha|India|https://onair.junefm.in/live
+Thoni FM 91.2|Thonimalai|India|https://centova1.dribbcast.com/proxy/thonifm/stream
+Akashvani Thrissur|Thrissur|India|https://radio.wavespb.com/live/f70fdeca437dc326/f70fdeca437dc326.m3u8
+Hello Radio 90.8 FM|Thrissur|India|https://radio.helloradio.in/radio?_t=1777473922852
+Malayalam Radio|Thrissur|India|https://radiomalayalamfm.com/radio/8000/radio.mp3
+TCR Live Radio|Thrissur|India|https://thenralw.radioca.st/LiveStream
+Akashvani Tiruchirappalli|Tiruchirappalli|India|https://radio.wavespb.com/live/bd8f073da8cde368/bd8f073da8cde368.m3u8
+Akashvani Tiruchirappalli FM|Tiruchirappalli|India|https://radio.wavespb.com/live/340834aaac8e1081/340834aaac8e1081.m3u8
+Thiruneriya Tamilosai|Tiruchirappalli|India|https://15113.live.streamtheworld.com/SP_R2923580_SC
+Akashvani Tirunelveli|Tirunelveli|India|https://radio.wavespb.com/live/ee7f2a29ab3b6bf9/ee7f2a29ab3b6bf9.m3u8
+FM Rainbow Tirunelveli|Tirunelveli|India|https://radio.wavespb.com/live/a8b9f00a52568fbd/a8b9f00a52568fbd.m3u8
+Akashvani Tirupati|Tirupati|India|https://radio.wavespb.com/live/1119aa26b4e9f653/1119aa26b4e9f653.m3u8
+Adithya Tamil Fm|Tiruppur|India|https://adithyatamilfm01.radioca.st/stream.mp3/stream
+Tiruppur FM|Tiruppur|India|https://tiruppurfm-prabak78.radioca.st/stream
+Radio Ginni 90.8 FM|Tonk|India|https://d20pd70fstk857.cloudfront.net/radiodknmu.m3u8
+Akashvani Tura|Tura|India|https://radio.wavespb.com/live/a4c3a057df68d422/a4c3a057df68d422.m3u8
+Akashvani Tuticorin|Tuticorin|India|https://radio.wavespb.com/live/2e8cfad789dc692d/2e8cfad789dc692d.m3u8
+Akashvani Udaipur|Udaipur|India|https://radio.wavespb.com/live/85190aca16096832/85190aca16096832.m3u8
+Akashvani Udaipur FM Lake City|Udaipur|India|https://radio.wavespb.com/live/71d3cbef594e01a9/71d3cbef594e01a9.m3u8
+Akashvani Ujjain|Ujjain|India|https://air.pc.cdn.bitgravity.com/air/live/pbaudio233/playlist.m3u8
+Akashvani Vadodara|Vadodara|India|https://radio.wavespb.com/live/e1c63b2c2b58921f/e1c63b2c2b58921f.m3u8
+Swaminarayan Dhun Radio|Vadodara|India|https://radio.swaminarayanbhagwan.org:8020/radio.mp3
+Akashvani Varanasi|Varanasi|India|https://radio.wavespb.com/live/43290b0b741fd08f/43290b0b741fd08f.m3u8
+Hello Banaras 91.2 FM|Varanasi|India|https://streamasiacdn.atc-labs.com/hellobanaras.aac
+Radio Jaiho|Vellayambalam, Thiruvananthapuram, Kerala|India|https://eu10.fastcast4u.com:14910/;?type=http&nocache=1683743676
+Vividh Bharati Vijayapuram|Vijayapuram|India|https://radio.wavespb.com/live/fbc6b60c0bdf0293/fbc6b60c0bdf0293.m3u8
+Akashvani Andhra Pradesh|Vijayawada|India|https://radio.wavespb.com/live/2d38e3dcb8d4e0a4/2d38e3dcb8d4e0a4.m3u8
+FM Rainbow Vijayawada|Vijayawada|India|https://radio.wavespb.com/live/bad174fd7eac38d0/bad174fd7eac38d0.m3u8
+VB Telugu Vijayawada|Vijayawada|India|https://radio.wavespb.com/live/0beac8e921bbfdbb/0beac8e921bbfdbb.m3u8
+Akashvani Visakhapatnam|Visakhapatnam|India|https://radio.wavespb.com/live/8362d532bd498fd0/8362d532bd498fd0.m3u8
+FM Rainbow Visakhapatnam|Visakhapatnam|India|https://radio.wavespb.com/live/147314c8aedf4389/147314c8aedf4389.m3u8
+Radio Kokila|Visakhapatnam|India|https://radio.sodhini.com/listen/radio_kokila/radio.mp3
+Akashvani Warangal|Warangal|India|https://radio.wavespb.com/live/deae7120a205bfff/deae7120a205bfff.m3u8
+Akashvani Yavatmal|Yavatmal|India|https://radio.wavespb.com/live/b8a30c8945577840/b8a30c8945577840.m3u8
+Akashvani Ziro|Ziro|India|https://radio.wavespb.com/live/1f4ec5a1ea8e9015/1f4ec5a1ea8e9015.m3u8
