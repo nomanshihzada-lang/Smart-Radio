@@ -1,12 +1,12 @@
 {
   "app": "Smart Radio",
-  "version": "1.0.7",
-  "versionCode": 9,
+  "version": "1.0.8",
+  "versionCode": 10,
   "channels": 1435,
   "pakistanChannels": 162,
   "indiaChannels": 1273,
   "developer": "All Technology Update",
   "downloadUrl": "https://raw.githubusercontent.com/nomanshihzada-lang/Smart-Radio/main/SmartRadio.apk.b64",
   "b64Url": "https://raw.githubusercontent.com/nomanshihzada-lang/Smart-Radio/main/SmartRadio.apk.b64",
-  "notes": "Share APK fixed: it now shares as Smart Radio with the proper SmartRadio-v1.0.7.apk file name. Pakistan: 162 channels. India: 1273 channels divided by city. Total: 1435 channels. Channels can be refreshed from GitHub without an app update. Other countries Coming Soon."
+  "notes": "Home and Favourites tabs are now at the bottom of the screen. Pakistan: 162 channels. India: 1273 channels divided by city. Total: 1435 channels. Channels can be refreshed from GitHub without an app update. Other countries Coming Soon."
 }
