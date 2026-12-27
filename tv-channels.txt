@@ -1,0 +1,917 @@
+Dunya News|News|Pakistan|https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8|WORKING
+Dunya News UK|News|Pakistan|https://ukintl.dunyanews.tv/liveuk/ngrp:dunyalive_all/playlist.m3u8|WORKING
+Lahore News|News|Pakistan|https://vcdn.dunyanews.tv/lahorelive/ngrp:lnews_1_all/playlist.m3u8|WORKING
+M News|News|Pakistan|https://cdn.rabta.stream/M-News/index.m3u8|WORKING
+Such TV|News|Pakistan|https://video.primexsports.com/suchnews/live/playlist.m3u8|WORKING
+24 News HD|News|Pakistan|https://cdn4.mjunoon.tv:8087/streamtest/146M/chunks.m3u8|PHONE-TEST
+365 News|News|Pakistan|https://cdn4.mjunoon.tv:8087/streamtest/140M/chunks.m3u8|PHONE-TEST
+92 News HD|News|Pakistan|http://92news.vdn.dstreamone.net/92newshd/92hd/playlist.m3u8|PHONE-TEST
+Aaj News|News|Pakistan|http://115.42.65.142:9981/stream/channelid/750987367|PHONE-TEST
+Abb Takk|News|Pakistan|http://115.42.65.142:9981/stream/channelid/852828604|PHONE-TEST
+ABN News|News|Pakistan|http://115.42.65.142:9981/stream/channelid/966869781|PHONE-TEST
+Aik News|News|Pakistan|https://cdn23lhr.tamashaweb.com:8087/jazzauth/PNN-abr/live/vsat-84H/chunks.m3u8|PHONE-TEST
+ARY News|News|Pakistan|https://arynewsm.aryzap.com/v1/0183ef4f7c260b8ed5941a38bc84/0183ef4fadde0b8ed5941a38bc87/main.m3u8|WORKING
+Capital TV|News|Pakistan|https://cdn.rabta.stream/Capital-TV/index.m3u8|WORKING
+Capital TV (Link 2)|News|Pakistan|https://cdn4.mjunoon.tv:8087/streamtest/111M/chunks.m3u8|PHONE-TEST
+City 41|News|Pakistan|http://163.61.227.29:8000/play/a02r/index.m3u8|PHONE-TEST
+Dawn News|News|Pakistan|http://103.174.5.44:8000/play/a03z/index.m3u8|PHONE-TEST
+Hum News|News|Pakistan|http://103.86.135.164:9981/stream/channelid/2024790699?profile=pass&ticket=CAC87CD3CF8747A13FB03B91C9BE860F93CD615C|PHONE-TEST
+Kohenoor News|News|Pakistan|http://103.250.28.74:8000/play/a00r/index.m3u8|PHONE-TEST
+KTN News|News|Pakistan|https://vodzong.mjunoon.tv:8087/streamtest/KTNNews-151/playlist.m3u8|PHONE-TEST
+Lahore Rang|News|Pakistan|http://103.250.28.74:8000/play/a01q/index.m3u8|PHONE-TEST
+Mashriq TV|News|Pakistan|http://103.250.28.74:8000/play/a02s/index.m3u8|PHONE-TEST
+Metro1 News|News|Pakistan|http://103.250.28.74:8000/play/a04u/index.m3u8|PHONE-TEST
+Neo News|News|Pakistan|https://vodzong.mjunoon.tv:8087/streamtest/Neo-110/playlist.m3u8|PHONE-TEST
+News One|News|Pakistan|https://vodzong.mjunoon.tv:8087/streamtest/NEWS1-128/playlist.m3u8|PHONE-TEST
+ON News HD|News|Pakistan|http://103.250.28.74:8000/play/a046/index.m3u8|PHONE-TEST
+PTV News|News|Pakistan|https://cdn.rabta.stream/PTV-News/index.m3u8|WORKING
+PTV News (Link 2)|News|Pakistan|http://103.250.28.74:8000/play/a017/index.m3u8|PHONE-TEST
+Public News|News|Pakistan|http://103.250.28.74:8000/play/a04g/index.m3u8|PHONE-TEST
+Roze News|News|Pakistan|http://103.250.28.74:8000/play/a01k/index.m3u8|PHONE-TEST
+Samaa TV|News|Pakistan|https://vodzong.mjunoon.tv:8087/streamtest/SAMAA-173/playlist.m3u8|PHONE-TEST
+Sindh TV News|News|Pakistan|http://103.250.28.74:8000/play/a00v/index.m3u8|PHONE-TEST
+Sky News Urdu|News|Pakistan|https://lbgo.bozztv.com/ssh101/ssh101/skynews/playlist.m3u8|PHONE-TEST
+Suno News HD|News|Pakistan|http://103.250.28.74:8000/play/a02a/index.m3u8|PHONE-TEST
+VSH News|News|Pakistan|http://103.250.28.74:8000/play/a00w/index.m3u8|PHONE-TEST
+Falak TV|Entertainment|Pakistan|https://falak.rst.ae/index.m3u8|WORKING
+Hum Sitaray|Entertainment|Pakistan|https://drk6xq0vhn.gpcdn.net/hls/hum_sitaray.m3u8|WORKING
+Hum TV|Entertainment|Pakistan|https://j6nfugukcl.gpcdn.net/tile_3/master.m3u8|WORKING
+Zindagi TV|Entertainment|Pakistan|https://5ad386ff92705.streamlock.net/live_transcoder/ngrp:zindagitv.stream_all/chunklist.m3u8|WORKING
+A-Plus TV|Entertainment|Pakistan|https://cdn4.mjunoon.tv:8087/streamtest/118M/chunks.m3u8|PHONE-TEST
+Aaj Entertainment|Entertainment|Pakistan|https://ml-pull-dvc-myco.io:2096/AAJ_ENTERTAINMENT/index.m3u8|PHONE-TEST
+ATV|Entertainment|Pakistan|http://115.42.65.142:9981/stream/channelid/299762256|PHONE-TEST
+aurLife HD|Entertainment|Pakistan|http://124.109.47.101/hls/stream1.m3u8|PHONE-TEST
+Express Entertainment|Entertainment|Pakistan|https://ml-pull-dvc-myco.io:2096/EXPRESS_ENTERTAINMENT/index.m3u8|PHONE-TEST
+Kay2 HD|Entertainment|Pakistan|http://103.250.28.74:8000/play/a027/index.m3u8|PHONE-TEST
+LTN Family|Entertainment|Pakistan|http://103.250.28.74:8000/play/a02j/index.m3u8|PHONE-TEST
+Play Entertainment|Entertainment|Pakistan|http://103.250.28.74:8000/play/a050/index.m3u8|PHONE-TEST
+SAB TV|Entertainment|Pakistan|https://ml-pull-dvc-myco.io:2096/SAB_ENTERTAINMENT/tracks-v1a1/mono.ts.m3u8|PHONE-TEST
+Star Asia|Entertainment|Pakistan|http://103.250.28.74:8000/play/a010/index.m3u8|PHONE-TEST
+TV One Global|Entertainment|Pakistan|http://103.250.28.74:8000/play/a04i/index.m3u8|PHONE-TEST
+TV Today|Entertainment|Pakistan|http://103.250.28.74:8000/play/a06e/index.m3u8|PHONE-TEST
+Venus HD|Entertainment|Pakistan|http://103.250.28.74:8000/play/a04x/index.m3u8|PHONE-TEST
+M Sports|Sports|Pakistan|https://cdn.rabta.stream/M-Sports/index.m3u8|WORKING
+Ten Sports|Sports|Pakistan|https://live.incableinternet.com/ten-sports/master.m3u8|WORKING
+A Sports|Sports|Pakistan|http://175.107.244.52:4456/play/a04p/index.m3u8|WORKING
+A Sports (Link 2)|Sports|Pakistan|http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/17.m3u8|PHONE-TEST
+Geo Super|Sports|Pakistan|http://125.209.88.166:45793/BRN/GeoSuper.stream/playlist.m3u8|PHONE-TEST
+One Golf|Sports|Pakistan|http://162.250.201.58:6211/pk/ONEGOLF/index.m3u8|PHONE-TEST
+PK Sports|Sports|Pakistan|https://lbgo.bozztv.com/ssh101/ssh101/pksportshd/playlist.m3u8|PHONE-TEST
+PTV Sports|Sports|Pakistan|https://tvsen5.aynaott.com/kP9vX2mZ7qL5/index.m3u8|WORKING
+PTV Sports (Link 2)|Sports|Pakistan|http://103.250.28.74:8000/play/a019/index.m3u8|PHONE-TEST
+BS Film|Movies|Pakistan|https://lbgo.bozztv.com/ssh101/ssh101/bsfilm/playlist.m3u8|PHONE-TEST
+Filmax|Movies|Pakistan|https://s3.ideationtec.live/Filmax/Filmax.m3u8|PHONE-TEST
+Filmazia|Movies|Pakistan|http://103.250.28.74:8000/play/a02k/index.m3u8|PHONE-TEST
+Silver Screen|Movies|Pakistan|http://103.250.28.74:8000/play/a044/index.m3u8|PHONE-TEST
+JooMusic|Music|Pakistan|https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8|WORKING
+Tag TV|Music|Pakistan|http://cdn11.live247stream.com/tag/tv/playlist.m3u8|WORKING
+8XM|Music|Pakistan|https://vodzong.mjunoon.tv:8087/streamtest/8XM-131/playlist.m3u8|PHONE-TEST
+ARY Musik|Music|Pakistan|https://arymusik.aryzap.com/3fd38b2c62d0c3bbd74aedabb533c03a/6459fa78/v1/01847ac7a4930b8ed5aa6ed04aba/01847ac8f5f70b8ed5aa6ed04abd/main.m3u8|PHONE-TEST
+Jalwa TV|Music|Pakistan|https://vodzong.mjunoon.tv:8087/streamtest/JalwaTV-135/live/135M/chunks.m3u8|PHONE-TEST
+ARY QTV|Islamic|Pakistan|https://aryqtvm.aryzap.com/v1/0183ea2a0eec0b8ed5941a38bc76/0183ea2a4e470b8ed5aa4d793457/ARYQTVH264_720p.m3u8|WORKING
+Madani Channel English|Islamic|Pakistan|https://streaming.madanichannel.tv/static/streaming-playlists/hls/c6a600b0-82cb-454a-8953-2bb2bb372edc/master.m3u8|WORKING
+Madani Channel Urdu|Islamic|Pakistan|https://streaming.madanichannel.tv/static/streaming-playlists/hls/b9790f10-cb0d-4e30-82bf-84a756234e58/master.m3u8|WORKING
+Paigham Television|Islamic|Pakistan|https://samitaorigin.tangotv.in/PAIGAMTV/SAMITAORIGIN/index.m3u8|WORKING
+Peace TV Urdu|Islamic|Pakistan|https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/index.m3u8|WORKING
+Hadi TV Dua|Islamic|Pakistan|https://newyork.zeuscdn724.com:443/H9/index.m3u8|PHONE-TEST
+Paighan TV|Islamic|Pakistan|https://cdn4.mjunoon.tv:8087/streamtest/107M/chunks.m3u8|PHONE-TEST
+Quran TV|Islamic|Pakistan|http://103.250.28.74:8000/play/a03e/index.m3u8|PHONE-TEST
+ABN Urdu|Religious (Christian)|Pakistan|https://mediaserver.abnvideos.com/streams/abnurdu.m3u8|WORKING
+BTL TV|Religious (Christian)|Pakistan|https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8|WORKING
+Fazal TV|Religious (Christian)|Pakistan|http://cdn9.live247stream.com/punjabitvcanada/tv/playlist.m3u8|WORKING
+Grace Network|Religious (Christian)|Pakistan|https://livecdn.live247stream.com/grace/tv/playlist.m3u8|WORKING
+Isaac TV|Religious (Christian)|Pakistan|https://livecdn.live247stream.com/isaac/tv/playlist.m3u8|WORKING
+Jeremiah TV|Religious (Christian)|Pakistan|https://x.streamablecloud.com/stream/hls/jeremiahtv/index.m3u8|WORKING
+Joshua TV|Religious (Christian)|Pakistan|https://livecdn.live247stream.com/joshua/tv/playlist.m3u8|WORKING
+PMI TV|Religious (Christian)|Pakistan|https://cdn.live247stream.com/pmi/tv/playlist.m3u8|WORKING
+Praise TV|Religious (Christian)|Pakistan|https://livecdn.live247stream.com/praise/tv/playlist.m3u8|WORKING
+BSTV|Religious (Christian)|Pakistan|https://lbgo.bozztv.com/ssh101/ssh101/bstv/playlist.m3u8|PHONE-TEST
+Cartoon Network|Kids|Pakistan|https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8|PHONE-TEST
+Kids Zone|Kids|Pakistan|http://103.250.28.74:8000/play/a04m/index.m3u8|PHONE-TEST
+Minimax|Kids|Pakistan|https://vodzong.mjunoon.tv:8087/streamtest/disckids-157-1/playlist.m3u8|PHONE-TEST
+Masala TV|Cooking|Pakistan|https://j6nfugukcl.gpcdn.net/tile_1/master.m3u8|WORKING
+Masala TV (Link 2)|Cooking|Pakistan|https://cdn4.mjunoon.tv:8087/streamtest/81M/chunks.m3u8|PHONE-TEST
+Discover Pakistan|Documentary and Travel|Pakistan|https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8|WORKING
+Apna Channel|Regional|Pakistan|http://115.42.65.142:9981/stream/channelid/1273966657|PHONE-TEST
+AVT Khyber|Regional|Pakistan|http://115.42.65.142:9981/stream/channelid/1380586642|PHONE-TEST
+Mehran TV|Regional|Pakistan|http://103.250.28.74:8000/play/a00m/index.m3u8|PHONE-TEST
+Pashto 1|Regional|Pakistan|http://103.250.28.74:8000/play/a00t/index.m3u8|PHONE-TEST
+Sindh TV|Regional|Pakistan|http://103.250.28.74:8000/play/a00u/index.m3u8|PHONE-TEST
+Waseb TV|Regional|Pakistan|http://103.250.28.74:8000/play/a04k/index.m3u8|PHONE-TEST
+PTV Sports (Setup Link)|Sports|Pakistan|http://103.16.24.4:8083/4.m3u8|PHONE-TEST
+PTV Sports (Link 3)|Sports|Pakistan|http://175.107.244.52:4456/play/a042/index.m3u8|WORKING
+Pakistan TV|News|Pakistan|https://cdn.rabta.stream/Pakistan-TV/index.m3u8|WORKING
+ABP Sanjha (576p)|News|India|https://fta.ektv.in/live/641/master.m3u8|WORKING
+Asianet News (1080p)|News|India|https://amg13737-amg13737c1-amgplt0016.playout.now3.amagi.tv/playlist/amg13737-amg13737c1-amgplt0016/playlist.m3u8|WORKING
+DNN (576p)|News|India|https://fta.ektv.in/live/592/master.m3u8|WORKING
+First India News (576p)|News|India|https://fta.ektv.in/live/596/master.m3u8|WORKING
+Gulistan News (576p)|News|India|https://fta.ektv.in/live/427/master.m3u8|WORKING
+Hornbill TV (576p)|News|India|https://fta.ektv.in/live/710/master.m3u8|WORKING
+Ind 24 (576p)|News|India|https://fta.ektv.in/live/98/98_0.m3u8|WORKING
+India News (576p)|News|India|https://fta.ektv.in/live/297/master.m3u8|WORKING
+India News Haryana (576p)|News|India|https://fta.ektv.in/live/590/master.m3u8|WORKING
+India News Punjab/Himachal (576p)|News|India|https://fta.ektv.in/live/642/master.m3u8|WORKING
+India News Uttar Pradesh (576p)|News|India|https://fta.ektv.in/live/304/master.m3u8|WORKING
+INH 24x7 (576p)|News|India|https://fta.ektv.in/live/99/99_0.m3u8|WORKING
+Janta TV (576p)|News|India|https://fta.ektv.in/live/106/106_0.m3u8|WORKING
+K News India (576p)|News|India|https://fta.ektv.in/live/100/100_0.m3u8|WORKING
+Khabrain Abhi Tak (576p)|News|India|https://fta.ektv.in/live/308/master.m3u8|WORKING
+Madhimugam TV (576p)|News|India|https://fta.ektv.in/live/711/master.m3u8|WORKING
+Malai Murasu TV (1080p)|News|India|https://amg17783-amg17783c1-amgplt0173.playout.now3.amagi.tv/playlist/amg17783-amg17783c1-amgplt0173/playlist.m3u8|WORKING
+Mh 1 News (576p)|News|India|https://fta.ektv.in/live/643/master.m3u8|WORKING
+NE News (576p)|News|India|https://fta.ektv.in/live/681/master.m3u8|WORKING
+News 1 India (576p)|News|India|https://fta.ektv.in/live/102/102_0.m3u8|WORKING
+News 11 (576p)|News|India|https://fta.ektv.in/live/307/master.m3u8|WORKING
+News 24 MP & Chhattisgarh (576p)|News|India|https://fta.ektv.in/live/303/master.m3u8|WORKING
+News Daily 24 (576p)|News|India|https://fta.ektv.in/live/316/master.m3u8|WORKING
+News9Live (1080p)|News|India|https://amg01106-amg01106c3-amgplt0747.playout.now3.amagi.tv/amg01106c3/hls.m3u8|WORKING
+PTC News (576p)|News|India|https://fta.ektv.in/live/182/master.m3u8|WORKING
+Raftaar Media (576p)|News|India|https://fta.ektv.in/live/306/master.m3u8|WORKING
+Republic TV (1080p)|News|India|https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-samsungindia/playlist.m3u8|WORKING
+Saam TV (576p)|News|India|https://fta.ektv.in/live/650/master.m3u8|WORKING
+Samachar Plus 24x7 (576p)|News|India|https://fta.ektv.in/live/589/master.m3u8|WORKING
+Swadesh News (576p)|News|India|https://fta.ektv.in/live/588/master.m3u8|WORKING
+TV 100 (India) (576p)|News|India|https://fta.ektv.in/live/310/master.m3u8|WORKING
+TV9 Bangla (1080p)|News|India|https://amg01106-amg01106c1-amgplt0747.playout.now3.amagi.tv/amg01106c1/hls.m3u8|WORKING
+TV9 Bharatvarsh (1080p)|News|India|https://amg01106-amg01106c2-amgplt0747.playout.now3.amagi.tv/amg01106c2/hls.m3u8|WORKING
+TV9 Gujarati (1080p)|News|India|https://amg01106-amg01106c6-amgplt0747.playout.now3.amagi.tv/amg01106c6/hls.m3u8|WORKING
+TV9 Kannada (1080p)|News|India|https://amg01106-amg01106c5-amgplt0747.playout.now3.amagi.tv/amg01106c5/hls.m3u8|WORKING
+TV9 Marathi (1080p)|News|India|https://amg01106-amg01106c7-amgplt0747.playout.now3.amagi.tv/amg01106c7/hls.m3u8|WORKING
+TV9 Telugu (1080p)|News|India|https://amg01106-amg01106c4-amgplt0747.playout.now3.amagi.tv/amg01106c4/hls.m3u8|WORKING
+Asianet Middle East (576p)|Entertainment|India|https://fta.ektv.in/live/697/master.m3u8|WORKING
+Cine Jomjomat (1080p)|Entertainment|India|https://amg13779-amg13779c1-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13779-amg13779c1-amgplt0016/playlist.m3u8|WORKING
+DD Malayalam (576p)|Entertainment|India|https://fta.ektv.in/live/680/master.m3u8|WORKING
+DD National HD (1080p)|Entertainment|India|https://fta.ektv.in/live/15/master.m3u8|WORKING
+E 24 (720p)|Entertainment|India|https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8|WORKING
+Enterr 10 Bangla (720p)|Entertainment|India|https://amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv/playlist/amg01448-samsungin-enterr10bangla-samsungin/playlist.m3u8|WORKING
+Epic Bharat (576p)|Entertainment|India|https://fta.ektv.in/live/471/master.m3u8|WORKING
+Fakt Marathi (576p)|Entertainment|India|https://fta.ektv.in/live/188/master.m3u8|WORKING
+Jaihind TV (576p)|Entertainment|India|https://fta.ektv.in/live/700/master.m3u8|WORKING
+Khushboo Bangla (576p)|Entertainment|India|https://fta.ektv.in/live/375/master.m3u8|WORKING
+Mango Mobile TV (1080p)|Entertainment|India|https://amg01911-mangotv-amg01911c1-xiaomi-in-1270.playouts.now.amagi.tv/playlist/amg01911-mangomassmedia-mangotv-xiaomiin/playlist.m3u8|WORKING
+Manoranjan TV|Entertainment|India|https://fta.ektv.in/live/23/master.m3u8|WORKING
+Mazhavil Manorama HD (1080p)|Entertainment|India|https://fta.ektv.in/live/245/master.m3u8|WORKING
+Rengoni (576p)|Entertainment|India|https://fta.ektv.in/live/709/master.m3u8|WORKING
+Swastik Stories (1080p)|Entertainment|India|https://amg14122-amg14122c1-amgplt0835.playout.now3.amagi.tv/playout/amg14122/amg14122c1/amgplt0835/amgplt0835.m3u8|WORKING
+Vasanth TV (576p)|Entertainment|India|https://fta.ektv.in/live/228/master.m3u8|WORKING
+Vendhar TV (576p)|Entertainment|India|https://fta.ektv.in/live/223/master.m3u8|WORKING
+All Time Movies (576p)|Movies|India|https://fta.ektv.in/live/54/54_0.m3u8|WORKING
+B4U Movies (576p)|Movies|India|https://fta.ektv.in/live/43/43_0.m3u8|WORKING
+Bhojpuri Cinema (1080p)|Movies|India|https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8|WORKING
+Epic Bhojpuri (576p)|Movies|India|https://fta.ektv.in/live/467/master.m3u8|WORKING
+Goldmines Action (576p)|Movies|India|https://fta.ektv.in/live/584/master.m3u8|WORKING
+KCM India (1080p) [Geo-blocked]|Movies|India|https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02159-kcglobal-kcm-samsungin/playlist.m3u8|WORKING
+Maha Movie (576p)|Movies|India|https://fta.ektv.in/live/48/48_0.m3u8|WORKING
+Manoranjan Movies (576p)|Movies|India|https://fta.ektv.in/live/47/47_0.m3u8|WORKING
+MH One Movies (576p)|Movies|India|https://fta.ektv.in/live/639/master.m3u8|WORKING
+Public Movies (576p)|Movies|India|https://fta.ektv.in/live/239/master.m3u8|WORKING
+Shubh Cinema TV|Movies|India|https://fta.ektv.in/live/49/49_0.m3u8|WORKING
+Studio One + (576p)|Movies|India|https://fta.ektv.in/live/213/master.m3u8|WORKING
+9X Jalwa|Music|India|https://fta.ektv.in/live/161/master.m3u8|WORKING
+9X Jhakaas (1080p)|Music|India|https://amg01281-9xmediapvtltd-9xjhakaas-samsungin-ci2cs.amagi.tv/playlist/amg01281-9xmediapvtltd-9xjhakaas-samsungin/playlist.m3u8|WORKING
+Dhoom Music|Music|India|https://fta.ektv.in/live/378/master.m3u8|WORKING
+Epic Music (576p)|Music|India|https://fta.ektv.in/live/469/master.m3u8|WORKING
+ETV Beats (1080p)|Music|India|https://amg00871-amg00871c3-amgplt0173.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00871-amg00871c3-amgplt0173/playlist.m3u8|WORKING
+Insync|Music|India|https://fta.ektv.in/live/160/master.m3u8|WORKING
+Music India (576p)|Music|India|https://fta.ektv.in/live/158/master.m3u8|WORKING
+Public Music (576p)|Music|India|https://fta.ektv.in/live/240/master.m3u8|WORKING
+Saga Music Haryanvi|Music|India|https://amg01412-xiaomiasia-sagamusicharyanvi-xiaomi-0v34j.amagi.tv/playlist/amg01412-xiaomiasia-sagamusicharyanvi-xiaomi/playlist.m3u8|WORKING
+Sangeet Marathi (576p)|Music|India|https://fta.ektv.in/live/712/master.m3u8|WORKING
+YRF Music|Music|India|https://amg01412-xiaomiasia-yrfmusic-xiaomi-1rmk2.amagi.tv/playlist/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8|WORKING
+Aastha Telugu (576p)|Religious|India|https://fta.ektv.in/live/702/master.m3u8|WORKING
+ABN TV India (540p)|Religious|India|https://mediaserver.abnvideos.com/streams/abntvindia.m3u8|WORKING
+Awakening TV (576p)|Religious|India|https://fta.ektv.in/live/633/master.m3u8|WORKING
+CVR OM Spiritual (576p)|Religious|India|https://fta.ektv.in/live/705/master.m3u8|WORKING
+Goodness TV (576p)|Religious|India|https://fta.ektv.in/live/704/master.m3u8|WORKING
+iPlus TV|Religious|India|https://5dd3981940faa.streamlock.net/iplustv/iplustv/chunklist_w1445132565.m3u8|WORKING
+Mercy TV (India) (1080p)|Religious|India|https://5dd3981940faa.streamlock.net/mercytv/mercytv/playlist.m3u8|WORKING
+MH One Shraddha (576p)|Religious|India|https://fta.ektv.in/live/344/master.m3u8|WORKING
+Nireekshana TV (576p)|Religious|India|https://fta.ektv.in/live/706/master.m3u8|WORKING
+Paras Gold (576p)|Religious|India|https://fta.ektv.in/live/167/master.m3u8|WORKING
+Peace of Mind TV (576p)|Religious|India|https://fta.ektv.in/live/170/master.m3u8|WORKING
+Prarthana Bhawan TV (576p)|Religious|India|https://fta.ektv.in/live/623/master.m3u8|WORKING
+Sarv Dharm Sangam (576p)|Religious|India|https://fta.ektv.in/live/630/master.m3u8|WORKING
+Animax Asia India (1080p) [Geo-blocked]|Kids|India|https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8|WORKING
+Unique TV (576p)|Kids|India|https://fta.ektv.in/live/688/master.m3u8|WORKING
+History TV18 HD (1080p) [Geo-blocked]|Documentary|India|https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/playlist/amg01448-samsungindia-historychannelenglish-samsungin/playlist.m3u8|WORKING
+India TV Aap Ki Adalat (1080p)|Documentary|India|https://amg01550-amg01550c6-samsung-in-4679.playouts.now.amagi.tv/playlist/amg01550-indiatvfast-indiatvakasamsung-samsungin/playlist.m3u8|WORKING
+Safari TV (576p)|Documentary|India|https://fta.ektv.in/live/410/master.m3u8|WORKING
+DD Goa (576p)|General|India|https://fta.ektv.in/live/367/master.m3u8|WORKING
+DD Haryana (576p)|General|India|https://fta.ektv.in/live/580/master.m3u8|WORKING
+DD India (1080p)|General|India|https://fta.ektv.in/live/119/119_0.m3u8|WORKING
+DD Madhya Pradesh (576p)|General|India|https://fta.ektv.in/live/578/master.m3u8|WORKING
+DD Odia (576p)|General|India|https://fta.ektv.in/live/384/master.m3u8|WORKING
+DD Sahyadri (576p)|General|India|https://fta.ektv.in/live/187/master.m3u8|WORKING
+DD Tamil (576p)|General|India|https://fta.ektv.in/live/679/master.m3u8|WORKING
+DD Uttarakhand (576p)|General|India|https://fta.ektv.in/live/576/master.m3u8|WORKING
+DD Yadagiri (576p)|General|India|https://fta.ektv.in/live/678/master.m3u8|WORKING
+Sansad TV 2 (1080p)|General|India|https://fta.ektv.in/live/298/master.m3u8|WORKING
+DD Sports (1080p)|Sports|India|https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8|WORKING
+Kabaddi 24x7 (720p)|Sports|India|https://samitaorigin.tangotv.in/KABADDI24X7/SAMITAORIGIN/index.m3u8|WORKING
+Pickleball Now (720p) [Geo-blocked]|Sports|India|https://distro-timesgroup.vgcdn.net/vglive-sk-843549/playlist.m3u8|WORKING
+Chithiram (576p)|Kids|India|https://cdn.pishow.tv/ott/live/1243/master.m3u8|WORKING
+CNBC Awaaz (1080p)|News|India|https://n18syndication.akamaized.net/bpk-tv/CNBC_Awaaz_NW18_MOB/output01/master.m3u8|WORKING
+CNBC Bajar (1080p)|News|India|https://n18syndication.akamaized.net/bpk-tv/CNBC_Bazaar_NW18_MOB/output01/master.m3u8|WORKING
+CNBC TV18 (1080p)|News|India|https://n18syndication.akamaized.net/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8|WORKING
+Zee Business (1080p)|News|India|https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee_business/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/af1b3fa3-f56d-4741-9c63-78409a798988/main.m3u8|WORKING
+DD Kisan (1080p)|General|India|https://mumbai-edge.smartplaytv.in/DDKisan/index.m3u8|WORKING
+DD Bharati (720p)|General|India|https://cdn.pishow.tv/ott/live/10/master.m3u8|WORKING
+DD Punjabi (504p)|General|India|https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/da821c24a59d4e57960497aeaca8fb33/index.m3u8|WORKING
+Food Food (720p)|General|India|https://samitaorigin.tangotv.in/FOODFOOD/SAMITAORIGIN/index.m3u8|WORKING
+Gyandarshan (720p)|General|India|https://cdn.pishow.tv/ott/live/14/master.m3u8|WORKING
+BABY SHARK TV|Kids|India|https://jmp2.uk/stvp-IN4900012F9|WORKING
+Epic Kids Digital (1080p)|Kids|India|https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8|WORKING
+Green Gold TV (1080p)|Kids|India|https://cc-szrmqvu8zkg16.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/greengold/stream/grngld/playlist.m3u8|WORKING
+Hooray Kids|Kids|India|https://jmp2.uk/stvp-IN4600009F9|WORKING
+Hooray Rhymes|Kids|India|https://jmp2.uk/stvp-IN4600007TC|WORKING
+KidDo MATIX|Kids|India|https://jmp2.uk/stvp-IN4600008T4|WORKING
+Mr Bean Animated (1080p)|Kids|India|https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8|WORKING
+PowerKids TV|Kids|India|https://jmp2.uk/stvp-IN2500003JW|WORKING
+The Jungle Book (1080p)|Kids|India|https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8|WORKING
+ZB Cartoon (1080p)|Kids|India|https://server.zillarbarta.com/zbcatun/video.m3u8|WORKING
+Comedy King|Comedy|India|https://jmp2.uk/stvp-IN3600006RT|WORKING
+Kings Of Comedy|Comedy|India|https://jmp2.uk/stvp-IN46000184H|WORKING
+Zee Comedy Nation (1080p)|Comedy|India|https://jmp2.uk/stvp-IN2100002GD|WORKING
+Pitaara Comedy (1080p)|Comedy|India|https://janya-pitaaralive.akamaized.net/ptnr-monitoring/v1/vglive-sk-217489/live/PitaaraComedy_15/chunks.m3u8|WORKING
+Sirippoli TV (576p)|Comedy|India|https://segment.yuppcdn.net/240122/siripoli/playlist.m3u8|WORKING
+ETV Comedy (1080p)|Comedy|India|https://cc-wie8j8y69d2uy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wie8j8y69d2uy/WWBI/Amagi/ETV_Comedy_IN/playlist.m3u8|WORKING
+Astro Tak|Cooking|India|https://jmp2.uk/stvp-IN26000170D|WORKING
+Ayush Next Communication Network (576p)|Cooking|India|https://d2lk5u59tns74c.cloudfront.net/out/v1/60ab07b02a2942498cdd81f045a625a1/index.m3u8|WORKING
+Ayush TV (576p)|Cooking|India|http://d1msejlow1t3l4.cloudfront.net/fta/ayushtv/playlist.m3u8|WORKING
+Bon Voyage|Cooking|India|https://jmp2.uk/stvp-IN2400004WL|WORKING
+CJ ENM K-Food & Travel|Cooking|India|https://jmp2.uk/stvp-IN490000951|WORKING
+Cook & Bake|Cooking|India|https://jmp2.uk/stvp-IN46000105Q|WORKING
+CVR Health (576p)|Cooking|India|https://mumbai-edge.smartplaytv.in/CVRHealth/index.m3u8|WORKING
+Epic Gardening TV|Cooking|India|https://jmp2.uk/stvp-IN39000216A|WORKING
+Foodie Hub|Cooking|India|https://jmp2.uk/stvp-IN460000313|WORKING
+Gusto TV|Cooking|India|https://jmp2.uk/stvp-INBA5100020HQ|WORKING
+HD Travel|Cooking|India|https://jmp2.uk/stvp-IN400053KM|WORKING
+Heritage+|Cooking|India|https://jmp2.uk/stvp-IN4000526Y|WORKING
+Homes Under the Hammer|Cooking|India|https://jmp2.uk/stvp-IN22000018J|WORKING
+India TV Yoga|Cooking|India|https://jmp2.uk/stvp-IN2600021ED|WORKING
+INFAST (1080p)|Cooking|India|https://amg00861-terninternation-lifestyle-samsungau-kdlyy.amagi.tv/playlist/amg00861-terninternation-lifestyle-samsungau/playlist.m3u8|WORKING
+Inside Outside|Cooking|India|https://jmp2.uk/stvp-IN22000039Q|WORKING
+Kappa TV (576p)|Cooking|India|https://d1msejlow1t3l4.cloudfront.net/fta/kappatv/playlist.m3u8|WORKING
+Life+Style|Cooking|India|https://jmp2.uk/stvp-IN2400001L0|WORKING
+NDTV Good Times (1080p)|Cooking|India|https://amg01448-samsungin-ndtvgoodtimes-samsungin-ad-gp.amagi.tv/playlist/amg01448-samsungin-ndtvgoodtimes-samsungin/playlist.m3u8|WORKING
+People are Awesome|Cooking|India|https://jmp2.uk/stvp-INBA5100031R2|WORKING
+TheSorryGirls TV|Cooking|India|https://jmp2.uk/stvp-IN39000260R|WORKING
+Time2Rlx|Cooking|India|https://jmp2.uk/stvp-IN3300001P5|WORKING
+Bloomberg Originals|Business|India|https://jmp2.uk/stvp-INBA5100022O4|WORKING
+Bloomberg TV|Business|India|https://jmp2.uk/stvp-INBA5100021WP|WORKING
+BT TV (720p)|Business|India|https://feeds.intoday.in/bttv/itgd.m3u8|WORKING
+NDTV Profit (1080p)|Business|India|https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/chunklist_5.m3u8|WORKING
+The Bonus (1080p)|Business|India|https://stream.ottlive.co.in/thebonus/index.m3u8|WORKING
+Automotions|Documentary|India|https://jmp2.uk/stvp-IN400054UF|WORKING
+Brave Wilderness|Documentary|India|https://jmp2.uk/stvp-IN3600008TY|WORKING
+DocuBay TV (1080p)|Documentary|India|https://cc-mgr91yrk4pehy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mgr91yrk4pehy/playlist.m3u8|WORKING
+Epic Crimes (1080p)|Documentary|India|https://cc-wsuyg2uxeak04.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wsuyg2uxeak04/master.m3u8|WORKING
+Epic TV|Documentary|India|https://jmp2.uk/stvp-IN17000109O|WORKING
+Go Wild|Documentary|India|https://jmp2.uk/stvp-IN2400002A3|WORKING
+HISTORY TV18 - Hindi|Documentary|India|https://jmp2.uk/stvp-IN1600009NL|WORKING
+INWILD (1080p)|Documentary|India|https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8|WORKING
+InWonder (1080p)|Documentary|India|https://amg00861-terninternation-inwonder-samsungau-1k63k.amagi.tv/playlist/amg00861-terninternation-inwonder-samsungau/playlist.m3u8|WORKING
+Jack Hanna|Documentary|India|https://jmp2.uk/stvp-INBA4900024R1|WORKING
+WeatherSpy (India) (720p)|Documentary|India|https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8|WORKING
+WedoTV Big Stories|Documentary|India|https://jmp2.uk/stvp-IN3300006TC|WORKING
+WedoTV Cars|Documentary|India|https://jmp2.uk/stvp-IN3300004EI|WORKING
+WedoTV Get Factual|Documentary|India|https://jmp2.uk/stvp-IN3300003TW|WORKING
+Wheel World|Documentary|India|https://jmp2.uk/stvp-IN460000250|WORKING
+Wild Flix|Documentary|India|https://jmp2.uk/stvp-IN460000585|WORKING
+Wild Stuff|Documentary|India|https://jmp2.uk/stvp-IN800006BS|WORKING
+Xplore|Documentary|India|https://jmp2.uk/stvp-INBA4900023QJ|WORKING
+XXTreme Jobs|Documentary|India|https://jmp2.uk/stvp-IN46000011Q|WORKING
+DD Arun Prabha (576p)|DD Regional|India|https://cdn.pishow.tv/ott/live/32/master.m3u8|WORKING
+DD Bihar (720p)|DD Regional|India|https://cdn.pishow.tv/ott/live/35/master.m3u8|WORKING
+DD Chhattisgarh (720p)|DD Regional|India|https://cdn.pishow.tv/ott/live/15/master.m3u8|WORKING
+DD Himachal Pradesh (576p)|DD Regional|India|https://fta.ektv.in/live/575/master.m3u8|WORKING
+DD Jharkhand (576p)|DD Regional|India|https://cdn.pishow.tv/ott/live/1617/master.m3u8|WORKING
+DD Manipur (504p)|DD Regional|India|https://d2lk5u59tns74c.cloudfront.net/out/v1/8b75afc6576f450e8f554b6c877681d2/index.m3u8|WORKING
+DD Meghalaya (504p)|DD Regional|India|https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/4f81bc8d13dd49b484da35988abb8729/index.m3u8|WORKING
+DD Mizoram (576p)|DD Regional|India|https://fta.ektv.in/live/381/master.m3u8|WORKING
+DD Nagaland (504p)|DD Regional|India|https://d2lk5u59tns74c.cloudfront.net/out/v1/29c92e0bef954a6d9b0908d1be29c1f0/index.m3u8|WORKING
+DD News HD (1080p)|DD Regional|India|https://fta.ektv.in/live/117/117_0.m3u8|WORKING
+DD Rajasthan (720p)|DD Regional|India|https://cdn.pishow.tv/ott/live/34/master.m3u8|WORKING
+DD Saptagiri (576p)|DD Regional|India|https://cdn.pishow.tv/ott/live/22/master.m3u8|WORKING
+DD Tripura (504p)|DD Regional|India|https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/52b998e9510d41c29ad2ceca8ea3d849/index.m3u8|WORKING
+DD Uttar Pradesh (720p)|DD Regional|India|https://cdn.pishow.tv/ott/live/36/master.m3u8|WORKING
+DD Assam (576p)|DD Regional|India|https://fta.ektv.in/live/672/master.m3u8|WORKING
+DD Bangla (576p)|DD Regional|India|https://cdn.pishow.tv/ott/live/37/master.m3u8|WORKING
+DD Girnar (576p)|DD Regional|India|https://fta.ektv.in/live/368/master.m3u8|WORKING
+DD Chandana (576p)|DD Regional|India|https://cdn.pishow.tv/ott/live/28/master.m3u8|WORKING
+DD Urdu (720p)|DD Regional|India|https://cdn.pishow.tv/ott/live/8/master.m3u8|WORKING
+4TV News (576p)|Religious|India|https://cdn.pishow.tv/ott/live/1007/master.m3u8|WORKING
+Channel WIN (720p)|Religious|India|https://cdn.smartstream.video/smartstream-us/channelwinlive/channelwinlive/playlist.m3u8|WORKING
+Hamdard TV (1080p)|Religious|India|https://tv.hamdardtv.com/hamdard/index.m3u8|WORKING
+Munsif TV (1080p)|Religious|India|https://stream.ottlive.co.in/munsiftv/index.m3u8|WORKING
+News18 Urdu (1080p)|Religious|India|https://n18syndication.akamaized.net/bpk-tv/News18_Urdu_NW18_MOB/output01/master.m3u8|WORKING
+Peace TV Bangla (1080p)|Religious|India|https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8|WORKING
+Salaam TV (720p)|Religious|India|https://d2o3r1shda7xvv.cloudfront.net/index_5.m3u8|WORKING
+Tehzeeb TV (720p)|Religious|India|https://cdn.pishow.tv/ott/live/239/master.m3u8|WORKING
+9XM (1080p)|Music|India|https://jmp2.uk/stvp-IN38000050P|WORKING
+@K-MUSIC|Music|India|https://jmp2.uk/stvp-IN4900011OU|WORKING
+Aaryaa TV (1080p)|Music|India|https://stream.ottlive.co.in/aryatvtamil/index.m3u8|WORKING
+B4U Music (576p)|Music|India|https://jmp2.uk/stvp-IN3900017KM|WORKING
+Boogle Bollywood (720p)|Music|India|https://yuppnimrestreammum.akamaized.net/181224/smil:bogglebollywood.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b|WORKING
+CJ ENM K-POP|Music|India|https://jmp2.uk/stvp-IN3800006RD|WORKING
+Concerto|Music|India|https://jmp2.uk/stvp-IN800005S8|WORKING
+Dhool TV (576p)|Music|India|https://d1msejlow1t3l4.cloudfront.net/fta/subhartitv/playlist.m3u8|WORKING
+Hare Krsna Music (1080p)|Music|India|https://d1y1fq5zo7b6pt.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hkmusic/HKTV/HKMusic/playlist.m3u8|WORKING
+Mastiii (576p)|Music|India|https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8|WORKING
+Mh 1 Music (720p)|Music|India|https://livestream.jswk.online/playlisttest/live/playlist.m3u8|WORKING
+NH BollyRaga (1080p)|Music|India|https://jmp2.uk/stvp-IN460001373|WORKING
+Pankh (360p)|Music|India|https://samitaorigin.tangotv.in/PANKH/SAMITAORIGIN/index.m3u8|WORKING
+Qello Concerts by Stingray (1080p)|Music|India|https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8|WORKING
+Qwest TV|Music|India|https://jmp2.uk/stvp-INBA4900001DL|WORKING
+Sana Plus (1080p)|Music|India|https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8|WORKING
+SMTOWN|Music|India|https://jmp2.uk/stvp-IN4900008ZP|WORKING
+Songdew TV (396p)|Music|India|https://yuppnimrestreammum.akamaized.net/181224/smil:songdewtv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b|WORKING
+Steelbird Music (720p) [Not 24/7]|Music|India|https://cdn2.in/SteelbirdMusicTVhls/live.m3u8|WORKING
+Stingray Classic Rock (1080p)|Music|India|https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8|WORKING
+Stingray DJAZZ (1080p)|Music|India|https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8|WORKING
+Stingray Easy Listening (1080p)|Music|India|https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8|WORKING
+Stingray Naturescape (1080p)|Music|India|https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8|WORKING
+Stingray The Spa (1080p)|Music|India|https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8|WORKING
+Stingray Today's K-Pop (1080p)|Music|India|https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/master.m3u8|WORKING
+That's 70s|Music|India|https://jmp2.uk/stvp-IN800001OD|WORKING
+That's 80s|Music|India|https://jmp2.uk/stvp-IN8000027E|WORKING
+That's 90s00s|Music|India|https://jmp2.uk/stvp-IN800004YV|WORKING
+That's ROCK|Music|India|https://jmp2.uk/stvp-IN800003JE|WORKING
+Tunes 6 (720p)|Music|India|https://stream.d6-pro.com/Tunes6music/live/video.m3u8|WORKING
+Ultimate TV (1080p)|Music|India|https://stream.ottlive.co.in/utvtamil/index.m3u8|WORKING
+Vision Beats (720p)|Music|India|http://a-edge.bliscdn.com/Visionbeats/index.m3u8|WORKING
+CTV (India) (1080p)|Music|India|https://stream.ottlive.co.in/ctv/index.m3u8|WORKING
+Orange Bangla TV (720p)|Music|India|https://cdn.pishow.tv/ott/live/1499/master.m3u8|WORKING
+Sangeet Bangla (720p)|Music|India|https://cdn.pishow.tv/ott/live/1143/master.m3u8|WORKING
+ZB Music (720p)|Music|India|https://server.zillarbarta.com/zbmusic/index.m3u8|WORKING
+Sangeet Bhojpuri (576p)|Music|India|https://fta.ektv.in/live/349/master.m3u8|WORKING
+Raj Musix Kannada (576p)|Music|India|https://mumt01.tangotv.in/O5aw8Zn3RAJMUSIXKANDA/index.m3u8|WORKING
+Raj Musix Malayalam (576p)|Music|India|https://cdn.pishow.tv/ott/live/1073/master.m3u8|WORKING
+Tarang Music (720p)|Music|India|https://livetv.tarangplus.in/tarangmusic-origin/live/playlist.m3u8|WORKING
+7X Music (1080p)|Music|India|https://7xshreeshyam.akamaized.net/7XPunjabi/index.m3u8|WORKING
+9X Tashan (1080p)|Music|India|https://amg01281-9xmediapvtltd-9xtashan-samsungin-xz1sd.amagi.tv/playlist/amg01281-9xmediapvtltd-9xtashan-samsungin/playlist.m3u8|WORKING
+Balle Balle (1080p)|Music|India|https://mcncdndigital.com/worldpunjabitv/index.m3u8|WORKING
+PTC Chakde (720p)|Music|India|https://cdn.pishow.tv/ott/live/449/master.m3u8|WORKING
+PTC Music (720p)|Music|India|https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/index.m3u8|WORKING
+Punjabi Hits (1080p)|Music|India|https://legitpro.co.in/punjabihits/punjabihits/index.m3u8|WORKING
+Punjabi Music HD (720p)|Music|India|https://samitaorigin.tangotv.in/PUNJABIMUSICHD/SAMITAORIGIN/index.m3u8|WORKING
+Tabbar Hits (1080p)|Music|India|https://livingindiaottlive.akamaized.net/tabbarhits/index.m3u8|WORKING
+Wah Punjabi (720p)|Music|India|https://yuppnimrestreammum.akamaized.net/181224/smil:wahpunjabi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b|WORKING
+Isai Aruvi (396p)|Music|India|https://segment.yuppcdn.net/140622/isaiaruvi/playlist.m3u8|WORKING
+Peppers TV (751p)|Music|India|https://cdn.pishow.tv/ott/live/1383/master.m3u8|WORKING
+Raj Musix Tamil (1080p)|Music|India|https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/Raj_Musix/master_1.m3u8|WORKING
+Vaanavil TV (720p)|Music|India|https://6n3yope4d9ok-hls-live.5centscdn.com/vaanavil/TV.stream/playlist.m3u8|WORKING
+ETV Music (1080p)|Music|India|https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/playlist.m3u8|WORKING
+Raj Musix Telugu (720p)|Music|India|https://cdn.pishow.tv/ott/live/1213/master.m3u8|WORKING
+Alankar TV (720p)|Movies|India|https://livetv.tarangplus.in/alankar-origin/live/playlist.m3u8|WORKING
+B4U Kadak (576p)|Movies|India|https://cdn.pishow.tv/ott/live/227/master.m3u8|WORKING
+Best Action TV|Movies|India|https://jmp2.uk/stvp-IN4000517J|WORKING
+Bollygold (1080p)|Movies|India|https://jmp2.uk/stvp-IN4000600Q|WORKING
+Dishoom Films|Movies|India|https://jmp2.uk/stvp-IN460001727|WORKING
+Goldmines (576p)|Movies|India|https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8|WORKING
+Goldmines Movies (576p)|Movies|India|https://mumt04.tangotv.in/m18aqlK4GOLDMINEMOVIES/index.m3u8|WORKING
+Hollywood Desi|Movies|India|https://jmp2.uk/stvp-IN3800010SH|WORKING
+Indywood TV (720p)|Movies|India|https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8|WORKING
+Kadak (1080p)|Movies|India|https://n18syndication.akamaized.net/bpk-tv/Kadak_NW18_MOB/output01/master.m3u8|WORKING
+NH BollyFlix (1080p)|Movies|India|https://jmp2.uk/stvp-IN46000140Q|WORKING
+Raj Digital Plus (1080p)|Movies|India|https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RajTV_Digital_plus/master_1.m3u8|WORKING
+Shemaroo Josh (576p)|Movies|India|https://cdn.pishow.tv/ott/live/337/master.m3u8|WORKING
+Soneri Cinema (360p)|Movies|India|https://samitaorigin.tangotv.in/SONERICINEMA/SAMITAORIGIN/index.m3u8|WORKING
+South Station (1080p)|Movies|India|https://cc-yw7ztecy8do3q.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yw7ztecy8do3q/SS_IN.m3u8|WORKING
+Suriyan TV (576p)|Movies|India|https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8|WORKING
+Thalaivar Hits|Movies|India|https://jmp2.uk/stvp-IN39000282A|WORKING
+The Movie Club (1080p)|Movies|India|https://mumbai-edge.smartplaytv.in/TheMovieClub/index.m3u8|WORKING
+WedoTV Movies|Movies|India|https://jmp2.uk/stvp-IN330000528|WORKING
+Zee Cine Classic (1080p)|Movies|India|https://jmp2.uk/stvp-IN21000014R|WORKING
+Zee South Flix (1080p)|Movies|India|https://jmp2.uk/stvp-IN2100005T2|WORKING
+Sonar Bangla (360p)|Movies|India|https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8|WORKING
+ZB Cinema (1080p)|Movies|India|https://server.zillarbarta.com/ZBCINEMA/index.m3u8|WORKING
+Mahua Play (1080p)|Movies|India|https://cdn.ottlive.co.in/mahuaplay/index.m3u8|WORKING
+Oscar Movies Bhojpuri (720p)|Movies|India|https://cdn.pishow.tv/ott/live/233/master.m3u8|WORKING
+Kairali We (576p)|Movies|India|https://mumt01.tangotv.in/O5aw8Zn3WETV/index.m3u8|WORKING
+Wayanad Vision Movies (720p)|Movies|India|https://online.wayanadvision.in/hls/wvmovies.m3u8|WORKING
+Movie Punjab (720p)|Movies|India|https://mumt01.tangotv.in/O5aw8Zn3MOVIEPUNJAB/index.m3u8|WORKING
+Pitaara (1080p)|Movies|India|https://d2lk5u59tns74c.cloudfront.net/out/v1/500a6b45f5ae41dda445d912b59eaa09/index.m3u8|WORKING
+Punjabi Shorts (1080p)|Movies|India|https://gtc.ottlive.co.in/punjabshort/index.m3u8|WORKING
+NH Tamil Gold (1080p)|Movies|India|https://d3arbp6l7f096k.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gv6wgpbb4mgwk/playlist.m3u8?ads.ads_cdn=cf&ads.app_domain=APP_DOMAIN&ads.cdn=cf|WORKING
+Thalaa TV (1080p)|Movies|India|https://streams2.sofast.tv/ptnr-khabriya/title-THALAA-TV-TAM_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c9d5c8a0-8c52-47bc-954d-e64a11314de2/manifest.m3u8|WORKING
+Tolly TV (1080p)|Movies|India|https://streams2.sofast.tv/ptnr-khabriya/title-TOLLY-TV-TEL_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9bb55dff-7a74-43aa-bcf7-ea537e8b9e92/manifest.m3u8|WORKING
+Jonack (576p)|Regional|India|https://cdn.pishow.tv/ott/live/10006/master.m3u8|WORKING
+Aakaash Aath (576p)|Regional|India|https://cdn.pishow.tv/ott/live/969/master.m3u8|WORKING
+Anjan TV (720p)|Regional|India|https://anjan.vstream.online/anjanorg/ngrp:anjan_hdall/playlist.m3u8|WORKING
+CCTV Kunnamkulam (720p) [Not 24/7]|Regional|India|https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/chunks.m3u8|WORKING
+Malabar Plus (720p)|Regional|India|http://cloud.logichost.in:1935/live/mplus/index.m3u8|WORKING
+Manoranjan Prime (576p)|Regional|India|https://cdn.pishow.tv/ott/live/1474/master.m3u8|WORKING
+R Plus (1080p)|Regional|India|https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5dcc9dc-3a33-4b19-a361-5a5b3aa022f7/index.m3u8|WORKING
+R Plus Gold (1080p)|Regional|India|https://stream.ottlive.co.in/rplusgold/index.m3u8|WORKING
+Ramdhenu (576p)|Regional|India|https://mumt01.tangotv.in/O5aw8Zn3RAMDHENU/index.m3u8|WORKING
+Rongeen TV (720p)|Regional|India|https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8|WORKING
+Rupasi Bangla (720p)|Regional|India|https://cdn.pishow.tv/ott/live/1039/master.m3u8|WORKING
+Spondon (1080p)|Regional|India|https://indianews-yupptv.vgcdn.net/vglive-sk-926943/index.m3u8|WORKING
+Sristi TV (1080p)|Regional|India|https://stream.ottlive.co.in/sristitv/index.m3u8|WORKING
+Taaza TV (720p)|Regional|India|https://live.we2live.in/taazatv/live/playlist.m3u8|WORKING
+U Bangla (1080p)|Regional|India|https://stream.ottlive.co.in/ubangla/index.m3u8|WORKING
+NKR TV Kannada (1080p)|Regional|India|https://stream.ottlive.co.in/nkrtv/index.m3u8|WORKING
+SRK TV (1080p)|Regional|India|https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8|WORKING
+Amrita TV (720p)|Regional|India|https://ddash74r36xqp.cloudfront.net/master.m3u8|WORKING
+City Vision Kannur (576p)|Regional|India|https://live.skystream.in/live/citykannurcity/index.m3u8|WORKING
+Drisya TV (576p)|Regional|India|https://live.skystream.in/live/drishyakarunagapally/index.m3u8|WORKING
+Jeevan TV (576p)|Regional|India|https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/JeevanTV.m3u8|WORKING
+K7 Keralam Channel (1080p)|Regional|India|https://live.skystream.in/live/keralam2742/index.m3u8|WORKING
+Kairali TV (576p)|Regional|India|https://mumt01.tangotv.in/O5aw8Zn3KAIRALI/index.m3u8|WORKING
+Kaumudy TV (720p)|Regional|India|https://oqgdrkxby4rm-hls-live.5centscdn.com/kaumudytv/live.stream/playlist.m3u8|WORKING
+Kerala Today TV (1080p)|Regional|India|https://live.skystream.in/live/krlatoday/index.m3u8|WORKING
+Kerala Vision (576p)|Regional|India|https://cdn.pishow.tv/ott/live/243/master.m3u8|WORKING
+Malabar Channel Live (720p)|Regional|India|http://cloud.logichost.in:1935/live/malabarnews/index.m3u8|WORKING
+Malappuram Cable Vision (1080p)|Regional|India|http://cloud.logichost.in:1935/live/mcvlive/playlist.m3u8|WORKING
+Mei Alai TV (576p)|Regional|India|https://meialai.iptelevishion.com/meialai/2/index.m3u8|WORKING
+Nattuvartha (1080p)|Regional|India|https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8|WORKING
+Pulari TV (576p)|Regional|India|https://mumbai-edge.smartplaytv.in/PulariTV/index.m3u8|WORKING
+Subin TV (1080p)|Regional|India|https://stream.galaxyott.live/live/subintv/index.m3u8|WORKING
+Swantham (576p)|Regional|India|http://cloud.logichost.in:1935/SWANTHAM/live/index.m3u8|WORKING
+Wayanad Vision (1080p)|Regional|India|https://online.wayanadvision.in/hls/wayanadvision.m3u8|WORKING
+Wayanad Vision Plus (720p)|Regional|India|https://online.wayanadvision.in/hls/streaming1.m3u8|WORKING
+Shemaroo Marathi Bana (720p)|Regional|India|https://airtelapp.shemaroo.com/marathibana/smil:marathibanaadp.smil/playlist.m3u8|WORKING
+Nandighosha TV (576p)|Regional|India|https://d1msejlow1t3l4.cloudfront.net/fta/Nandighoshatv/playlist.m3u8|WORKING
+Tarang TV (720p)|Regional|India|https://livetv.tarangplus.in/tarangtv-origin/live/playlist.m3u8|WORKING
+Zodiak TV (1080p)|Regional|India|https://ranacable.duckdns.org/ZodiakTv/index.m3u8|WORKING
+Apna Punjab TV (India) (576p)|Regional|India|https://samitaorigin.tangotv.in/APNAPUNJAB/SAMITAORIGIN/index.m3u8|WORKING
+Gaunda Punjab TV (720p)|Regional|India|http://cdn6.live247stream.com/gaundapunjab/tv/playlist.m3u8|WORKING
+GTC Punjabi (1080p)|Regional|India|https://cdn.ottlive.co.in/gtcpunjabi/index.m3u8|WORKING
+Maha Punjabi (576p)|Regional|India|https://cdn.pishow.tv/ott/live/1521/master.m3u8|WORKING
+MH One (576p)|Regional|India|https://fta.ektv.in/live/353/master.m3u8|WORKING
+MH One Dil Se (576p)|Regional|India|https://fta.ektv.in/live/351/master.m3u8|WORKING
+PTC Punjabi Gold (1080p)|Regional|India|https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6e14bac6d0384e129521a4d005188bfb/index.m3u8|WORKING
+PTC Punjabi HD (1080p)|Regional|India|https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/3e22a9c278db4e3eb779afd42e41b0a6/index.m3u8|WORKING
+Punjab Plus (1080p)|Regional|India|https://punjabplustv.akamaized.net/punjabplustv/master.m3u8|WORKING
+Punjabi TV (720p)|Regional|India|https://samitaorigin.tangotv.in/PUNJABITV/SAMITAORIGIN/index.m3u8|WORKING
+Kalaignar Murasu (396p)|Regional|India|https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/murasu_nim_https/050522/murasu/playlist.m3u8|WORKING
+Kalaignar TV (396p)|Regional|India|https://segment.yuppcdn.net/240122/kalaignartv/playlist.m3u8|WORKING
+Makkal TV (576i)|Regional|India|https://5k8q87azdy4v-hls-live.wmncdn.net/MAKKAL/271ddf829afeece44d8732757fba1a66.sdp/playlist.m3u8|WORKING
+Marutam TV (1080p)|Regional|India|https://mntv.livebox.co.in/mntvhls/live.m3u8|WORKING
+Oli TV (India) (1080p)|Regional|India|https://hlslive.olidigital.in/olitv/olitv/index.m3u8|WORKING
+Periyar Vision (1080p)|Regional|India|https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8|WORKING
+Polimer TV (720p)|Regional|India|https://cdn.pishow.tv/ott/live/1241/master.m3u8|WORKING
+Raj TV (1080p)|Regional|India|https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8|WORKING
+Tamilan TV (576p)|Regional|India|https://mumt04.tangotv.in/m18aqlK4TAMILANTELEVISION/index.m3u8|WORKING
+TamilVision-TV (1080p)|Regional|India|https://live.cmr24.fm/TVI/HD/chunks.m3u8|WORKING
+Thendral TV (576p)|Regional|India|https://hls.thendraltv.in/thendraltv_1210b43d/index.m3u8|WORKING
+ETV Josh (1080p)|Regional|India|https://cc-uyh1ow5zouoio.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uyh1ow5zouoio/WWBI/Amagi/ETV_Josh_IN/playlist.m3u8|WORKING
+Mahaa Max (1080p)|Regional|India|https://mumbai-edge.smartplaytv.in/MahaMax/index.m3u8|WORKING
+Mango (India) (576p)|Regional|India|https://stmv6.voxtvhd.com.br/cinehindi/cinehindi/playlist.m3u8|WORKING
+Santvani Channel (720p)|Regional|India|https://d1hyhsds9hb4o2.cloudfront.net/master.m3u8|WORKING
+Telugu One (1080p)|Regional|India|https://teluguone-yupptv.vgcdn.net/v1/019be9e3f04d1ea55784338b5c3e89/019be9e4474415fc60e93459e1e808/teluguone_2500k.m3u8|WORKING
+Ace TV|Sports|India|https://jmp2.uk/stvp-IN400056QQ|WORKING
+Cricket Gold|Sports|India|https://jmp2.uk/stvp-IN1300001NN|WORKING
+FIFA+|Sports|India|https://jmp2.uk/stvp-IN270000230|WORKING
+Fight TV|Sports|India|https://jmp2.uk/stvp-IN300086YL|WORKING
+Golf Network|Sports|India|https://jmp2.uk/stvp-IN400057EZ|WORKING
+INTROUBLE|Sports|India|https://jmp2.uk/stvp-INBA49000067X|WORKING
+MAVTV Motorsports|Sports|India|https://jmp2.uk/stvp-INBD4700014DU|WORKING
+Red Bull TV|Sports|India|https://jmp2.uk/stvp-IN3000878C|WORKING
+Sports Live|Sports|India|https://jmp2.uk/stvp-IN3000899C|WORKING
+TRACE Sport Stars|Sports|India|https://jmp2.uk/stvp-IN8000085E|WORKING
+WedoTV Sports|Sports|India|https://jmp2.uk/stvp-IN2100015RL|WORKING
+Alright! TV (1080p)|Entertainment|India|https://d3c7vdfq3tyeyw.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/rusk_media/v1/channel/ruskmedia/germane.m3u8|WORKING
+Astroscience (576p)|Entertainment|India|https://yuppnimrestreammum.akamaized.net/181224/smil:astrotech.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b|WORKING
+Auto Live|Entertainment|India|https://jmp2.uk/stvp-IN3600007DC|WORKING
+Bollywood Masala (1080p)|Entertainment|India|https://lamhas.net/bollywoodmasala/index.m3u8|WORKING
+Calvary TV (576p)|Entertainment|India|https://cdn.pishow.tv/ott/live/963/master.m3u8|WORKING
+Challenge Accepted|Entertainment|India|https://jmp2.uk/stvp-IN3600009O8|WORKING
+Citi Channel Online (720p)|Entertainment|India|http://cloud.logichost.in:1935/live/citi/playlist.m3u8|WORKING
+City Channel HD (1080p)|Entertainment|India|https://live.skystream.in/live/citytv2924/index.m3u8|WORKING
+CJ ENM K-Reality|Entertainment|India|https://jmp2.uk/stvp-IN49000103E|WORKING
+Crime Scene TV|Entertainment|India|https://jmp2.uk/stvp-IN24000030L|WORKING
+Crime Tak|Entertainment|India|https://jmp2.uk/stvp-IN2600015OO|WORKING
+Dangal 2 (720p)|Entertainment|India|https://live-dangal2.akamaized.net/liveabr/playlist.m3u8|WORKING
+Dangal TV (720p)|Entertainment|India|https://live-dangal.akamaized.net/liveabr/playlist.m3u8|WORKING
+Desi Channel (1080p)|Entertainment|India|https://desichannel.kableone.com/desichannel/master.m3u8|WORKING
+Disha TV (396p)|Entertainment|India|https://d1msejlow1t3l4.cloudfront.net/fta/dishatv/playlist.m3u8|WORKING
+Drishya TV (576p)|Entertainment|India|https://live.skystream.in/live/drishya5060/index.m3u8|WORKING
+ENT Live|Entertainment|India|https://jmp2.uk/stvp-IN400000830|WORKING
+Epic TV Digital (1080p)|Entertainment|India|https://d1fodel5fjpe8b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-68r9vf9490xt2/master.m3u8?ads.ads_cdn=cf&ads.cdn=cf|WORKING
+FailArmy|Entertainment|India|https://jmp2.uk/stvp-INBA5100030AO|WORKING
+Fast1 (576p)|Entertainment|India|https://cdn.pishow.tv/ott/live/10008/master.m3u8|WORKING
+Fifth Gear|Entertainment|India|https://jmp2.uk/stvp-IN3000022R9|WORKING
+Friends TV (1080p)|Entertainment|India|https://server.playontv.in/friendstv/index.m3u8|WORKING
+Gangaur TV (1080p)|Entertainment|India|https://pbgangaur.wiseplayout.com/Gangaur/master.m3u8|WORKING
+Hi Dost! (720p)|Entertainment|India|https://cdn.pishow.tv/ott/live/224/master.m3u8|WORKING
+House of Crime|Entertainment|India|https://jmp2.uk/stvp-IN4600004HW|WORKING
+HSTV (720p)|Entertainment|India|https://live.castmaxcloud.com/live/hstv.m3u8|WORKING
+Jan TV (576p)|Entertainment|India|https://d1msejlow1t3l4.cloudfront.net/fta/jantv/playlist.m3u8|WORKING
+Kasargod Vision (576p) [Not 24/7]|Entertainment|India|https://live.skystream.in/live/kasaragodvsn/index.m3u8|WORKING
+KCN Kasargod (576p)|Entertainment|India|https://live.skystream.in/live/kcnksrgod/index.m3u8|WORKING
+Korean TV|Entertainment|India|https://jmp2.uk/stvp-IN3600005NF|WORKING
+Mark Rober TV|Entertainment|India|https://jmp2.uk/stvp-IN3900022KR|WORKING
+MBC TV (576p)|Entertainment|India|https://cdn.pishow.tv/ott/live/1017/master.m3u8|WORKING
+Mediavision TV (576i)|Entertainment|India|https://iptv.mediavisionlive.in/jalworld/mvtv/playlist.m3u8|WORKING
+Metro TV (India) (1080p)|Entertainment|India|https://mercury.streambridge.link:8042/telugu/metrotv/index.m3u8|WORKING
+Mh 1 Prime (576p)|Entertainment|India|https://mumt04.tangotv.in/m18aqlK4MHONE/index.m3u8|WORKING
+Midsomer Murders|Entertainment|India|https://jmp2.uk/stvp-IN2200004MX|WORKING
+MK Six (576p)|Entertainment|India|https://mumt06.tangotv.in/qYyB8fXVMKSIX/index.m3u8|WORKING
+Network 10 (720p)|Entertainment|India|https://mumbai-edge.smartplaytv.in/Network10/index.m3u8|WORKING
+Network Payyanur (576p)|Entertainment|India|https://live.skystream.in/live/networkpayyanur/index.m3u8|WORKING
+New Vision HD (576p)|Entertainment|India|https://live.skystream.in/live/newvision2924/index.m3u8|WORKING
+NM Media Channel HD (1080p) [Not 24/7]|Entertainment|India|https://live.skystream.in/live/newmedia2924/index.m3u8|WORKING
+NTC TV (720p)|Entertainment|India|https://galaxyott.live/hls/ntv.m3u8|WORKING
+One Paschima (400p)|Entertainment|India|https://live.ekamraott.com/onepaschima/onepaschima/index.m3u8|WORKING
+Pasand TV (576p)|Entertainment|India|https://d1msejlow1t3l4.cloudfront.net/fta/pasand/playlist.m3u8|WORKING
+Pear TV (576p)|Entertainment|India|https://fta.ektv.in/live/695/master.m3u8|WORKING
+Powran Media (720p) [Not 24/7]|Entertainment|India|https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8|WORKING
+Prarthana Life (720p)|Entertainment|India|https://livetv.tarangplus.in/prarthana-origin/live/playlist.m3u8|WORKING
+Pravasi Channel (1080p)|Entertainment|India|https://m6gdavepdn93-hls-live.5centscdn.com/pravasi/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8|WORKING
+Puthuyugam TV (576p)|Entertainment|India|https://mumt04.tangotv.in/m18aqlK4PUTHUYUGAMTV/index.m3u8|WORKING
+Q TV (576p)|Entertainment|India|https://fta.ektv.in/live/25/master.m3u8|WORKING
+Rang (576p)|Entertainment|India|https://cdn.pishow.tv/ott/live/10017/master.m3u8|WORKING
+Rangmanch|Entertainment|India|https://jmp2.uk/stvp-IN4600016DM|WORKING
+SADA TV (1080p) [Not 24/7]|Entertainment|India|http://cdn12.henico.net:8080/live/sadatv/index.m3u8|WORKING
+Sana TV (1080p)|Entertainment|India|https://vglivessai.akamaized.net/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b6d9e864-ec16-410a-804d-ccf8f720bfaa/index.m3u8|WORKING
+Sansani Live|Entertainment|India|https://jmp2.uk/stvp-IN300091WU|WORKING
+Series K BY MBC|Entertainment|India|https://jmp2.uk/stvp-IN4600019L1|WORKING
+Sharnam TV (576p)|Entertainment|India|https://d1msejlow1t3l4.cloudfront.net/fta/sharanamtv/playlist.m3u8|WORKING
+Shekinah TV (576p)|Entertainment|India|https://cdn.pishow.tv/ott/live/447/master.m3u8|WORKING
+Shemaroo TV (720p)|Entertainment|India|https://airtelapp.shemaroo.com/shemarootv/smil:shemarootvadp.smil/playlist.m3u8|WORKING
+Shemaroo Umang (720p)|Entertainment|India|https://airtelapp.shemaroo.com/shemarooumang/smil:shemarooumangadp.smil/playlist.m3u8|WORKING
+Shubh TV (1080p)|Entertainment|India|https://d2g1vdc6ozl2o8.cloudfront.net/out/v1/0a0dc7d7911b4fddbb4dfc963fdd4b9e/index.m3u8|WORKING
+South Vision (1080p)|Entertainment|India|https://live.skystream.in/live/southvsnklm/index.m3u8|WORKING
+Star Central|Entertainment|India|https://jmp2.uk/stvp-IN24000052F|WORKING
+Studio Yuva (576p)|Entertainment|India|https://d2gvyg6lvauoko.cloudfront.net/230226/studioyuva/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b|WORKING
+Suriya TV (1080p)|Entertainment|India|https://stream.ottlive.co.in/suryatvtamil/index.m3u8|WORKING
+The Cube|Entertainment|India|https://jmp2.uk/stvp-IN2200002GZ|WORKING
+The Lallantop|Entertainment|India|https://jmp2.uk/stvp-IN3800002VK|WORKING
+The Pet Collective India (720p)|Entertainment|India|https://the-pet-collective-international-in.samsung.wurl.tv/playlist.m3u8|WORKING
+The Try Guys|Entertainment|India|https://jmp2.uk/stvp-IN390002534|WORKING
+Total TV Haryana (1080p)|Entertainment|India|https://d2lk5u59tns74c.cloudfront.net/out/v1/4836fb71b5764f70ab1f3815e0295dfd/index.m3u8|WORKING
+UTV HD 24x7 (1080i)|Entertainment|India|https://em4qj6nedyvg-hls-live.wmncdn.net/utv/ab2de115318ae40bdd434e193a2f2e7f.sdp/playlist.m3u8|WORKING
+UTV Palakkad (1080p)|Entertainment|India|https://em4qj6nedyvg-hls-live.wmncdn.net/liveunit/89b1e919eed04e59383cf820d644c20e.sdp/playlist.m3u8|WORKING
+Vanitha TV (576p)|Entertainment|India|https://mumt01.tangotv.in/O5aw8Zn3VANITHA/index.m3u8|WORKING
+Vii MEDIA (1080p)|Entertainment|India|https://viimedia.akamaized.net/viimedia/master.m3u8|WORKING
+Zee Dil Se (1080p)|Entertainment|India|https://jmp2.uk/stvp-IN2100003OJ|WORKING
+Zee Horror Nights (1080p)|Entertainment|India|https://jmp2.uk/stvp-IN2100004C4|WORKING
+Zingabad (1080p)|Entertainment|India|https://stream.ottlive.co.in/zingabad/index.m3u8|WORKING
+Aashirwad TV|Religious|India|https://jmp2.uk/stvp-IN3900027S7|WORKING
+Aastha Bhajan (720p)|Religious|India|https://d2lk5u59tns74c.cloudfront.net/out/v1/218f9e64bdce42369500e93cff50572f/index.m3u8|WORKING
+Aastha HD (720p)|Religious|India|https://aasthaott.akamaized.net/110923/smil:aasthatv.smil/index.m3u8|WORKING
+Aastha Prime 1 (720p)|Religious|India|https://aasthaott.akamaized.net/110923/smil:aasthaprime1.smil/master.m3u8|WORKING
+Bhakti Dhara (720p)|Religious|India|https://newsliveindia.com:4433/bhaktidhara/index.m3u8|WORKING
+Bhakti Play (1080p)|Religious|India|https://cc-pisq3rszc5kpz.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-pisq3rszc5kpz/OTM/OTM_BhaktiFlix-SCTE_SAMSUNG/playlist.m3u8|WORKING
+Bhakti Sagar (576p)|Religious|India|https://mumt05.tangotv.in/87NeALx2BHAKTISAGAR/index.m3u8|WORKING
+Channel Divya (1080p)|Religious|India|https://d2lk5u59tns74c.cloudfront.net/out/v1/40f46fa036df45ee9d28b6eda42eb27c/index.m3u8|WORKING
+Darshan 24 (576p)|Religious|India|https://mumt05.tangotv.in/87NeALx2DARSHAN24/index.m3u8|WORKING
+Dharma Live|Religious|India|https://jmp2.uk/stvp-IN30009003|WORKING
+Divya|Religious|India|https://jmp2.uk/stvp-INBD13000053R|WORKING
+Divya Bhajan (1080p)|Religious|India|https://jmp2.uk/stvp-IN1600002IQ|WORKING
+Grace TV (360p)|Religious|India|https://samitaorigin.tangotv.in/GRACETV/SAMITAORIGIN/index.m3u8|WORKING
+Hare Krsna Pravachan (1080p)|Religious|India|https://dcn72a38509t.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hkpravachan/HKTV/HKPravachan/playlist.m3u8|WORKING
+Hare Krsna TV (1080p)|Religious|India|https://de3osy3rc63bo.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hktv/HKTV/HKWebApp/playlist.m3u8|WORKING
+Hindu Dharmam (576p)|Religious|India|https://mumt01.tangotv.in/O5aw8Zn3HINDUDHARMAM/index.m3u8|WORKING
+Ishwar Bhakti TV (576p)|Religious|India|https://mumt05.tangotv.in/87NeALx2ISHWARBHAKTI/index.m3u8|WORKING
+Jinvani Channel (720p)|Religious|India|https://cdn.pishow.tv/ott/live/989/master.m3u8|WORKING
+Mangalmay TV (576p)|Religious|India|https://yupplivegcpusa.yuppcdn.net/100823/mangalmay_1800/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b|WORKING
+Om Shanti|Religious|India|https://webcastcdnbkwsu.b-cdn.net/live/godlywood_1/index.m3u8|WORKING
+Sadhna TV (576p)|Religious|India|https://mumt05.tangotv.in/87NeALx2SADHNATV/index.m3u8|WORKING
+Sankara TV (576p)|Religious|India|https://mumbai-edge.smartplaytv.in/SriSankara/index.m3u8|WORKING
+Sanskar TV (1080p)|Religious|India|https://d2lk5u59tns74c.cloudfront.net/out/v1/bc57af15b4df4200af5fa4c1d6ab0a72/index.m3u8|WORKING
+Satsang TV (1080p)|Religious|India|https://d2lk5u59tns74c.cloudfront.net/out/v1/e903e03c2b414ee0b74db68d7779ccad/index.m3u8|WORKING
+Shree Sanatan TV (720p)|Religious|India|http://sanatan.valamtv.in/hls/shree/bhattji.m3u8|WORKING
+Total Bhakti (1080p)|Religious|India|https://d34z4embz0hjf6.cloudfront.net/out/v1/d55b3323a9f142638f897378f0b526fe/index.m3u8|WORKING
+ZB Bhakti (720p)|Religious|India|https://server.zillarbarta.com/zbbhakti/index.m3u8|WORKING
+Aastha Gujarati (720p)|Religious|India|https://d2lk5u59tns74c.cloudfront.net/out/v1/f5846689505a485a8d4d4c424009c1b3/index.m3u8|WORKING
+Dharm Sandesh (720p)|Religious|India|https://d2lk5u59tns74c.cloudfront.net/out/v1/aed713462c734923aac946a547265288/index.m3u8|WORKING
+Aastha Kannada (720p)|Religious|India|https://d2lk5u59tns74c.cloudfront.net/out/v1/6938ef4f35324389bf08c16b7e8cd1f7/index.m3u8|WORKING
+Darshana TV (576p)|Religious|India|https://cdn.pishow.tv/ott/live/1453/master.m3u8|WORKING
+Harvest TV (720p)|Religious|India|https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvesttvlive1/bbb19eae240ec100af921d511efc86a0.sdp/index.m3u8|WORKING
+Harvest TV Keralam (720p)|Religious|India|https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestenglish/d1796a22d24e8696c7d5d0b5c349fdd2.sdp/index.m3u8|WORKING
+Powervision TV (720p)|Religious|India|https://mumbai-edge.smartplaytv.in/PowerVision/index.m3u8|WORKING
+Shalom (1080p)|Religious|India|https://d2c4zqo2rb5uf1.cloudfront.net/master.m3u8|WORKING
+Valam TV (720p)|Religious|India|http://cabletv.valamtv.in/hls/stream0.m3u8|WORKING
+Odisha TV (720p)|Religious|India|https://livetv.tarangplus.in/otv-origin/live/playlist.m3u8|WORKING
+Amrit Gurbani (720p)|Religious|India|https://samitaorigin.tangotv.in/AMRITGURBANI/SAMITAORIGIN/index.m3u8|WORKING
+Dukhnivaran Patiala Live (720p)|Religious|India|https://samitaorigin.tangotv.in/DUKHNIWARAN/SAMITAORIGIN/index.m3u8|WORKING
+Fateh TV (1080p)|Religious|India|https://stream.ottlive.co.in/fatehtv/index.m3u8|WORKING
+Namdhari TV (576p)|Religious|India|https://samitaorigin.tangotv.in/NAMDHARICHANNEL/SAMITAORIGIN/index.m3u8|WORKING
+Nanaksar Live (720p)|Religious|India|https://samitaorigin.tangotv.in/NANAKSARLIVE/SAMITAORIGIN/index.m3u8|WORKING
+PTC Simran (1080p)|Religious|India|https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/3bc92ffb55814535801f929a1ac96c57/index.m3u8|WORKING
+Shree Hazur Sahibji (720p)|Religious|India|https://samitaorigin.tangotv.in/SHREEHAZURSAHIBJI/SAMITAORIGIN/index.m3u8|WORKING
+Aaseervatham TV (576p)|Religious|India|https://mumt04.tangotv.in/m18aqlK4AASEERVATHAMTV/index.m3u8|WORKING
+Aastha Tamil (480p)|Religious|India|https://aasthaott.akamaized.net/110923/smil:aasthatamil.smil/playlist.m3u8|WORKING
+Angel TV (1080p)|Religious|India|http://janya-digimix.akamaized.net/vglive-sk-394914/india/ngrp:angelindia_all/playlist.m3u8|WORKING
+Arputhar Yesu TV (576p)|Religious|India|https://account33.livebox.co.in/jesushelpshls/live.m3u8|WORKING
+Dheeran TV (576p)|Religious|India|https://live.we2live.in/dheerantv/dheerantv/playlist.m3u8|WORKING
+Madha TV (576p)|Religious|India|https://cdn.pishow.tv/ott/live/1265/master.m3u8|WORKING
+Mahimai TV (1080p)|Religious|India|https://ktismaservers.in:3161/live/mahimaitvlive.m3u8|WORKING
+Nambikkai TV (576p)|Religious|India|https://cdn.pishow.tv/ott/live/1389/master.m3u8|WORKING
+Bhakthi TV (720p)|Religious|India|https://cdn.pishow.tv/ott/live/397/master.m3u8|WORKING
+Chhaya Chitram Telugu (360p)|Religious|India|https://samitaorigin.tangotv.in/CHHAYACHITRAMTELUGU/SAMITAORIGIN/index.m3u8|WORKING
+Divyavani TV (576p)|Religious|India|https://cdn.pishow.tv/ott/live/1624/master.m3u8|WORKING
+Mahaa Bhakti (1080p)|Religious|India|https://mumbai-edge.smartplaytv.in/MahaBhakthi/index.m3u8|WORKING
+PMC Telugu (1080p)|Religious|India|https://mumbai-edge.smartplaytv.in/PMC/index.m3u8|WORKING
+Shubhsandesh TV (576p)|Religious|India|https://cdn.pishow.tv/ott/live/457/master.m3u8|WORKING
+Subhavaartha TV (720p)|Religious|India|https://2mk9qae4rwyb-hls-live.wmncdn.net/shubhavartha/live.stream/playlist.m3u8|WORKING
+SVBC (1080p)|Religious|India|https://player.mslivestream.net/telugu/5d076e5c3d34cb8bb08e54a4bb7e223e.sdp/playlist.m3u8|WORKING
+SVBC 2 (1080p)|Religious|India|https://player.mslivestream.net/tamil/ac206e74d75b285755ee4924df87d951.sdp/playlist.m3u8|WORKING
+SVBC 3 (720p)|Religious|India|https://player.mslivestream.net/svbc/2e628d7e1b65d31254fd7705ff7ee64d.sdp/playlist.m3u8|WORKING
+SVBC 4 (1080p)|Religious|India|https://player.mslivestream.net/mslive/13a2927187b9700ae7ea82d7841d5b68.sdp/playlist.m3u8|WORKING
+Aaj Tak (720p)|News|India|https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8|WORKING
+ABP News (1080p)|News|India|https://abpmitv.akamaized.net/hls/live/2042842/abpnews/master.m3u8|WORKING
+Bharat Express (1080p)|News|India|https://stream.ottlive.co.in/bharatexpress/index.m3u8|WORKING
+Bharat24 (1080p)|News|India|https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2774c390ad884e06a7b0257c8489e23d/index.m3u8|WORKING
+CNN News 18 (1080p)|News|India|https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.m3u8|WORKING
+Good News Today (1080p)|News|India|https://d2lk5u59tns74c.cloudfront.net/out/v1/75f3183e143240a29fbddd502a6a3f8d/index.m3u8|WORKING
+India Ahead (576p)|News|India|https://cdn.pishow.tv/ott/live/269/master.m3u8|WORKING
+India Today (1080p)|News|India|https://d2lk5u59tns74c.cloudfront.net/out/v1/d4435039c7d1433d9b9d0b6cdc9dd4ff/index.m3u8|WORKING
+India TV (1080p)|News|India|https://vg-indiatv-waves.vgcdn.net/vglive-sk-394591/playlist.m3u8|WORKING
+India TV Speed News (1080p)|News|India|https://cc-lyf4c0hwzg5dd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lyf4c0hwzg5dd/v1/vglive-sk-479089/main.m3u8|WORKING
+Mirror Now (720p)|News|India|https://dai.google.com/linear/hls/event/ClPOullTQky5vGPf7fMZ8g/master.m3u8|WORKING
+NDTV India|News|India|https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u8|WORKING
+News Nation (1080p)|News|India|https://cc-52950m0v2qv0p.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-52950m0v2qv0p/nntv/national/index.m3u8|WORKING
+News18 India (1080p)|News|India|https://n18syndication.akamaized.net/bpk-tv/News18_India_NW18_MOB/output01/master.m3u8|WORKING
+News24|News|India|https://jmp2.uk/stvp-IN3900001YE|WORKING
+NewsX (576p)|News|India|https://cdn.pishow.tv/ott/live/1765/master.m3u8|WORKING
+Republic Bharat (576p)|News|India|https://cdn.pishow.tv/ott/live/1053/master.m3u8|WORKING
+Times Now Navbharat (1080p)|News|India|https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a5ee7c4e7a2a4b15a22a3bcf523b9776/index.m3u8|WORKING
+Zee Bharat (720p)|News|India|https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeehindustan/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/96bbab12-582e-4540-af70-510ab6824581/main.m3u8|WORKING
+Zee News (1080p)|News|India|https://dknttpxmr0dwf.cloudfront.net/index_57.m3u8|WORKING
+Assam Talks (576p)|News|India|https://cdn.pishow.tv/ott/live/258/master.m3u8|WORKING
+DY 365 (360p)|News|India|https://cdn.smartstream.video/smartstream-us/dy365/dy365/playlist.m3u8|WORKING
+Headlines Tripura (720p)|News|India|https://distro.ottlive.co.in/headlinestripura/headlinestripura/index.m3u8|WORKING
+NE Bharat24 (1080p)|News|India|https://stream.ottlive.co.in/nebharat24/index.m3u8|WORKING
+News18 Assam North-East (1080p)|News|India|https://n18syndication.akamaized.net/bpk-tv/News18_Assam_North_East_NW18_MOB/output01/master.m3u8|WORKING
+NK TV 24x7 (1080p)|News|India|https://stream.ottlive.co.in/nktv/index.m3u8|WORKING
+Northeast Live (720p)|News|India|https://server.thelegitpro.in/northeastlive/northeastlive/index.fmp4.m3u8|WORKING
+Prag News (576p)|News|India|https://d1msejlow1t3l4.cloudfront.net/fta/pragnews/playlist.m3u8|WORKING
+Pratidin Time (576p)|News|India|https://cdn.pishow.tv/ott/live/1437/master.m3u8|WORKING
+ABP Ananda (1080p)|News|India|https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8|WORKING
+AKD Calcutta News (1080p)|News|India|https://live.legitpro.co.in/cnnnews/index.m3u8|WORKING
+Akhon Kolkata (478p)|News|India|https://server.playontv.in/ekhonkolkata/ekhonkolkata/index.m3u8|WORKING
+Ananda Barta (720p)|News|India|https://account19.livebox.co.in/Anandabarta2hls/live.m3u8|WORKING
+Bangla Jago (720p)|News|India|https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8|WORKING
+CTVN AKD Plus (1080p)|News|India|https://live.legitpro.co.in/ctvnakdplus/index.m3u8|WORKING
+Kolkata TV (1080p)|News|India|https://cdn.ottlive.co.in/kolkatatv/index.m3u8|WORKING
+News Live Bangla (576p)|News|India|https://cdn.pishow.tv/ott/live/10003/master.m3u8|WORKING
+News18 Bangla (1080p)|News|India|https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/playlist/amg01448-samsungin-news18bangla-samsungin/playlist.m3u8|WORKING
+NK TV Bangla (576p)|News|India|https://mumt05.tangotv.in/87NeALx2NKTVPLUSBANGLA/index.m3u8|WORKING
+R Bangla|News|India|https://jmp2.uk/stvp-INBD2500016OR|WORKING
+Raatdin Bangla (720p)|News|India|https://server.playontv.in/raatdinbangla/index.m3u8|WORKING
+Republic Bangla (576p)|News|India|https://cdn.pishow.tv/ott/live/270/master.m3u8|WORKING
+ZillarBarta News (720p)|News|India|https://server.zillarbarta.com/zillarbarta/index.m3u8|WORKING
+Kashish News (576p)|News|India|https://d1msejlow1t3l4.cloudfront.net/fta/kashishnews/playlist.m3u8|WORKING
+Mahua Khabar (1080p)|News|India|https://cdn.ottlive.co.in/mahuakhabar/index.m3u8|WORKING
+ABP Asmita (1080p)|News|India|https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/asmita-livetv/master.m3u8|WORKING
+GS TV (576p)|News|India|https://cdnplay.peanutsquare.com/560828843292539228453915.m3u8|WORKING
+Gujarat First (1080p)|News|India|https://live1.ottlive.co.in/gujaratfirst/index.m3u8|WORKING
+India News Gujarati (576p)|News|India|https://cdn.pishow.tv/ott/live/339/master.m3u8|WORKING
+Mantavya News (576p)|News|India|https://d1msejlow1t3l4.cloudfront.net/fta/mantavya/playlist.m3u8|WORKING
+News Capital Gujarat (1080p)|News|India|https://newscapital.com/hls/main4/stream.m3u8|WORKING
+News18 Gujarati (1080p)|News|India|https://n18syndication.akamaized.net/bpk-tv/News18_Gujarati_NW18_MOB/output01/master.m3u8|WORKING
+Sandesh News (1080p)|News|India|https://stream.ottlive.co.in/sandeshnews/index.m3u8|WORKING
+VTV News (1080p)|News|India|https://d2lk5u59tns74c.cloudfront.net/out/v1/bbbd0954bad143e783c4bd3ab6ed05bc/index.m3u8|WORKING
+Karnataka News Beat (1080p)|News|India|https://stream.ottlive.co.in/newsbeatkarnataka/index.m3u8|WORKING
+News 1st (576p)|News|India|https://d1msejlow1t3l4.cloudfront.net/fta/News1st/playlist.m3u8|WORKING
+News18 Kannada (1080p)|News|India|https://n18syndication.akamaized.net/bpk-tv/News18_Kannada_NW18_MOB/output01/master.m3u8|WORKING
+Power TV (India) (576p)|News|India|https://cdn.pishow.tv/ott/live/247/master.m3u8|WORKING
+Public TV (720p)|News|India|https://cdn.pishow.tv/ott/live/439/master.m3u8|WORKING
+Raj News Kannada (576p)|News|India|https://cdn.pishow.tv/ott/live/1507/master.m3u8|WORKING
+Republic Kannada (720p)|News|India|https://mumbai-edge.smartplaytv.in/republickannada/index.m3u8|WORKING
+Asianet Suvarna News (720p)|News|India|https://asianet-prasarbharati.vgcdn.net/out/v1/bd05c931d9d94d288bbe455cc0f7e229/playlist.m3u8|WORKING
+Drisya News Pala (576p)|News|India|https://live.skystream.in/live/DrisyaPala2924/index.m3u8|WORKING
+Kairali News (720p)|News|India|https://cdn.pishow.tv/ott/live/1469/master.m3u8|WORKING
+Kannur Vision (1080p)|News|India|https://stream.logichost.in/kannurvision/live/playlist.m3u8|WORKING
+Manorama News (1080p)|News|India|https://mmtvlive3.akamaized.net/v1/master/673630b269b766886555eebfddd4f27f3de3ab50/mmtvAdCampaign3/index.m3u8|WORKING
+Mathrubhumi News (720p)|News|India|https://dn5yap910rvbg.cloudfront.net/live/mbnews/master.m3u8|WORKING
+Media One (720p)|News|India|https://cdn.pishow.tv/ott/live/1481/master.m3u8|WORKING
+News Malayalam 24x7 (1080p)|News|India|https://vglivessai.akamaized.net/ptnr-lg/title-News_Malayalam_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/23b1b63f-0419-4eb7-8816-d502a77d3f50/index.m3u8|WORKING
+News18 Kerala (1080p)|News|India|https://n18syndication.akamaized.net/bpk-tv/News18_Kerala_NW18_MOB/output01/master.m3u8|WORKING
+Prudent Media (1080p)|News|India|https://prudentmcdn.rixcast.com/prudentm.m3u8|WORKING
+Raj News Malayalam (576p)|News|India|https://mumt04.tangotv.in/m18aqlK4RAJNEWSMALAYALAM/index.m3u8|WORKING
+Real News Kerala (1080p) [Not 24/7]|News|India|https://bk7l298nyx53-hls-live.5centscdn.com/realnews/e7dee419f91aa9e65939d3677fb9c4f5.sdp/playlist.m3u8|WORKING
+Reporter TV (576p)|News|India|https://cdn.pishow.tv/ott/live/1510/master.m3u8|WORKING
+ABP Majha|News|India|https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/majha-livetv/master.m3u8|WORKING
+Jai Maharashtra (576p)|News|India|https://d1msejlow1t3l4.cloudfront.net/fta/jaimaharashtra/playlist.m3u8|WORKING
+Lokmat Bharat (1080p)|News|India|https://stream.ottlive.co.in/lokmatbharat/index.m3u8|WORKING
+Lokshahi News (576p)|News|India|https://mumt05.tangotv.in/87NeALx2LOKSAAHI/index.m3u8|WORKING
+NDTV Marathi (1080p)|News|India|https://web-ndtv-marathi.akamaized.net/hls/live/2110470/ndtvmarathi/master_1.m3u8|WORKING
+News Marathi 24x7 (1080p)|News|India|https://stream.ottlive.co.in/newsmarathi/index.m3u8|WORKING
+News18 Marathi (1080p)|News|India|https://n18syndication.akamaized.net/bpk-tv/News18_Lokmat_NW18_MOB/output01/master.m3u8|WORKING
+Pudhari News (576p)|News|India|https://streams.tangotv.in/PUDHARINEWS/ORIGIN/index.m3u8|WORKING
+Top News Marathi (1080p)|News|India|https://live1.ottlive.co.in/topnewsmarathi/topnewsmarathi/index.m3u8|WORKING
+Argus News (576p)|News|India|https://d1msejlow1t3l4.cloudfront.net/fta/argusnews/playlist.m3u8|WORKING
+Ekamra Bharat Odia (400p)|News|India|https://live.ekamraott.com/bharat/bharat/index.m3u8|WORKING
+Kalinga TV (720p)|News|India|https://server.thelegitpro.in/kalingatv/kalingatv/index.m3u8|WORKING
+Kanak News (576p)|News|India|https://d1msejlow1t3l4.cloudfront.net/fta/kanaknews/playlist.m3u8|WORKING
+News18 Odia (1080p)|News|India|https://n18syndication.akamaized.net/bpk-tv/News18_Odia_NW18_MOB/output01/master.m3u8|WORKING
+Chardikla Gurbaani TV (1080p)|News|India|https://chardikalatimestv.gigabitcdn.net/in-chardikala/chardikala-gurbani-tv/playlist.m3u8|WORKING
+Chardikla Time TV (1080p)|News|India|https://chardikalagurbanitv.gigabitcdn.net/in-chardikala/chardikala-timetv/playlist.m3u8|WORKING
+D5 Channel Punjabi (1080p)|News|India|https://d5.tv360.ca:3453/live/cd5live.m3u8|WORKING
+Daily Post TV (1080p)|News|India|https://stream.ottlive.co.in/dailypost/index.m3u8|WORKING
+Global Punjab (1080p)|News|India|https://server.livelegitpro.in/globalpunjab/globalpunjab/index.m3u8|WORKING
+GTC News (1080p)|News|India|https://gtc.ottlive.co.in/gtcnews/index.m3u8|WORKING
+Living India News (1080p)|News|India|https://livingindia.ottlive.co.in/livingindia/index.m3u8|WORKING
+News State Punjab Haryana Himachal (1080p)|News|India|https://jmp2.uk/stvp-IN300083R1|WORKING
+News18 Punjab/Haryana/Himachal (1080p)|News|India|https://n18syndication.akamaized.net/bpk-tv/News18_Punjab_Haryana_HP_NW18_MOB/output01/master.m3u8|WORKING
+Rozana Spokesman (1080p)|News|India|https://live1.ottlive.co.in/spokesman/spokesman/index.m3u8|WORKING
+Sanjha TV (1080p)|News|India|https://livestream.unlimitedcdn.com/sanjhatv/index.m3u8|WORKING
+TV Punjab (720p) [Geo-blocked]|News|India|https://932y483pdjv8-hls-live.5centscdn.com/stream/deb10bae362f810630ec3abedcae5894.sdp/playlist.m3u8|WORKING
+World Punjabi TV (1080p)|News|India|https://live1.ottlive.co.in/worldpunjabitv/worldpunjabitv/index.m3u8|WORKING
+Zee Punjab Haryana Himachal (720p)|News|India|https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeepunjabharyanahima/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/65eed269-2f3a-4dd0-ac89-d18959af28e3/main.m3u8|WORKING
+Gem TV (720p)|News|India|https://gemtv.circle7stream.com/gem/fcce47a8559e30755582c396ce7fce9e.sdp/playlist.m3u8|WORKING
+Kalaignar Seithigal (576p)|News|India|https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/KalaignarSeithigal.m3u8|WORKING
+M Nadu TV (576p)|News|India|https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/index.m3u8|WORKING
+Moon TV (576p)|News|India|https://cdn.pishow.tv/ott/live/1121/master.m3u8|WORKING
+News 7 Tamil (576p)|News|India|https://cdn.pishow.tv/ott/live/1498/master.m3u8|WORKING
+News Tamil 24x7 (1080p)|News|India|https://stream.ottlive.co.in/newstamil/index.m3u8|WORKING
+News18 Tamil Nadu (1080p)|News|India|https://n18syndication.akamaized.net/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/master.m3u8|WORKING
+Polimer News (576p)|News|India|https://cdn.pishow.tv/ott/live/1245/master.m3u8|WORKING
+Prameya News7 (720p)|News|India|https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/7c8ab820-a4ad-4c48-b326-2d7bc6639cef/index.m3u8|WORKING
+Puthiya Thalaimurai (576p)|News|India|https://cdn.pishow.tv/ott/live/1261/master.m3u8|WORKING
+Puthiya Thalaimurai Express (720p)|News|India|https://samitaorigin.tangotv.in/PUTHIYAEXPRESS/SAMITAORIGIN/index.m3u8|WORKING
+Tamil Janam (576p)|News|India|https://mumt01.tangotv.in/O5aw8Zn3JANAMTVTAMIL/index.m3u8|WORKING
+Velicham TV (576p)|News|India|https://mumbai-edge.smartplaytv.in/Velichamtv/index.m3u8|WORKING
+10 TV (720p)|News|India|https://mumbai-edge.smartplaytv.in/10TV/index.m3u8|WORKING
+6 TV Telugu (576p)|News|India|https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8|WORKING
+99TV (720p)|News|India|https://cdn.pishow.tv/ott/live/1211/master.m3u8|WORKING
+ABN Andhra Jyoti (1080p)|News|India|https://stream.ottlive.co.in/abnandhrajyothycdn/index.m3u8|WORKING
+AJ Net News (576p)|News|India|http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8|WORKING
+Anjali TV (720p)|News|India|https://mumbai-edge.smartplaytv.in/AnjaliTV/index.m3u8|WORKING
+BIG TV (1080p)|News|India|https://stream.ottlive.co.in/bigtv/index.m3u8|WORKING
+Big TV 24x7 (1080p)|News|India|https://stream.ottlive.co.in/bigtvmalayalam/index.m3u8|WORKING
+CVR English (720p)|News|India|https://cdn.pishow.tv/ott/live/425/master.m3u8|WORKING
+CVR News (576p)|News|India|https://mumbai-edge.smartplaytv.in/CVRNews/index.m3u8|WORKING
+ETV News (1080p)|News|India|https://cc-3448kp65yhc5w.akamaized.net/WWBI/Amagi/ETV_News_IN/playlist.m3u8|WORKING
+HMTV (India) (720p)|News|India|https://cdn.pishow.tv/ott/live/280/master.m3u8|WORKING
+INews (720p)|News|India|https://cdn.pishow.tv/ott/live/411/master.m3u8|WORKING
+Mahaa News (1080p)|News|India|https://mumbai-edge.smartplaytv.in/MahaNews/index.m3u8|WORKING
+NTV Telugu (1080p)|News|India|https://mumbai-edge.smartplaytv.in/NTVTelugu/index.m3u8|WORKING
+Prime9 News (1080p)|News|India|https://mumbai-edge.smartplaytv.in/Prime9News/index.m3u8|WORKING
+Raj News Telugu (576p)|News|India|https://cdn.pishow.tv/ott/live/279/master.m3u8|WORKING
+Sakshi TV (1080p)|News|India|https://stream.ottlive.co.in/sakshitv/index.m3u8|WORKING
+T News (720p)|News|India|https://cdn.pishow.tv/ott/live/385/master.m3u8|WORKING
+TV5 News (576p)|News|India|https://cdn.pishow.tv/ott/live/387/master.m3u8|WORKING
+V6 News (576p)|News|India|https://d1rc86nwwc9fag.cloudfront.net/140622/v6newsdev/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b|WORKING
+Vande Bharat News (1080p)|News|India|https://stream.ottlive.co.in/vandebharatnews/index.m3u8|WORKING
+BVG (576p)|General|India|https://mumt05.tangotv.in/87NeALx2BVG/index.m3u8|WORKING
+Kite Victers (720p) [Not 24/7]|General|India|https://932y4x26ljv8-hls-live.5centscdn.com/victers/tv.stream/playlist.m3u8|WORKING
+Sansad TV 1 HD (1080p)|General|India|https://d2lk5u59tns74c.cloudfront.net/out/v1/fff8f20221d5456e8922e689d71dedc3/index.m3u8|WORKING
+Vyas Channel (576p)|General|India|https://playhls.media.nic.in/hls/live/vyas/vyas.m3u8|WORKING
+Nagaland TV|News|India|https://cdn.pishow.tv/ott/live/10014/master.m3u8|WORKING
+NKTV Plus|News|India|https://cdn.pishow.tv/ott/live/10013/master.m3u8|WORKING
+Pratham Khabar 24x7 (576p)|News|India|https://livelegitpro.in/hls2/newstime/index.m3u8|WORKING
+Globe TV|News|India|https://mumbai-edge.smartplaytv.in/GlobeTV/index.m3u8|WORKING
+High News|News|India|https://highmedia.livebox.co.in/HIGHNEWShls/LIVE.m3u8|WORKING
+Onkar News (1080p)|News|India|https://stream.ottlive.co.in/onkarnews/index.m3u8|WORKING
+Tara TV (720p)|News|India|https://stream.ottlive.co.in/taratv/index.m3u8|WORKING
+Zee 24 Ghanta|News|India|https://d2dsoyvkr33m05.cloudfront.net/index_4.m3u8|WORKING
+Bangla Plus HD|Drama|India|https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8|WORKING
+D24 Entertainment|Drama|India|https://uttar-purbanewsmedia.cloud/hls/d24/d24live/index.m3u8|WORKING
+KTV Bangla (1080p)|Drama|India|https://stream.ottlive.co.in/ktvbangla/index.m3u8|WORKING
+B4U Bhojpuri|Drama|India|https://fta.ektv.in/live/174/master.m3u8|WORKING
+Epic Bhojpuri Digital|Drama|India|https://cc-8hy4a26pz2uos.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8hy4a26pz2uos/playlist.m3u8|WORKING
+TV13 Gujarati|News|India|https://live.wrencdn.in/wrencdn/hls/tv13_web/index.m3u8|WORKING
+Zee 24 Kalak|News|India|https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee24kalak/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/497f7199-758d-495d-9d2f-a5489231c428/14b7c8ec-16da-47f2-8d7e-5bbaec67b3e2/3.m3u8|WORKING
+JOJO TV|Drama|India|https://vglivessai.akamaized.net/ptnr-lg/title-Jojotv_LG/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b35c1c55-2bd7-46d1-8fe2-f4494b03cc2c/playlist.m3u8|WORKING
+Zee Delhi NCR Haryana|News|India|https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeedelhincr/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cc483a15-1b39-4642-872d-5d08d362ed01/main.m3u8|WORKING
+Epic Bharat Digital (1080p)|Drama|India|https://dt4psgz92awc5.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/naazara_tv/master.m3u8|WORKING
+Manoranjan Grand|Drama|India|https://fta.ektv.in/live/19/master.m3u8|WORKING
+Sony Kal|Drama|India|https://e77bef9b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctY2FfU29ueUtBTF9ITFM/playlist.m3u8|WORKING
+Aaj Ki Khabar|News|India|https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/a65577ae-f9df-4ba8-bcb5-bcd1f04d06cb/index.m3u8|WORKING
+ABP Ganga|News|India|https://fta.ektv.in/live/594/master.m3u8|WORKING
+ANB News (1080p)|News|India|https://stream.ottlive.co.in/anb/index.m3u8|WORKING
+APN News|News|India|https://d1msejlow1t3l4.cloudfront.net/fta/apnnews/playlist.m3u8|WORKING
+Asian News|News|India|https://fta.ektv.in/live/449/master.m3u8|WORKING
+Bansal News|News|India|https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/4f8d92312b9a4783bbd706cf7ed86085/index.m3u8|WORKING
+Bharat Samachar|News|India|https://fta.ektv.in/live/97/97_0.m3u8|WORKING
+C News Bharat|News|India|https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/0d0b4ad9-be6e-43d2-b407-a8386a7adbc3/index.m3u8|WORKING
+Har Khabar|News|India|https://samitaorigin.tangotv.in/HARKHABAR/SAMITAORIGIN/index.m3u8|WORKING
+Hindi Khabar|News|India|https://fta.ektv.in/live/96/96_0.m3u8|WORKING
+HNN 24x7|News|India|https://ott.livelegitpro.in:9899/hnnnews/hnnnews/tracks-v1/index.fmp4.m3u8|WORKING
+IBC 24|News|India|https://fta.ektv.in/live/309/master.m3u8|WORKING
+IN 24 News|News|India|https://stream.ottlive.co.in/in24news/index.m3u8|WORKING
+India Daily Live|News|India|https://vglivessai.akamaized.net/ptnr-lg/title-India_Daily_24*7/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/594fc7fe-7762-4362-aba6-f3958757b8c5/index.m3u8|WORKING
+India Voice|News|India|https://fta.ektv.in/live/94/94_0.m3u8|WORKING
+Jansetu News|News|India|https://server.thelegitpro.in/JansetuNews/index.m3u8|WORKING
+Khabar Fast|News|India|https://fta.ektv.in/live/740/master.m3u8|WORKING
+Live Times|News|India|https://stream.ottlive.co.in/livetimetv/index.m3u8|WORKING
+Media 9 News|News|India|https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3a24ad7f-632f-47f2-acdd-6409bd2e9ec2/playlist.m3u8|WORKING
+Nation News|News|India|https://server.playontv.in/nationnews/index.m3u8|WORKING
+NDTV Madhya Pradesh Chhattisgarh|News|India|https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvmpcg/master_1.m3u8|WORKING
+News 18 Bihar & Jharkhand|News|India|https://n18syndication.akamaized.net/bpk-tv/News18_Bihar_Jharkhand_NW18_MOB/output01/index.m3u8|WORKING
+News 21|News|India|https://stream.ottlive.co.in/news21/index.m3u8|WORKING
+News India 24x7|News|India|https://fta.ektv.in/live/453/master.m3u8|WORKING
+News Leader|News|India|https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/5e81bbe1-f902-442e-b215-232c7f617e88/index.m3u8|WORKING
+News Nation 81|News|India|https://newsnation18.akamaized.net/newsnation18/master.m3u8|WORKING
+News State Bihar Jharkhand|News|India|https://fta.ektv.in/live/732/master.m3u8|WORKING
+News State Madhya Pradesh/Chhattisgarh|News|India|https://fta.ektv.in/live/305/master.m3u8|WORKING
+News State Uttar Pradesh/Uttarakhand|News|India|https://fta.ektv.in/live/302/master.m3u8|WORKING
+News18 Delhi NCR JK|News|India|https://n18syndication.akamaized.net/bpk-tv/News18_JKLH_NW18_MOB/output01/master.m3u8|WORKING
+News18 Madhya Pradesh/Chhattisgarh|News|India|https://n18syndication.akamaized.net/bpk-tv/News18_MP_Chhattisgarh_NW18_MOB/output01/master.m3u8|WORKING
+News18 Uttar Pradesh Uttarakhand|News|India|https://n18syndication.akamaized.net/bpk-tv/News18_UP_Uttarakhand_NW18_MOB/output01/master.m3u8|WORKING
+NSC9 News|News|India|https://legitpro.co.in/nsc9/index.m3u8|WORKING
+Pratham News|News|India|https://samitaorigin.tangotv.in/PRATHAMNEWS/SAMITAORIGIN/index.m3u8|WORKING
+Prime News|News|India|https://cdn.pishow.tv/ott/live/1027/master.m3u8|WORKING
+Sadhna News Madhya Pradesh/Chhattisgarh|News|India|https://mumt04.tangotv.in/m18aqlK4SADHNEWSPMRAJ/index.m3u8|WORKING
+Sadhna Plus News|News|India|https://6n3yow8pl9ok-hls-live.5centscdn.com/sadhananewstv/live.stream/playlist.m3u8|WORKING
+Sudarshan News|News|India|https://cdn.pishow.tv/ott/live/1516/master.m3u8|WORKING
+Surya Samachar|News|India|https://d1msejlow1t3l4.cloudfront.net/fta/suryasamachar/playlist.m3u8|WORKING
+TNP News|News|India|https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8|WORKING
+TV 27 News|News|India|https://mumt04.tangotv.in/m18aqlK4TV27/index.m3u8|WORKING
+TV45 (1080p)|News|India|https://server.livelegitpro.in/bnews24/bnews24/video.m3u8|WORKING
+TVN News|News|India|https://cdn.pishow.tv/ott/live/10010/master.m3u8|WORKING
+Vistaar News|News|India|https://fta.ektv.in/live/734/master.m3u8|WORKING
+Zee Bihar Jharkhand|News|India|https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeebiharjharkhand/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/28077955-07d7-4ae2-8b11-9f318cd69420/main.m3u8|WORKING
+Zee Hindustan|News|India|https://zee-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/96bbab12-582e-4540-af70-510ab6824581/main.m3u8|WORKING
+Zee Madhya Pradesh Chhattisgarh|News|India|https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeemadhyachhattisgarh/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2ab17056-6187-4f0e-a34d-f436ac479d6c/main.m3u8|WORKING
+Zee Uttar Pradesh/Uttarakhand|News|India|https://duw35ict5q7th.cloudfront.net/index_3.m3u8|WORKING
+C TV News|News|India|https://vvsolutions.in/ctvnews/ctvnews.m3u8|WORKING
+E News TV|News|India|https://account10.livebox.co.in/enewstvnoonechannelomsairamhls/live.m3u8|WORKING
+Guarantee News|News|India|https://guaranteenews.in:8443/live/gnews/index.m3u8|WORKING
+News Beat|News|India|https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d0f1a078-3293-4f87-80ac-34cff3279b0d/index.m3u8|WORKING
+Sindhura News|News|India|https://mumbai-edge.smartplaytv.in/SindhuraNews/index.m3u8|WORKING
+Suvarna News|News|India|https://asianetnews.vgcdn.net/ptnr-lg/title-Suvarna_News-LGIndia/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fd1eaf3d-6ff3-4f96-8dfc-a9b9cfbe36ab/playlist.m3u8|WORKING
+TV5 Kannada|News|India|https://segment.yuppcdn.net/050522/tv5kannada/playlist.m3u8|WORKING
+Zee Kannada News|News|India|https://d3vzwoqcbpfm8p.cloudfront.net/index_4.m3u8|WORKING
+Siri Kannada|Drama|India|https://samitaorigin.tangotv.in/SIRIKANNADA/SAMITAORIGIN/index.m3u8|WORKING
+JK 24x7 News|News|India|https://samitaorigin.tangotv.in/JKL24X7NEWS/SAMITAORIGIN/index.m3u8|WORKING
+DD Kashir|Drama|India|https://fta.ektv.in/live/248/master.m3u8|WORKING
+Janam TV|News|India|https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/janamtv_nim_https/140622/janamtvdev/playlist.m3u8|WORKING
+Newstar|News|India|https://live.skystream.in/live/newsstar2924/index.m3u8|WORKING
+VBC News (1080p)|News|India|https://live.skystream.in/live/vbcthdpza/index.m3u8|WORKING
+News State Maharashtra Goa|News|India|https://prasarbharti-nn.vidgyor.com/nntv/nnbrjh/index.m3u8|WORKING
+Zee 24 Taas|News|India|https://dgrvlduwztkd4.cloudfront.net/index_5.m3u8|WORKING
+Jallosh|Drama|India|https://amg30584-amg30584c1-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30584-amg30584c1-amgplt0173/playlist.m3u8|WORKING
+Think TV Marathi|Drama|India|https://vg-vedbiz-incable.vgcdn.net/vglive-sk-394347/v1/01a06ba0e10315fc60e956c6f40cc/01a0c3feed2c1567ee931e109fa3f6/stream.m3u8|WORKING
+DAINIK ASHA|Drama|India|https://mumbai-edge.smartplaytv.in/DainikAsha/index.m3u8|WORKING
+Ekamra Baiscope|Drama|India|https://live.ekamraott.com/baiscope/baiscope/index.m3u8|WORKING
+EKAMRA CINEMA|Drama|India|https://mumbai-edge.smartplaytv.in/ekamracinema/index.m3u8|WORKING
+Ekamra Manoranjan|Drama|India|https://mumbai-edge.smartplaytv.in/EkamraManoranjan/index.m3u8|WORKING
+Rang Rangoli TV|Drama|India|https://live.ekamraott.com/rr/rr/video.m3u8|WORKING
+Knock News Punjabi|News|India|https://knocktv.wiseplayout.com/Knock_News/master.m3u8|WORKING
+News 18 Punjab Haryana|News|India|https://n18syndication.akamaized.net/bpk-tv/News18_Punjab_Haryana_HP_NW18_MOB/output01/index.m3u8|WORKING
+News Only|News|India|https://newsonly.kableone.com/newsonly/master.m3u8|WORKING
+The Unmute|News|India|https://unmute.akamaized.net/unmute/index.m3u8|WORKING
+7x Punjabi TV|Drama|India|https://cdn2.in/7xPunjabihls/live.m3u8|WORKING
+Baaz TV|Drama|India|https://livestream.unlimitedcdn.com/hls/362f5e287d.ulive/_c/base/index.m3u8|WORKING
+Knock TV Punjabi|Drama|India|https://knocktv.wiseplayout.com/Knock_TV/master.m3u8|WORKING
+Nagara TV|Drama|India|https://nagaratv.gigabitcdn.net/in-nagara-tv/nagara-tv-SP/playlist.m3u8|WORKING
+Panjab TV|Drama|India|https://panjabtv.akamaized.net/panjabtv/panjabtvhlsout/playlist.m3u8|WORKING
+Pure Pink Punjabi|Drama|India|https://knocktv1.wiseplayout.com/PurePink/master.m3u8|WORKING
+Pure Punjabi HD|Drama|India|https://livestream.unlimitedcdn.com/agm-pp/pure-punjabi/index.m3u8|WORKING
+WPN World Punjabi|Drama|India|https://mumt06.tangotv.in/qYyB8fXVWPNWORLDPUNJABI/index.m3u8|WORKING
+India News Rajasthan|News|India|https://fta.ektv.in/live/601/master.m3u8|WORKING
+NDTV Rajasthan|News|India|https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvraj/master_1.m3u8|WORKING
+News18 Rajasthan|News|India|https://n18syndication.akamaized.net/bpk-tv/News18_Rajasthan_NW18_MOB/output01/master.m3u8|WORKING
+Sach Bedhadak|News|India|https://sbnews.nexcdn.online/sbnews/live/index.m3u8|WORKING
+Zee Rajasthan|News|India|https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeerajashthannews/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/8e864b9a-1681-41a0-99a6-387490bc5b24/main.m3u8|WORKING
+IBC Tamil|News|India|https://mumbai-edge.smartplaytv.in/IBCTamil/index.m3u8|WORKING
+News J|News|India|https://cdn.pishow.tv/ott/live/1279/master.m3u8|WORKING
+Thanthi TV|News|India|https://cdn.pishow.tv/ott/live/1612/master.m3u8|WORKING
+Village TV|Drama|India|https://live.villagetv.net/villagetv/hd/index.m3u8|WORKING
+A1TV TELUGU NEWS|News|India|https://mumbai-edge.smartplaytv.in/A1TV/index.m3u8|WORKING
+BRK News|News|India|https://cdn.pishow.tv/ott/live/1037/master.m3u8|WORKING
+City News Telugu|News|India|https://mumbai-edge.smartplaytv.in/CityNewsTelugu/index.m3u8|WORKING
+ETV Andhra Pradesh|News|India|https://dydgqt7gwzwgp.cloudfront.net/v1/fbb2721f72d04c66a545fee9ca8c728c/airtFED4D.m3u8|WORKING
+ETV Telangana|News|India|https://d2iclbsmm559pr.cloudfront.net/7dda7e8e5e4a49ff9ac6e6e78a5e6ae0/etv0NXKE.m3u8|WORKING
+J News Telugu|News|India|https://mumbai-edge.smartplaytv.in/JNews/index.m3u8|WORKING
+KTV News|News|India|https://mumbai-edge.smartplaytv.in/KTVNews/index.m3u8|WORKING
+News 9 Today Telugu|News|India|https://mumbai-edge.smartplaytv.in/News9/index.m3u8|WORKING
+News Adda Telugu|News|India|https://mumbai-edge.smartplaytv.in/NewsAdda/index.m3u8|WORKING
+NSR News|News|India|https://mumbai-edge.smartplaytv.in/NSRNEWS/index.m3u8|WORKING
+Public TV News|News|India|https://publictvtelugu.co.in/publictv_1/video.m3u8|WORKING
+S9 News Guntur|News|India|https://mumbai-edge.smartplaytv.in/S9News/index.m3u8|WORKING
+Sree News|News|India|https://vvsolutions.in/sreenews/sreenews.m3u8|WORKING
+SV News Telugu|News|India|https://mumbai-edge.smartplaytv.in/SVNEWS/index.m3u8|WORKING
+Swatantra TV|News|India|https://mumbai-edge.smartplaytv.in/SwatantraTV/index.m3u8|WORKING
+TG5 News Telugu|News|India|https://mumbai-edge.smartplaytv.in/TG5/index.m3u8|WORKING
+Zee News Telugu|News|India|https://zee-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/17fe98f0-d496-4c26-beeb-96b466d01162/main.m3u8|WORKING
+ACL Cornhole TV|Sports|India|https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8|WORKING
+Billiard TV (alt)|Sports|India|https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8|WORKING
+FloRacing 24/7|Sports|India|https://amg02278-amg02278c1-distrotv-us-7534.playouts.now.amagi.tv/playlist/amg02278-flosports-floracing24x7-distrotvus/playlist.m3u8|WORKING
+Lacrosse TV|Sports|India|https://a-cdn.klowdtv.com/live2/lsn_720p/playlist.m3u8|WORKING
+Powder (Actve)|Sports|India|https://amg13231-amg13231c5-xiaomi-international-2912.playouts.now.amagi.tv/playlist/amg13231-actvefast-powder-xiaomiinternational/playlist.m3u8|WORKING
+PowerNation|Sports|India|https://amg01258-raycom-amg01258c1-xiaomi-international-907.playouts.now.amagi.tv/playlist/amg01258-raycomsportsfast-powernation-xiaomiinternational/playlist.m3u8|WORKING
+SportsGrid (Xiaomi Asia)|Sports|India|https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-sportsgridin-xiaomi/playlist.m3u8|WORKING
+Strongman Champions League|Sports|India|https://rightsboosterltd-scl-2-de.xiaomi.wurl.tv/playlist.m3u8|WORKING
+World Poker Tour (Xiaomi Asia)|Sports|India|https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-wpt-xiaomi/playlist.m3u8|WORKING
+Fubo Sports Network|Sports|India|https://dnf08l6u6uxnz.cloudfront.net/master.m3u8|WORKING
+GLORY Kickboxing|Sports|India|https://28f44db7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/VmlkYWFfR2xvcnlLaWNrYm94aW5nX0hMUw/playlist.m3u8|WORKING
+PGA Tour|Sports|India|https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8|WORKING
+Stadium|Sports|India|https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadium_gracenote/vizio_us/latest/main/hls/playlist.m3u8|WORKING
+Swerve Sports|Sports|India|https://a-cdn.klowdtv.com/live3/swervewomenssports_720p/playlist.m3u8|WORKING
+Tennis Channel|Sports|India|https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8|WORKING
+Willow Sports|Sports|India|https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8|WORKING
+World of Freesports|Sports|India|https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8|WORKING
+beIN SPORTS XTRA|Sports|India|https://bein-xtra-bein.amagi.tv/playlist.m3u8|WORKING
+123 Go! English|Kids|India|https://amg02051-soulpublishing-amg02051c17-lg-in-1190.playouts.now.amagi.tv/playlist/amg02051-admecyltd-123goenglish-lgin/playlist.m3u8|WORKING
+BabyFirst|Kids|India|https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8|WORKING
+Kartoon Channel|Kids|India|https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8|WORKING
+Kids TV (LG US)|Kids|India|https://jansonmedia-kidstv-1-us.lg.wurl.tv/playlist.m3u8|WORKING
+Naruto|Kids|India|https://amg00609-palatinmedia-amg00609c1-xiaomi-international-544.playouts.now.amagi.tv/playlist/amg00609-palatinmediafast-naruto-xiaomiinternational/playlist.m3u8|WORKING
+Ninja Kidz TV (Vizio)|Kids|India|https://playworksdigital-ninjakidztv-1-us.vizio.wurl.tv/playlist.m3u8|WORKING
+PocketWatch|Kids|India|https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00286-pocketwatch-pocketwatch-xiaomi/playlist.m3u8|WORKING
+Ryan and Friends|Kids|India|https://ryanandfriends-samsungau.amagi.tv/playlist.m3u8|WORKING
+Super Simple Songs (Roku)|Kids|India|https://janson-supersimplesongs-1-us.roku.wurl.tv/playlist.m3u8|WORKING
+Teen Vee English|Kids|India|https://amg02051-soulpublishing-amg02051c5-lg-in-1846.playouts.now.amagi.tv/playlist/amg02051-admecyltd-teenveeenglish-lgin/playlist.m3u8|WORKING
+Young Hollywood (Xiaomi)|Kids|India|https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00143-younghollywoodl-younghollywood-xiaomi/playlist.m3u8|WORKING
+HappyKids|Kids|India|https://dil9xdvretp0f.cloudfront.net/index.m3u8|WORKING
+ducktv|Kids|India|https://jmp2.uk/stvp-ESBC4700001GR|WORKING
+Vedic|Devotional|India|https://aasthaott.akamaized.net/110923/smil:vedic.smil/playlist.m3u8|WORKING
+RT|English|India|https://wisewatchoott.wiseplayout.com/RT/master.m3u8|WORKING

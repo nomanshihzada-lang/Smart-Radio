@@ -1,11 +1,7 @@
-# Smart Radio
+# Smart Radio TV
 
-Version 1.0.8. Developed by All Technology Update.
+Version 1.0.9. Developed by All Technology Update.
 
-Pakistan radio channels: 162. India radio channels: 1273 working streams, divided by city with counts in the city picker. Fully TalkBack-accessible English interface. Other countries are Coming Soon. More Pakistan channels will be searched later.
+Radio and Television in one accessible app. Radio: Pakistan 164, India 1274. Television: Pakistan 103, India 814. All channels are built into the app.
 
-- `channels.txt` — channel list (name|city|country|stream URL). The app loads this file from GitHub and falls back to its bundled list.
-- `version.json` — update information with What's New notes. The app checks this file; when a newer versionCode is published, it offers Download update inside the app, announces percent progress, and opens the installer.
-- `SmartRadio.apk.b64` — base64 copy of the current APK used for in-app update download.
-
-Share APK uses the Smart Radio title and SmartRadio-v1.0.8.apk file name.
+Update size: 2817214 bytes.

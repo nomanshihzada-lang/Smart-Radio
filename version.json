@@ -1,12 +1,16 @@
 {
-  "app": "Smart Radio",
-  "version": "1.0.8",
-  "versionCode": 10,
-  "channels": 1435,
-  "pakistanChannels": 162,
-  "indiaChannels": 1273,
+  "app": "Smart Radio TV",
+  "version": "1.0.9",
+  "versionCode": 11,
+  "sizeBytes": 2817214,
+  "channels": 1438,
+  "pakistanChannels": 164,
+  "indiaChannels": 1274,
+  "tvChannels": 917,
+  "pakistanTvChannels": 103,
+  "indiaTvChannels": 814,
   "developer": "All Technology Update",
   "downloadUrl": "https://raw.githubusercontent.com/nomanshihzada-lang/Smart-Radio/main/SmartRadio.apk.b64",
   "b64Url": "https://raw.githubusercontent.com/nomanshihzada-lang/Smart-Radio/main/SmartRadio.apk.b64",
-  "notes": "Home and Favourites tabs are now at the bottom of the screen. Pakistan: 162 channels. India: 1273 channels divided by city. Total: 1435 channels. Channels can be refreshed from GitHub without an app update. Other countries Coming Soon."
+  "notes": "Smart Radio TV 1.0.9: Radio and Television in one app. Bottom tabs Radio, Television, Favourites. Pakistan AM and India AM at top of city list. TV Pakistan 103 and India 814 channels category wise. Radio Pakistan 164 and India 1274 channels. All channels built into the app, no Refresh button. Notification and lock screen controls Previous, Play/Pause, Next, Stop. One Play/Pause button. Update size is shown before downloading."
 }

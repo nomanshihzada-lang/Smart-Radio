@@ -1433,3 +1433,6 @@ Sri Harmandir Sahib Live Kirtan|Amritsar|India|https://sgpclive.com/livestream/a
 Bollyhits Radio Feed 2|Mumbai|India|https://radio.bollyhitsradio.com/listen/bollyhits_radio/radio.mp3
 Radio Badal|Bihar-Radio|India|https://listen.openstream.co/6654/;stream.mp3
 Radio BollyFM|Kelomal Tamluk|India|https://stream.zeno.fm/49csmhebs2zuv
+MW 639 Karachi AM|Karachi|Pakistan|https://whmsonic.radio.gov.pk:7000/MW639khi?type=http&nocache=9
+MW 1557 Skardu AM|Skardu|Pakistan|https://whmsonic.radio.gov.pk:8080/relay?type=http&nocache=9
+Akashvani Kavaratti 1152 AM|Kavaratti|India|https://radio.wavespb.com/live/ffb3825f86c4b9e3/ffb3825f86c4b9e3.m3u8
