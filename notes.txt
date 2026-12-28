@@ -1,14 +1,13 @@
-Smart Radio TV version 1.0.11
+Smart Radio TV version 1.0.12
 Developed by All Technology Update
 
 What is new:
-- Channels now refresh automatically once a day from the server. New Pakistan and India radio and TV channels can arrive without updating the app.
-- All channels are still built into the app: Radio Pakistan 164 and India 1274, Television Pakistan 103 and India 814. If there is no internet, the built-in list keeps working.
-- The refresh is silent. There is no Refresh button to press and no message pops up. The navigation drawer shows the date channels were last refreshed.
-- Your favourites and pinned channels stay saved when the list refreshes.
-- Only two countries: Pakistan and India. One compact Country button and one City button, no headings.
-- No search bar inside the country list, city list or category list. The outside Search channels button searches all Pakistan and India radio channels, and Search TV channels searches all TV channels.
-- The AM entry at the top of the city list is named simply AM, so TalkBack announces it clearly.
+- TV playback repair: if the channel list saved by the last update made TV channels stop playing, this update removes that saved list automatically and starts again from the built-in channels. You do not need to clear cache or uninstall.
+- The daily channel refresh is now stricter: a downloaded list is used only when its channel links still match the built-in list. A broken list can never replace the built-in channels.
+- If a TV channel link fails, the app tries once more by itself, using the original link if an edited link failed.
+- Navigation drawer is simpler: no headings. Sleep Timer is one single spinner, for example Sleep Timer: Off. App Language is one single item.
+- All channels are still built into the app: Radio Pakistan 164 and India 1274, Television Pakistan 103 and India 814. Channels refresh automatically once a day from the server, silently, with no Refresh button. Favourites stay saved.
+- Only two countries: Pakistan and India. One compact Country button and one City button. Outside search searches all channels. The AM entry is named simply AM.
 - Notification and lock screen controls: Previous, Play/Pause, Next and Stop. One Play/Pause button.
 - TV channels: long press for Copy Link, Share Link and Edit Link.
 - Update check tells the update size before downloading.
