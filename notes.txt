@@ -1,15 +1,15 @@
-Smart Radio TV version 1.0.9
+Smart Radio TV version 1.0.10
 Developed by All Technology Update
 
 What is new:
-- App name is now Smart Radio TV. Radio and Television in one app.
-- Bottom tabs: Radio, Television, Favourites.
-- Pakistan AM and India AM are at the top of the city list. All Pakistan AM channels are included, even ones that are off at some times.
-- Television: Pakistan and India TV channels, category wise, with search and voice search inside the pickers.
-- All radio and TV channels are built into the app. No Refresh button is needed.
-- Notification controls: Previous, Play/Pause, Next and Stop. Lock screen controls also work. Notification Settings are in the navigation drawer.
-- One Play/Pause button: playing shows Pause, paused shows Play.
-- Update check tells the update size, and What's New notes show after updating.
-- Long press a TV channel for favourite, Copy Link, Share Link and Edit Link.
+- Only two countries now: Pakistan and India. All other countries have been removed.
+- Compact interface: one Country button and one City button. No separate headings above them.
+- No search bar inside the country list and no search bar inside the city list. Just tap Country or City and choose from the list.
+- The outside Search channels button searches all channels: every Pakistan and India radio channel, whatever country or city is selected.
+- Search TV channels also searches all Pakistan and India TV channels.
+- The AM entry at the top of the city list is now named simply AM, so TalkBack announces it clearly.
+- Radio: Pakistan 164 and India 1274 channels. Television: Pakistan 103 and India 814 channels. All channels are built into the app, no Refresh button.
+- Notification and lock screen controls: Previous, Play/Pause, Next and Stop. One Play/Pause button.
+- Update check tells the update size before downloading.
 
 Some channels may be off air at some times or blocked in some places. If a channel does not play, try another channel.

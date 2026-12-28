@@ -1,8 +1,8 @@
 {
   "app": "Smart Radio TV",
-  "version": "1.0.9",
-  "versionCode": 11,
-  "sizeBytes": 2817214,
+  "version": "1.0.10",
+  "versionCode": 12,
+  "sizeBytes": 2813118,
   "channels": 1438,
   "pakistanChannels": 164,
   "indiaChannels": 1274,
@@ -12,5 +12,5 @@
   "developer": "All Technology Update",
   "downloadUrl": "https://raw.githubusercontent.com/nomanshihzada-lang/Smart-Radio/main/SmartRadio.apk.b64",
   "b64Url": "https://raw.githubusercontent.com/nomanshihzada-lang/Smart-Radio/main/SmartRadio.apk.b64",
-  "notes": "Smart Radio TV 1.0.9: Radio and Television in one app. Bottom tabs Radio, Television, Favourites. Pakistan AM and India AM at top of city list. TV Pakistan 103 and India 814 channels category wise. Radio Pakistan 164 and India 1274 channels. All channels built into the app, no Refresh button. Notification and lock screen controls Previous, Play/Pause, Next, Stop. One Play/Pause button. Update size is shown before downloading."
+  "notes": "Smart Radio TV 1.0.10: Only Pakistan and India countries. One compact Country button and one City button, no headings. No search inside country or city list. Outside Search channels searches all Pakistan and India radio channels, and Search TV channels searches all TV channels. AM entry is named simply AM. Radio Pakistan 164 and India 1274, Television Pakistan 103 and India 814, all built in, no Refresh. Update size is shown before downloading."
 }
