@@ -1,16 +1,1 @@
-{
-  "app": "Smart Radio TV",
-  "version": "1.0.10",
-  "versionCode": 12,
-  "sizeBytes": 2813118,
-  "channels": 1438,
-  "pakistanChannels": 164,
-  "indiaChannels": 1274,
-  "tvChannels": 917,
-  "pakistanTvChannels": 103,
-  "indiaTvChannels": 814,
-  "developer": "All Technology Update",
-  "downloadUrl": "https://raw.githubusercontent.com/nomanshihzada-lang/Smart-Radio/main/SmartRadio.apk.b64",
-  "b64Url": "https://raw.githubusercontent.com/nomanshihzada-lang/Smart-Radio/main/SmartRadio.apk.b64",
-  "notes": "Smart Radio TV 1.0.10: Only Pakistan and India countries. One compact Country button and one City button, no headings. No search inside country or city list. Outside Search channels searches all Pakistan and India radio channels, and Search TV channels searches all TV channels. AM entry is named simply AM. Radio Pakistan 164 and India 1274, Television Pakistan 103 and India 814, all built in, no Refresh. Update size is shown before downloading."
-}
+{"app":"Smart Radio TV","b64Url":"https://raw.githubusercontent.com/nomanshihzada-lang/Smart-Radio/main/SmartRadio.apk.b64","channels":1438,"developer":"All Technology Update","downloadUrl":"https://raw.githubusercontent.com/nomanshihzada-lang/Smart-Radio/main/SmartRadio.apk.b64","indiaChannels":1274,"indiaTvChannels":814,"notes":"Smart Radio TV 1.0.11: Channels now refresh automatically once a day from the server, silently, with no Refresh button. All channels are still built into the app (Radio Pakistan 164 and India 1274, Television Pakistan 103 and India 814), so it works without internet. Favourites stay saved when the list refreshes. The navigation drawer shows the date channels were last refreshed. Only Pakistan and India, one compact Country button and one City button, no search inside country or city list, outside search searches all channels, AM entry is named simply AM. Update size is shown before downloading.","pakistanChannels":164,"pakistanTvChannels":103,"sizeBytes":2821310,"tvChannels":917,"version":"1.0.11","versionCode":13}

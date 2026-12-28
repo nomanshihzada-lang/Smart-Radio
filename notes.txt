@@ -1,15 +1,16 @@
-Smart Radio TV version 1.0.10
+Smart Radio TV version 1.0.11
 Developed by All Technology Update
 
 What is new:
-- Only two countries now: Pakistan and India. All other countries have been removed.
-- Compact interface: one Country button and one City button. No separate headings above them.
-- No search bar inside the country list and no search bar inside the city list. Just tap Country or City and choose from the list.
-- The outside Search channels button searches all channels: every Pakistan and India radio channel, whatever country or city is selected.
-- Search TV channels also searches all Pakistan and India TV channels.
-- The AM entry at the top of the city list is now named simply AM, so TalkBack announces it clearly.
-- Radio: Pakistan 164 and India 1274 channels. Television: Pakistan 103 and India 814 channels. All channels are built into the app, no Refresh button.
+- Channels now refresh automatically once a day from the server. New Pakistan and India radio and TV channels can arrive without updating the app.
+- All channels are still built into the app: Radio Pakistan 164 and India 1274, Television Pakistan 103 and India 814. If there is no internet, the built-in list keeps working.
+- The refresh is silent. There is no Refresh button to press and no message pops up. The navigation drawer shows the date channels were last refreshed.
+- Your favourites and pinned channels stay saved when the list refreshes.
+- Only two countries: Pakistan and India. One compact Country button and one City button, no headings.
+- No search bar inside the country list, city list or category list. The outside Search channels button searches all Pakistan and India radio channels, and Search TV channels searches all TV channels.
+- The AM entry at the top of the city list is named simply AM, so TalkBack announces it clearly.
 - Notification and lock screen controls: Previous, Play/Pause, Next and Stop. One Play/Pause button.
+- TV channels: long press for Copy Link, Share Link and Edit Link.
 - Update check tells the update size before downloading.
 
 Some channels may be off air at some times or blocked in some places. If a channel does not play, try another channel.
