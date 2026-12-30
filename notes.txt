@@ -1,1 +1,1 @@
-Smart Radio TV 1.0.17: tabs are Radio, Television, Live Sports and Favourites. All countries are inside Radio and Television country pickers with search. Player has one Play/Pause button only, separate Stop removed.
+Smart Radio TV 1.0.18: fixed the repeated update message. After installing this version, the app will correctly show that it is up to date and will not ask for the same update again. Tabs are Radio, Television, Live Sports and Favourites. All countries are inside Radio and Television country pickers with search. Player has one Play/Pause button only.
