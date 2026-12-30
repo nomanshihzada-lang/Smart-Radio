@@ -57,8 +57,6 @@ A Sports (Link 2)|Sports|Pakistan|http://live.ftpbdlive.com:8080/live/FTPBD-LIVE
 Geo Super|Sports|Pakistan|http://125.209.88.166:45793/BRN/GeoSuper.stream/playlist.m3u8|PHONE-TEST
 One Golf|Sports|Pakistan|http://162.250.201.58:6211/pk/ONEGOLF/index.m3u8|PHONE-TEST
 PK Sports|Sports|Pakistan|https://lbgo.bozztv.com/ssh101/ssh101/pksportshd/playlist.m3u8|PHONE-TEST
-PTV Sports|Sports|Pakistan|https://tvsen5.aynaott.com/kP9vX2mZ7qL5/index.m3u8|WORKING
-PTV Sports (Link 2)|Sports|Pakistan|http://103.250.28.74:8000/play/a019/index.m3u8|PHONE-TEST
 BS Film|Movies|Pakistan|https://lbgo.bozztv.com/ssh101/ssh101/bsfilm/playlist.m3u8|PHONE-TEST
 Filmax|Movies|Pakistan|https://s3.ideationtec.live/Filmax/Filmax.m3u8|PHONE-TEST
 Filmazia|Movies|Pakistan|http://103.250.28.74:8000/play/a02k/index.m3u8|PHONE-TEST
@@ -98,8 +96,6 @@ Mehran TV|Regional|Pakistan|http://103.250.28.74:8000/play/a00m/index.m3u8|PHONE
 Pashto 1|Regional|Pakistan|http://103.250.28.74:8000/play/a00t/index.m3u8|PHONE-TEST
 Sindh TV|Regional|Pakistan|http://103.250.28.74:8000/play/a00u/index.m3u8|PHONE-TEST
 Waseb TV|Regional|Pakistan|http://103.250.28.74:8000/play/a04k/index.m3u8|PHONE-TEST
-PTV Sports (Setup Link)|Sports|Pakistan|http://103.16.24.4:8083/4.m3u8|PHONE-TEST
-PTV Sports (Link 3)|Sports|Pakistan|http://175.107.244.52:4456/play/a042/index.m3u8|WORKING
 Pakistan TV|News|Pakistan|https://cdn.rabta.stream/Pakistan-TV/index.m3u8|WORKING
 ABP Sanjha (576p)|News|India|https://fta.ektv.in/live/641/master.m3u8|WORKING
 Asianet News (1080p)|News|India|https://amg13737-amg13737c1-amgplt0016.playout.now3.amagi.tv/playlist/amg13737-amg13737c1-amgplt0016/playlist.m3u8|WORKING
@@ -915,3 +911,144 @@ HappyKids|Kids|India|https://dil9xdvretp0f.cloudfront.net/index.m3u8|WORKING
 ducktv|Kids|India|https://jmp2.uk/stvp-ESBC4700001GR|WORKING
 Vedic|Devotional|India|https://aasthaott.akamaized.net/110923/smil:vedic.smil/playlist.m3u8|WORKING
 RT|English|India|https://wisewatchoott.wiseplayout.com/RT/master.m3u8|WORKING
+7S Music|Music|India|https://cdn.pishow.tv/ott/live/1257/master.m3u8|PHONE-TEST
+ABC News|News|India|https://stream.ottlive.co.in/abcnews/index.m3u8|PHONE-TEST
+APN|News|India|https://fta.ektv.in/live/593/master.m3u8|PHONE-TEST
+Aadinath TV|Religious|India|https://cdn.pishow.tv/ott/live/252/master.m3u8|PHONE-TEST
+Aastha International|Religious|India|https://aasthaott.akamaized.net/110923/smil:aasthausa.smil/playlist.m3u8|PHONE-TEST
+Abzy Dhakad|Entertainment|India|https://d2lk5u59tns74c.cloudfront.net/out/v1/4fe6ab07a13543d6bdb2ec63b3e2df44/index.m3u8|PHONE-TEST
+Abzy Movies|Entertainment|India|https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/db8d4eca72d64748a00d0631debf542d/index.m3u8|PHONE-TEST
+Adhyatm TV|Religious|India|https://mumbai-edge.smartplaytv.in/AdhyatmTV/index.m3u8|PHONE-TEST
+Anand TV|Religious|India|https://live.legitpro.co.in/anandtv/index.m3u8|PHONE-TEST
+Anand Wari TV|Religious|India|https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8|PHONE-TEST
+Andy Haryana|Music|India|https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8|PHONE-TEST
+Aradana TV|Religious|India|https://yuppnimrestreammum.akamaized.net/181224/smil:aradanatv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b|PHONE-TEST
+Awaaz India TV|News|India|https://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8|PHONE-TEST
+BHI Channel|News|India|https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8|PHONE-TEST
+Bharat AtoZ|News|India|https://live.ekamraott.com/4tv/bharata2z/index.m3u8|PHONE-TEST
+Bollywood 4U|Movies|India|https://streams2.sofast.tv/umaxx/v1/0196d96223231ea506ec2e7986613e/0196d96312d71ebd416a37ff7b3317/playlist.m3u8|PHONE-TEST
+C-10|News|India|https://samitaorigin.tangotv.in/C10/SAMITAORIGIN/index.m3u8|PHONE-TEST
+Chardikla Time TV North America|News|India|https://chardikalanorthamerica.gigabitcdn.net/in-chardikala/chardikala-north-usa/playlist.m3u8|PHONE-TEST
+Chintpurni Live|Religious|India|https://samitaorigin.tangotv.in/CHINTPURNILIVE/SAMITAORIGIN/index.m3u8|PHONE-TEST
+EET TV|Entertainment|India|https://live.streamjo.com/eetlive/eettv.m3u8|PHONE-TEST
+Epic Music Digital|Music|India|https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/playlist.m3u8|PHONE-TEST
+FGN Channel|Religious|India|https://samitaorigin.tangotv.in/FGNCHANNEL/SAMITAORIGIN/index.m3u8|PHONE-TEST
+Filamchi Bhojpuri|Entertainment|India|https://epiconvh.akamaized.net/live/filamchi/master.m3u8|PHONE-TEST
+GDNS Ludhiana|Religious|India|http://akalmultimedia.net:1935/gdnslive/gdns-live/chunklist.m3u8|WORKING
+GTC Punjabi UK|Entertainment|India|https://neotv.ottlive.co.in/gtcpunjabiuk/index.m3u8|PHONE-TEST
+GTC Punjabi US|Entertainment|India|https://neotv.ottlive.co.in/gtcpunjabiusa/index.m3u8|PHONE-TEST
+Global India|News|India|https://server.livelegitpro.in/globalindiatv/globalindiatv/video.m3u8|PHONE-TEST
+Goldmines 2|Movies|India|https://mumt03.tangotv.in/Dsly5z3HGOLDMINES2/index.m3u8|PHONE-TEST
+Goldmines Bollywood|Movies|India|https://mumt03.tangotv.in/Dsly5z3HGOLDMINESBOLLYWOOD/index.m3u8|PHONE-TEST
+GoodNews TV|Religious|India|https://bpgdlwwar3ze-hls-live.wmncdn.net/goodnews/live.stream/playlist.m3u8|PHONE-TEST
+Hebron TV|Religious|India|https://account20.livebox.co.in/charleshls/live.m3u8|PHONE-TEST
+Hope Channel India|Religious|India|https://cdn.pishow.tv/ott/live/1385/master.m3u8|PHONE-TEST
+Hosanna TV|Religious|India|https://asia.mslivestream.net/mslive/bfba54c5c96a6359e2da0ca35f4998af.sdp/playlist.m3u8|PHONE-TEST
+Hosanna TV Global|Religious|India|https://ktismaservers.in:3349/live/hosannatvlive.m3u8|WORKING
+Hosanna TV Hindi|Religious|India|https://ktismaservers.in:3466/live/hosannattvhindhilive.m3u8|PHONE-TEST
+Hyder TV|Regional|India|https://cdn.live247stream.com/hyder/tv/playlist.m3u8|PHONE-TEST
+Imam Hussein TV 4|Religious|India|http://ur.imamhossaintv.com/live/ih4.m3u8|PHONE-TEST
+India News Madhya Pradesh/Chhattisgarh|News|India|https://fta.ektv.in/live/600/master.m3u8|PHONE-TEST
+Jantantra TV|News|India|https://d1msejlow1t3l4.cloudfront.net/fta/jantantratv/playlist.m3u8|PHONE-TEST
+Joy TV|Religious|India|https://ktismaservers.in:3412/live/joytvlive.m3u8|PHONE-TEST
+KBC News|News|India|https://stream.ottlive.co.in/kbcnews/index.m3u8|PHONE-TEST
+KBP Times|News|India|https://kbpnews.cloud/Kbptimes/Kbptimeslive/video.m3u8|PHONE-TEST
+KCL TV|Entertainment|India|https://kcltv.livebox.co.in/kclhls/live.m3u8|PHONE-TEST
+Lakshya TV|Religious|India|https://yuppnimrestreammum.akamaized.net/181224/smil:lakshyatv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b|PHONE-TEST
+Life TV|Religious|India|https://lifetv.livebox.co.in/lifetvhls/lifetv.m3u8|PHONE-TEST
+Lok Sabha TV|Entertainment|India|https://playhls.media.nic.in/hls/live/lstv/lstv.m3u8|PHONE-TEST
+MNTV Music|Music|India|https://mntv.livebox.co.in/musichls/live.m3u8|WORKING
+Mahotsav TV|Religious|India|https://livetv.mahotsavtv.com/mahotsavtv/playout/index.m3u8|PHONE-TEST
+MediBizTV|News|India|https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlist.m3u8|PHONE-TEST
+Media Today News HD|Entertainment|India|https://live.skystream.in/live/mediatday/index.m3u8|PHONE-TEST
+Media9|News|India|https://media9news.akamaized.net/media9/hls/media9tv.m3u8|PHONE-TEST
+Mojo TV|News|India|https://mumt07.tangotv.in/zHjX9OFlMOJOTV/index.m3u8|PHONE-TEST
+Namma Bangalore|Entertainment|India|https://stream.ottlive.co.in/nammatv/index.m3u8|PHONE-TEST
+Naxatra News Hindi|News|India|https://d2gvyg6lvauoko.cloudfront.net/230226/naxatranewshindi/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b|PHONE-TEST
+News State MP & CHG|News|India|https://prasarbharti-nn.vidgyor.com/nntv/nnmp/index.m3u8|PHONE-TEST
+News State UP & UK|News|India|https://prasarbharti-nn.vidgyor.com/nntv/nnup/index.m3u8|PHONE-TEST
+NewsX World|News|India|https://cdn.pishow.tv/ott/live/1049/master.m3u8|PHONE-TEST
+Non Stop Bharat|News|India|https://mumt07.tangotv.in/zHjX9OFlCHAUKASTV/index.m3u8|PHONE-TEST
+OM TV|Religious|India|https://mumt01.tangotv.in/O5aw8Zn3OMTV/index.m3u8|PHONE-TEST
+Only Bharat|News|India|https://mumt07.tangotv.in/zHjX9OFlONLYBHARAT/index.m3u8|PHONE-TEST
+Padharo SA|Religious|India|https://samitaorigin.tangotv.in/PADHAROSA/SAMITAORIGIN/index.m3u8|PHONE-TEST
+Parvasi TV|General|India|https://yuppnimrestreammum.akamaized.net/181224/smil:pravasi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b|PHONE-TEST
+Pocket Films|Movies|India|https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/b8ada260-bb81-472b-b7c1-3a79213a84b8/e02a0ce5-6c42-4cca-bb53-e5cfecff74a9/0.m3u8|PHONE-TEST
+Pulse 24|News|India|https://stream.ottlive.co.in/pulse24news/index.m3u8|PHONE-TEST
+Ragni|Religious|India|https://samitaorigin.tangotv.in/RAGNITV/SAMITAORIGIN/index.m3u8|PHONE-TEST
+Sadvidya TV|Religious|India|https://server.thelegitpro.in/sadvidya/sadvidya/index.m3u8|PHONE-TEST
+Sahana News|News|India|https://mumt03.tangotv.in/Dsly5z3HSAHANANEWS/index.m3u8|PHONE-TEST
+Sai TV|General|India|https://cdn.pishow.tv/ott/live/1235/master.m3u8|PHONE-TEST
+Sairam TV|Religious|India|https://cdn.pishow.tv/ott/live/1611/master.m3u8|PHONE-TEST
+Salvation TV|Religious|India|https://ktismaservers.in:3902/live/salvationtvlive.m3u8|PHONE-TEST
+Samachar Plus|News|India|https://samacharplus.livebox.co.in/samacharplushls/live.m3u8|PHONE-TEST
+Sanskar UK|Religious|India|https://d34z4embz0hjf6.cloudfront.net/out/v1/7ac2789ff9a544a49337d1ffc54ce61c/index.m3u8|PHONE-TEST
+Sanskar USA|Religious|India|https://d2netiedy8cz3x.cloudfront.net/out/v1/9bf6fa4ac8d6432cb98da13b121ba3c2/index.m3u8|PHONE-TEST
+Sanskar Web TV|Religious|India|https://deatfcv3xdvi3.cloudfront.net/out/v1/7a43dd2f64e34ec28da1b4bd6923251a/index.m3u8|PHONE-TEST
+Sathiyam TV|News|India|https://mumt07.tangotv.in/zHjX9OFlSATHIYAMTV/index.m3u8|PHONE-TEST
+Satsang Web TV|Religious|India|https://d1ji7e9jbzm5g8.cloudfront.net/out/v1/769f22f64d80442889306b9c4abea63c/index.m3u8|PHONE-TEST
+Shemaroo Filmi Gaane|Music|India|https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8|PHONE-TEST
+Shri Shyam TV|Religious|India|https://7xshreeshyam.akamaized.net/shreeshyamtv/index.m3u8|PHONE-TEST
+Siri Kannada All Time|Entertainment|India|https://mumt07.tangotv.in/zHjX9OFlSIRIKANNADAALLTIME/index.m3u8|PHONE-TEST
+Sivan Temple TV|Religious|India|https://yuppnimresmum.akamaized.net/120723/smil:sivantempletv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b|PHONE-TEST
+Soham TV|Religious|India|https://mumt03.tangotv.in/Dsly5z3HSOHAMTV/index.m3u8|PHONE-TEST
+Swaraj Express SMBC|News|India|https://d1msejlow1t3l4.cloudfront.net/fta/swarajexpresssmbc/playlist.m3u8|PHONE-TEST
+TBN TV|Entertainment|India|https://live.suricloud.com/hls/tbntv/index.m3u8|PHONE-TEST
+TOI Global|News|India|https://live.sli.ke/live/npnhm84gz9/master.m3u8|PHONE-TEST
+TV27 News|News|India|https://stream.ottlive.co.in/tv27/index.m3u8|PHONE-TEST
+TV30 India|News|India|https://stream.tv30bharat.com/hls/shree/bhattji.m3u8|PHONE-TEST
+TV7 Bharat|News|India|https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/797fcff8-10d6-4c9c-a409-8d0c4fa5c8dd/index.m3u8|PHONE-TEST
+TV7 National|News|India|https://stream.ottlive.co.in/tv7national/index.m3u8|PHONE-TEST
+Thanthi One|Entertainment|India|https://mumt07.tangotv.in/zHjX9OFlTHANTHIONE/index.m3u8|PHONE-TEST
+The Movie Club +2|Movies|India|https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ytipwjqub3kf8/TMC2_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf|PHONE-TEST
+The Voice TV|News|India|https://legitpro.co.in/thevoicetv/thevoicetv/index.m3u8|PHONE-TEST
+Valam TV Dayro|Religious|India|https://mumt03.tangotv.in/Dsly5z3HVALAMDAIRO/index.m3u8|PHONE-TEST
+Vissa TV|Entertainment|India|https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8|PHONE-TEST
+WION|News|India|https://raw.githubusercontent.com/Alstruit/adaptive-streams/alstruit-10_23_in/streams/in/WION.in.m3u8|PHONE-TEST
+YRF Music Nepal|Music|India|https://vidaa.kableone.com/hls/live/2111218/YrfMusic/1.m3u8|PHONE-TEST
+YuppTV Veda|Religious|India|https://yuppnimresmum.akamaized.net/28072023/smil:yupptvveda1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b|PHONE-TEST
+Zainabia Channel|Religious|India|https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8|PHONE-TEST
+Gawahi TV|Religious|Pakistan|https://livecdn.live247stream.com/gawahi/tv/playlist.m3u8|PHONE-TEST
+God Stands Kids Club TV Urdu|Kids|Pakistan|https://online.godstands.tv:5443/WebRTCApp/streams/KidsUrdu.m3u8|PHONE-TEST
+NDTV 24x7|News|India|https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8|PHONE-TEST
+Sadhna TV|Religious|India|https://6n3yow8pl9ok-hls-live.5centscdn.com/sadhanalivetv/live.stream/playlist.m3u8|PHONE-TEST
+Shubhsandesh|Religious|India|https://6284rn2xr7xv-hls-live.wmncdn.net/shubhsandeshtv1/live123.stream/index.m3u8|PHONE-TEST
+Tribe TV|Entertainment|India|https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8|PHONE-TEST
+Twenty Four News|News|India|https://segment.yuppcdn.net/110322/channel24/playlist.m3u8|PHONE-TEST
+Hadi TV 1|Islamic|Pakistan|https://bucharest.zeuscdn724.com/lb0/H1/index.m3u8|WORKING
+Peace TV English|Islamic|Pakistan|https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8|WORKING
+Comedy Tadka|Comedy|India|https://streams2.sofast.tv/WiseM3U8_27/sofast/cleanhls/master.m3u8|PHONE-TEST
+C Malayalam TV|Entertainment|India|https://2-fss-2.streamhoster.com/pl_120/206508-3261972-1/playlist.m3u8|PHONE-TEST
+Channel Y|Entertainment|India|http://cdn19.live247stream.com/channely/tv/playlist.m3u8|PHONE-TEST
+GNT|Entertainment|India|https://tezlive-amd.akamaized.net/hls/live/2016145/gnt/gntlive/live_720p/chunks.m3u8|PHONE-TEST
+NTV Malayalam|Entertainment|India|https://stream.logichost.in/NTV/live/chunklist_w1420234415.m3u8|PHONE-TEST
+Pardesi TV|Entertainment|India|http://stream.pardesitv.online/pardesi/index.m3u8|PHONE-TEST
+RK TV|Entertainment|India|https://mumbai-edge.smartplaytv.in/RKTV/index.m3u8|PHONE-TEST
+Roja TV|Entertainment|India|https://live.rojatv.cloud/rojatv/rojatv/index.m3u8|PHONE-TEST
+Drive In Movie Channel|Movies|India|https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5056383-20ac-488f-b299-6577f66881ff/manifest.m3u8?ads.channel=6594&ads.content_custom_1_param=FAST&ads.user=2&ads.content_custom_3_param=YuppFastIndia&ads.network_name=yuppfast&ads.app_store_url=&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=MOVIES&ads.channel_name=DriveInMovieChannel&ads.language=ENG&ads.user=0|PHONE-TEST
+India Talkies|Movies|India|https://samitaorigin.tangotv.in/INDIATALKIES/SAMITAORIGIN/index.m3u8|PHONE-TEST
+K Cine|Movies|India|https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8|PHONE-TEST
+Tharun movies|Movies|India|https://streaming.livebox.co.in/Tharunmovieshls/live.m3u8|PHONE-TEST
+Deewana|Music|India|https://183.giatvcdn.com/giatvplayout7/giatv-209592/index.m3u8|PHONE-TEST
+DS9 Music|Music|India|https://mumbai-edge.smartplaytv.in/Ds9music/index.m3u8|PHONE-TEST
+Ekamra Musiq|Music|India|https://live.ekamraott.com/musiq/musiq/index.m3u8|PHONE-TEST
+Hindi Hits|Music|India|https://samitaorigin.tangotv.in/HINDIHITS/SAMITAORIGIN/index.m3u8|PHONE-TEST
+KC MUSIC|Music|India|https://rtmp.bmlive.net/bms/kcmusic/index.m3u8|PHONE-TEST
+Only Music|Music|India|https://livestream.unlimitedcdn.com/onlymusic/index.m3u8|PHONE-TEST
+Oye Music|Music|India|https://desitashantv.livebox.co.in/oyemusichls/oyemusic.m3u8|PHONE-TEST
+PUBLIC TV Folk music|Music|India|https://publictvtelugu.co.in/publictvfolkmusic_2/video.m3u8|PHONE-TEST
+Rv tv folk songs|Music|India|https://vvsolutions-server14.in/siticablemovies_31/video.m3u8|PHONE-TEST
+Saga Music|Music|India|https://amg01412-xiaomiasia-sagamusic-xiaomi-h54ye.amagi.tv/playlist/amg01412-xiaomiasia-sagamusic-xiaomi/playlist.m3u8|PHONE-TEST
+SGCN Music|Music|India|https://ethersoftwaresolution.com/live/sgcnmusic/index.m3u8|PHONE-TEST
+SR MUSIC|Music|India|http://srnet.bmlive.net:1935/srmusic/myStream/playlist.m3u8|PHONE-TEST
+Media Vision Live TV|News|India|https://183.giatvcdn.com/ssh101/ssh101/mvtv/chunks.m3u8|PHONE-TEST
+News Live|News|India|https://mumt01.tangotv.in/O5aw8Zn3NEWSLIVE24X7/index.m3u8|PHONE-TEST
+News TV India|News|India|https://streamlive.livebox.co.in/NewsTVIndiahls/live.m3u8|PHONE-TEST
+Public First|News|India|https://samitaorigin.tangotv.in/PUBLICFIRST/SAMITAORIGIN/index.m3u8|PHONE-TEST
+RT India|News|India|https://mumbai-edge.smartplaytv.in/RTIndia/index.m3u8|PHONE-TEST
+Dhoom Music Bangla|Regional|India|https://mumt06.tangotv.in/qYyB8fXVDHOOMMUSIC/index.m3u8|PHONE-TEST
+Enter10 Bangla|Regional|India|https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_360p/chunks.m3u8|PHONE-TEST
+Ruposhi Bangla|Regional|India|https://mumt05.tangotv.in/87NeALx2RUPASIBANGLA/index.m3u8|PHONE-TEST
+Bhagyam TV|Religious|India|https://ott.bhagyam.net/hls/bhagyamweb/index-1409148900-now.m3u8|PHONE-TEST
+Nijam TV|Religious|India|https://nijamtv.indiamatrix.in/nijamtv/nijamtv.m3u8|PHONE-TEST
+Goal TV|Sports|India|https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8|PHONE-TEST
