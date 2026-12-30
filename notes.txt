@@ -1,10 +1,9 @@
-Smart Radio TV version 1.0.13
+Smart Radio TV version 1.0.15
 Developed by All Technology Update
 
 What is new:
-- New Live Sports tab with world sports channels, plus the sports channels already in Television.
-- Many new Pakistan and India TV channels added.
-- Television: Pakistan 103 channels, India 951 channels.
-- Radio stays Pakistan 164 and India 1274 channels.
-- PTV Sports old relay links removed because they were not PTV Sports. No legal PTV Sports direct link is available right now.
+- New All Countries Radio tab: radio stations from 228 countries, 10252 stations. Choose country with search, or search all countries radio.
+- Multi-stream fallback for radio too: old links are not deleted. Alternate links are added with them. If link 1 does not play, the app automatically tries link 2, then link 3, and speaks which link it is trying.
+- Pakistan radio 164 and India radio 1274 channels stay as before.
+- All Countries TV 6482 channels from 170 countries, Pakistan TV 103, India TV 951, Live Sports 126 channels in the tab.
 - Channels are built into the app and refresh automatically once a day.
