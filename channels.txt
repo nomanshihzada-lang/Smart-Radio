@@ -28,6 +28,7 @@ FM 93 Multan|Multan|Pakistan|https://whmsonic.radio.gov.pk:7014/stream?type=http
 FM 93 Rawalpindi|Rawalpindi|Pakistan|https://whmsonic.radio.gov.pk:8036/relay?type=http&nocache=9
 FM 93 Karachi|Karachi|Pakistan|https://whmsonic.radio.gov.pk:7022/stream?type=http&nocache=12
 FM 93 Chitral|Chitral|Pakistan|https://whmsonic.radio.gov.pk:8066/relay?type=http&nocache=9
+FM 93 Gilgit|Gilgit|Pakistan|https://whmsonic.radio.gov.pk:8090/relay?type=http&nocache=9
 MW Bahawalpur|Bahawalpur|Pakistan|https://whmsonic.radio.gov.pk:8092/relay?type=http&nocache=9
 Lahore MW|Lahore|Pakistan|https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9
 Multan MW|Multan|Pakistan|https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12
@@ -42,16 +43,20 @@ Gilgit MW 1512Khz|Gilgit|Pakistan|https://whmsonic.radio.gov.pk:8082/relay?type=
 AAN FM 91.6 Khanewal|Khanewal|Pakistan|http://fusion.shoutca.st:8266/stream
 Aman FM 88.4 Karak|Karak|Pakistan|https://server.mediacast4u.stream:8062/stream
 Apna Karachi FM 107 107.0 FM|Karachi|Pakistan|https://red-sound-c124.thepartnerswork2.workers.dev/
-Awam FM 94 Khushab|Khushab|Pakistan|https://server.mediacast4u.stream:8044/stream
-Awam FM 94 Khushab (Feed 2)|Khushab|Pakistan|https://server.mediacast4u.stream/8010/stream
+Awam FM 94 Khushab|Khushab|Pakistan|https://server.mediacast4u.stream/8010/stream|https://server.mediacast4u.stream:8044/stream
+Awam FM 94 Khushab (Feed 2)|Khushab|Pakistan|https://server.mediacast4u.stream:8044/stream|https://server.mediacast4u.stream/8010/stream
 BOL FM 88 Chakwal|Chakwal|Pakistan|https://stream.zeno.fm/c65hrxz3llbuv
 City FM 89|Karachi|Pakistan|https://radio.cityfm89.com/stream
 Dabang FM 90.4 Attock|Attock|Pakistan|https://server.mediacast4u.stream:8016/stream
-FM 100 Abbottabad Live Radio|Abbottabad|Pakistan|https://cast4.servcast.net/proxy/fm100islamabad/stream
-FM 100 Hyderabad 100.0 FM|Hyderabad|Pakistan|https://cast4.servcast.net/proxy/karachi/stream
-FM 100 Lahore Pakistan|Lahore|Pakistan|https://cast4.servcast.net/proxy/fm100lhr/stream/1/
-FM 100 Pakistan|Online|Pakistan|http://162.244.80.118:4900/stream.mp3
-FM 100 Pakistan (Feed 2)|Online|Pakistan|http://162.244.80.118:3024/stream.mp3
+FM 100 Karachi 100.0 FM|Karachi|Pakistan|https://cast4.servcast.net/proxy/karachi/stream|http://162.244.80.118:3024/stream.mp3
+FM 100 Lahore 100.0 FM|Lahore|Pakistan|https://cast4.servcast.net/proxy/fm100lhr/stream/1/|https://cast4.servcast.net/proxy/fm100lhr/stream
+FM 100 Islamabad 100.0 FM|Islamabad|Pakistan|https://cast4.servcast.net/proxy/fm100islamabad/stream|http://162.244.80.118:4900/stream.mp3
+FM 100 Hyderabad 100.0 FM (Karachi feed)|Hyderabad|Pakistan|https://cast4.servcast.net/proxy/karachi/stream|http://162.244.80.118:3024/stream.mp3
+FM 100 Rahim Yar Khan 100.0 FM (Karachi feed)|Rahim Yar Khan|Pakistan|https://cast4.servcast.net/proxy/karachi/stream|http://162.244.80.118:3024/stream.mp3
+FM 100 Multan 100.0 FM (Karachi feed)|Multan|Pakistan|https://cast4.servcast.net/proxy/karachi/stream|http://162.244.80.118:3024/stream.mp3
+FM 100 Abbottabad 100.0 FM (Islamabad feed)|Abbottabad|Pakistan|https://cast4.servcast.net/proxy/fm100islamabad/stream|http://162.244.80.118:4900/stream.mp3
+FM 100 Gujrat 100.0 FM (Islamabad feed)|Gujrat|Pakistan|https://cast4.servcast.net/proxy/fm100islamabad/stream|http://162.244.80.118:4900/stream.mp3
+FM 100 Jhelum 100.0 FM (Islamabad feed)|Jhelum|Pakistan|https://cast4.servcast.net/proxy/fm100islamabad/stream|http://162.244.80.118:4900/stream.mp3
 Hot FM 105 Hyderabad 105.0 FM|Hyderabad|Pakistan|https://cc.vmakerhost.com/proxy/sc_hyd1?mp=/stream
 Hot FM 105 Karachi|Karachi|Pakistan|https://cc.vmakerhost.com/proxy/sc_khi1?mp=/stream
 Hot FM 105 Karachi (Feed 2)|Karachi|Pakistan|http://172.93.237.106:8000/listen.mp3
@@ -61,6 +66,11 @@ Hot FM 97 Chitral|Chitral|Pakistan|https://cc.vmakerhost.com/proxy/sc_chit?mp=/s
 Hot FM 98 Jacobabad|Jacobabad|Pakistan|https://cc.vmakerhost.com/proxy/sc_jaco?mp=/stream
 Hot FM 105 Nawabshah|Nawabshah|Pakistan|https://stream.zeno.fm/t961q1d0vp6vv/
 Hum FM 106.2 Islamabad|Islamabad|Pakistan|https://server.mediacast4u.stream/8002/stream
+Hum FM 106.2 Karachi (shared feed)|Karachi|Pakistan|https://server.mediacast4u.stream/8002/stream
+Hum FM 106.2 Sukkur (shared feed)|Sukkur|Pakistan|https://server.mediacast4u.stream/8002/stream
+Hum FM 106.2 Larkana (shared feed)|Larkana|Pakistan|https://server.mediacast4u.stream/8002/stream
+Hum FM 106.2 Mirpurkhas (shared feed)|Mirpurkhas|Pakistan|https://server.mediacast4u.stream/8002/stream
+Humara FM 90 Faisalabad|Faisalabad|Pakistan|https://us4new.listen2myradio.com:2199/live.mp3?typeportmount=s2_12277_stream_350563953
 Jeay FM Sukkur 88.0 FM|Sukkur|Pakistan|https://ssl.rockhost.com/proxy/sukkur?mp=/stream
 Jeay FM 88.8 Larkana|Larkana|Pakistan|https://ssl.rockhost.com/proxy/larkana?mp=/stream
 Jeay FM 90.4 Matli|Matli|Pakistan|https://cc.vmakerhost.com/proxy/jeayfm2?mp=/matli
@@ -129,6 +139,7 @@ Buzz FM|Online|Pakistan|http://fusion.shoutca.st:8112/stream
 Suno FM Timergara|Timergara|Pakistan|https://stream.zeno.fm/9qqtf5tqwwxuv
 Spice FM107|Online|Pakistan|https://stream.zeno.fm/7h2gbp077f8uv
 Radio Aman 88.4 Tank|Tank|Pakistan|https://server.mediacast4u.stream/8038/stream
+Radio Aman 88.4 Battagram|Battagram|Pakistan|https://server.mediacast4u.stream/8024/stream/
 CoastFunk Karachi|Karachi|Pakistan|https://coastfunk.com/listen/live/radio.mp3
 Awaz-e-Haq World Radio|Online|Pakistan|https://ahwr.out.airtime.pro/ahwr_a
 Alkaram Radio|Online|Pakistan|https://listen.radioking.com/radio/778829/stream/846380
@@ -160,6 +171,18 @@ Mast FM103 Faisalabad|Faisalabad|Pakistan|https://stream.mastfm103.net/faisalaba
 Jeay FM 91.6 Matiari|Matiari|Pakistan|https://cc.vmakerhost.com/proxy/jeayfm?mp=/matiari
 Radio Pakistan D.I. Khan MW|D.I. Khan|Pakistan|https://whmsonic.radio.gov.pk:7000/Dikhan
 Rock City Lahore online|Lahore|Pakistan|https://eu1.fastcast4u.com/proxy/sludgey/stream
+Power99 FM Islamabad|Islamabad|Pakistan|https://isb.power99.live/stream
+Power99 FM Abbottabad|Abbottabad|Pakistan|https://abt.power99.live/stream
+Power99 FM Vehari|Vehari|Pakistan|https://vehari.power99.live/stream
+Mast FM 103 Karachi|Karachi|Pakistan|https://stream.mastfm103.net/karachi
+FM91 Pakistan Karachi|Karachi|Pakistan|https://cc.vmakerhost.com/proxy/karachi?mp=/stream
+Radio Jeevay Pakistan|Online|Pakistan|https://s7.reliastream.com/proxy/tahash07?mp=/stream
+Universal Health Radio Urdu|Online|Pakistan|https://radio.universalhealthradio.org/uhr-ur.mp3
+Quran Urdu Translation (Abdul Basit)|Online|Pakistan|http://live.mp3quran.net:9752/
+Radio Quran (Online Islamic)|Online|Islamic|https://stream.radiojar.com/0tpy1h0kxtzuv
+Forgotten Echoes|Online|Pakistan|https://usa14.fastcast4u.com/proxy/forgottenechoes?mp=/1
+Dunya News Audio|Online|Pakistan|https://imob.dunyanews.tv/live/rddaudrgn.sdp/playlist.m3u8
+Madani Channel Urdu Audio|Online|Pakistan|https://audio.madanichannel.tv/listen/urdu_live/radio.mp3
 Live News 24x7|Online|India|https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi01/air001_Auto.m3u8
 Vividh Bharati|Online|India|https://radio.wavespb.com/live/146ed6ec6dea5a24/146ed6ec6dea5a24.m3u8
 Raagam|Online|India|https://d3r9rhourdc02u.cloudfront.net/assets/radio/airbang04/air036_Auto.m3u8
@@ -1436,3 +1459,224 @@ Radio BollyFM|Kelomal Tamluk|India|https://stream.zeno.fm/49csmhebs2zuv
 MW 639 Karachi AM|Karachi|Pakistan|https://whmsonic.radio.gov.pk:7000/MW639khi?type=http&nocache=9
 MW 1557 Skardu AM|Skardu|Pakistan|https://whmsonic.radio.gov.pk:8080/relay?type=http&nocache=9
 Akashvani Kavaratti 1152 AM|Kavaratti|India|https://radio.wavespb.com/live/ffb3825f86c4b9e3/ffb3825f86c4b9e3.m3u8
+Radio Awaz FM 99.4 Lahore|Lahore|Pakistan|http://lahorefm994-awazradionetwork.radioca.st:8000/stream
+Radio Awaz Sahiwal|Sahiwal|Pakistan|http://sahiwalfm105-awazradionetwork.radioca.st:8000/stream
+Radio Awaz FM 97 Islamabad|Islamabad|Pakistan|https://isbfm97-awazradionetwork.radioca.st/stream
+Radio One FM 91 Gwadar (Karachi feed)|Gwadar|Pakistan|http://cc.vmakerhost.com:8147/stream
+Kashmir Radio|Online|Pakistan|https://stream.zeno.fm/epyt7s3rqg8uv
+Swat Radio Station|Swat|Pakistan|https://stream.zeno.fm/tm2z2p23zmrvv
+Hum Samaj Radio|Online|Pakistan|https://stream.zeno.fm/5dz366ddx98uv
+Radio Hazara|Online|Pakistan|https://stream.zeno.fm/u7suwt8erd0uv
+Ranrra|Online|Pakistan|https://stream.zeno.fm/2zf0h6z4cy8uv
+Albela Radio Karachi|Karachi|Pakistan|https://stream.zeno.fm/unuxi3r4jjouv
+DenSounds|Online|Pakistan|https://stream.zeno.fm/uovss3nkah4tv
+Mastifm95|Online|Pakistan|https://stream.zeno.fm/9s2u7aewxd0uv
+city24news|Online|Pakistan|https://stream.zeno.fm/usdaemkpcphvv
+Bolo Jawan|Online|Pakistan|https://stream.zeno.fm/08qhzww95ceuv
+Pak100 Karachi|Karachi|Pakistan|https://stream.zeno.fm/4bav1shcna0uv
+Sargodha Online|Sargodha|Pakistan|https://stream.zeno.fm/ppzh0ndxuchvv
+Apna Radio FM|Online|Pakistan|https://stream.zeno.fm/7byseweet18uv
+Quran Radio Lahore|Lahore|Pakistan|https://stream.zeno.fm/ztxvjc0wlsstv
+AL QURAN|Online|Pakistan|https://stream.zeno.fm/n486ww4g21zuv
+BUKC WebRadio|Karachi|Pakistan|https://stream.zeno.fm/iryftyvutrvtv
+mishalradio|Online|Pakistan|https://stream.zeno.fm/q2suy3q8mg0uv
+Malangi|Online|Pakistan|https://stream.zeno.fm/h7mrqw5vmc9uv
+JHOKERADIO|Online|Pakistan|https://stream.zeno.fm/sfu47qmnsg8uv
+Bore Radio|Online|Pakistan|https://stream.zeno.fm/q5uyh47x1f8uv|https://stream.zeno.fm/41k5dckh7f0uv
+Holy Quran Radio Saudi Arabia|Saudi Arabia|Islamic|https://live.kwikmotion.com/sbrksaquranradiolive/ksaquranradio/chunks.m3u8
+Dubai Holy Quran 91.4 FM|United Arab Emirates|Islamic|https://uk5.internet-radio.com/proxy/dubaiholyquran?mp=/stream
+RAK Quran Ras Al Khaimah|United Arab Emirates|Islamic|https://studio18.radiolize.com/radio/8130/rakquran.mp3
+Qatar Quran Radio 103.4 FM|Qatar|Islamic|https://live.kwikmotion.com/qmcquranradiolive/quranradio/playlist.m3u8
+Qatar Quran Radio 106 FM|Qatar|Islamic|https://live.kwikmotion.com/qmcquranradio2live/quranradio2/playlist.m3u8
+Diyanet Kur'an Radyo Turkey|Turkey|Islamic|https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c14192aa92.smil/playlist.m3u8
+Quran Urdu Translation Abdulbasit|Urdu|Islamic|https://backup.qurango.net/radio/translation_quran_urdu_basit
+Quran Urdu Translation Sudais and Shuraim|Urdu|Islamic|https://backup.qurango.net/radio/translation_quran_urdu_sds_shur
+Quran Urdu Translation Minshawi|Urdu|Islamic|https://backup.qurango.net/radio/translation_quran_urdu_minsh
+Quran English Translation Abdulbasit|English|Islamic|https://backup.qurango.net/radio/translation_quran_english_basit
+Quran English Translation Abdullah Basfar|English|Islamic|https://backup.qurango.net/radio/translation_quran_english_bsfr
+Quran English Translation Walk Abdulbasit|English|Islamic|https://backup.qurango.net/radio/translation_quran_english_walk_basit
+Radio Pakistan FM 101 Kohat|Kohat|Pakistan|https://whmsonic.radio.gov.pk:8068/relay
+CRI FM 98 Dosti Channel|Islamabad|Pakistan|https://whmsonic.radio.gov.pk:8084/stream/
+UCP FM 92.6|Lahore|Pakistan|http://fm.ucp.edu.pk/92.6
+ARY News Audio|Online|Pakistan|https://arynewsm.aryzap.com/v1/0183ef4f7c260b8ed5941a38bc84/0183ef4fadde0b8ed5941a38bc87/newsaudio_audio_newsAudio.m3u8?isSubM3u8=1
+AllForMasti|Online|Pakistan|https://stream.zeno.fm/16d3duge5zhvv
+Radio Asian World|Online|Pakistan|https://stream.zeno.fm/t827cvcp7s8uv
+SUNO FM BLN|Online|Pakistan|https://stream.zeno.fm/rupdjglocbvtv
+CRP Radio|Online|Pakistan|https://stream.zeno.fm/qq9fqqz5t18uv
+Dil Dil Pakistan|Online|Pakistan|https://stream.zeno.fm/ht922k838zhvv
+pkradio|Online|Pakistan|https://stream.zeno.fm/qssv313abshvv
+RADIO 25HRS|Online|Pakistan|https://stream.zeno.fm/gmk4bkw59f0uv
+Sindhi Geet by Murtaza|Online|Pakistan|https://stream.zeno.fm/isnbh25b3j7vv
+ARSHAD LAGHARI|Online|Pakistan|https://stream.zeno.fm/7rhw78ta6uhvv
+DC Naat Radio|USA Urdu|Islamic|http://s33.myradiostream.com:13872/listen.m4a
+Quran Recitation - Ahmad Al-Hawashi|Arabic|Islamic|https://backup.qurango.net/radio/ahmad_alhawashi
+Quran Recitation - Ahmad Saber|Arabic|Islamic|https://backup.qurango.net/radio/ahmad_saber
+Quran Recitation - Ahmad Nauina|Arabic|Islamic|https://backup.qurango.net/radio/ahmad_nauina
+Quran Recitation - Akram Alalaqmi|Arabic|Islamic|https://backup.qurango.net/radio/akram_alalaqmi
+Quran Recitation - Alzain Mohammad Ahmad|Arabic|Islamic|https://backup.qurango.net/radio/alzain_mohammad_ahmad
+Quran Recitation - Al-Qaria Yassen|Arabic|Islamic|https://backup.qurango.net/radio/alqaria_yassen
+Quran Recitation - Jamal Shaker Abdullah|Arabic|Islamic|https://backup.qurango.net/radio/jamal_shaker_abdullah
+Quran Recitation - Khalid Abdulkafi|Arabic|Islamic|https://backup.qurango.net/radio/khalid_abdulkafi
+Quran Recitation - Sahl Yassin|Arabic|Islamic|https://backup.qurango.net/radio/sahl_yassin
+Quran Recitation - Sayeed Ramadan|Arabic|Islamic|https://backup.qurango.net/radio/sayeed_ramadan
+Quran Recitation - Shirazad Taher|Arabic|Islamic|https://backup.qurango.net/radio/shirazad_taher
+Quran Recitation - Saber Abdulhakm|Arabic|Islamic|https://backup.qurango.net/radio/saber_abdulhakm
+Quran Recitation - Salah Albudair|Arabic|Islamic|https://backup.qurango.net/radio/salah_albudair
+Quran Recitation - Salah Alhashim|Arabic|Islamic|https://backup.qurango.net/radio/salah_alhashim
+Quran Recitation - Slaah Bukhatir|Arabic|Islamic|https://backup.qurango.net/radio/slaah_bukhatir
+Quran Recitation - Abdulbari Mohammad|Arabic|Islamic|https://backup.qurango.net/radio/abdulbari_mohammad
+Quran Recitation - Abdullah Al-Mattrod|Arabic|Islamic|https://backup.qurango.net/radio/abdullah_almattrod
+Quran Recitation - Abdulmohsin Al-Harthy|Arabic|Islamic|https://backup.qurango.net/radio/abdulmohsin_alharthy
+Quran Recitation - Abdulmohsin Al-Obaikan|Arabic|Islamic|https://backup.qurango.net/radio/abdulmohsin_alobaikan
+Quran Recitation - Abdulhadi Kanakeri|Arabic|Islamic|https://backup.qurango.net/radio/abdulhadi_kanakeri
+Quran Recitation - Abdulwadood Haneef|Arabic|Islamic|https://backup.qurango.net/radio/abdulwadood_haneef
+Quran Recitation - Omar Al-Qazabri|Arabic|Islamic|https://backup.qurango.net/radio/omar_alqazabri
+Quran Recitation - Nabil Al Rifay|Arabic|Islamic|https://backup.qurango.net/radio/nabil_al_rifay
+Quran Recitation - Neamah Al-Hassan|Arabic|Islamic|https://backup.qurango.net/radio/neamah_alhassan
+Quran Recitation - Waleed Alnaehi|Arabic|Islamic|https://backup.qurango.net/radio/waleed_alnaehi
+Quran Recitation - Yasser Al-Qurashi|Arabic|Islamic|https://backup.qurango.net/radio/yasser_alqurashi
+Quran Recitation - Yasser Al-Mazroyee|Arabic|Islamic|https://backup.qurango.net/radio/yasser_almazroyee
+Quran Recitation - Yahya Hawwa|Arabic|Islamic|https://backup.qurango.net/radio/yahya_hawwa
+Quran Recitation - Yousef Alshoaey|Arabic|Islamic|https://backup.qurango.net/radio/yousef_alshoaey
+Quran Recitation - Mohammad Saleh Alim Shah|Arabic|Islamic|https://backup.qurango.net/radio/mohammad_saleh_alim_shah
+Quran Recitation - Mohammad Abdullkarem|Arabic|Islamic|https://backup.qurango.net/radio/mohammad_abdullkarem
+Quran Recitation - Mohammad Al-Abdullah (Al-Bizzi)|Arabic|Islamic|https://backup.qurango.net/radio/mohammad_alabdullah_albizi
+Quran Recitation - Mohammad Al-Abdullah (Al-Duri)|Arabic|Islamic|https://backup.qurango.net/radio/mohammad_alabdullah_aldorai
+Quran Recitation - Mustafa Al-Lahoni|Arabic|Islamic|https://backup.qurango.net/radio/mustafa_allahoni
+Quran Recitation - Mustafa Raad Alazawy|Arabic|Islamic|https://backup.qurango.net/radio/mustafa_raad_alazawy
+Quran Recitation - Maher Shakhashero|Arabic|Islamic|https://backup.qurango.net/radio/maher_shakhashero
+Quran Recitation - Mahmood AlSheimy|Arabic|Islamic|https://backup.qurango.net/radio/mahmood_alsheimy
+Quran Recitation - Khalid Almohana|Arabic|Islamic|https://backup.qurango.net/radio/khalid_almohana
+Quran Recitation - Adel Al-Khalbany|Arabic|Islamic|https://backup.qurango.net/radio/adel_alkhalbany
+Quran Recitation - Mousa Bilal|Arabic|Islamic|https://backup.qurango.net/radio/mousa_bilal
+Quran Recitation - Hatem Fareed Alwaer|Arabic|Islamic|https://backup.qurango.net/radio/hatem_fareed_alwaer
+Quran Recitation - Mahmood Al-Rifai|Arabic|Islamic|https://backup.qurango.net/radio/mahmood_al_rifai
+Quran Recitation - Ibrahim Aldosari|Arabic|Islamic|https://backup.qurango.net/radio/ibrahim_aldosari
+Quran Recitation - Jamaan Alosaimi|Arabic|Islamic|https://backup.qurango.net/radio/jamaan_alosaimi
+Quran Recitation - Yousef Bin Noah Ahmad|Arabic|Islamic|https://backup.qurango.net/radio/yousef_bin_noah_ahmad
+Quran Recitation - Moeedh Alharthi|Arabic|Islamic|https://backup.qurango.net/radio/moeedh_alharthi
+Quran Recitation - Mohammad Rashad Alshareef|Arabic|Islamic|https://backup.qurango.net/radio/mohammad_rashad_alshareef
+Quran Recitation - Abdullah Al-Kandari|Arabic|Islamic|https://backup.qurango.net/radio/abdullah_alkandari
+Quran Recitation - Ahmed Amer|Arabic|Islamic|https://backup.qurango.net/radio/ahmed_amer
+Quran Recitation - Mohammed Osman Khan|Arabic|Islamic|https://backup.qurango.net/radio/mohammed_osman_khan
+Quran Recitation - Addokali Mohammad Alalim|Arabic|Islamic|https://backup.qurango.net/radio/addokali_mohammad_alalim
+Quran Recitation - Mohammad Abdullkarem (Al-Asbahani)|Arabic|Islamic|https://backup.qurango.net/radio/mohammad_abdullkarem_alasbahani
+Quran Recitation - Alfateh Alzubair|Arabic|Islamic|https://backup.qurango.net/radio/alfateh_alzubair
+Quran Recitation - Tareq Abdulgani daawob|Arabic|Islamic|https://backup.qurango.net/radio/tareq_abdulgani_daawob
+Quran Recitation - Abdulrahman Al-Majed|Arabic|Islamic|https://backup.qurango.net/radio/abdulrahman_almajed
+Quran Recitation - Nasser Almajed|Arabic|Islamic|https://backup.qurango.net/radio/nasser_almajed
+Quran Recitation - Haitham Aljudaany|Arabic|Islamic|https://backup.qurango.net/radio/hitham_aljadani
+Quran Recitation - Ahmad Shaheen|Arabic|Islamic|https://backup.qurango.net/radio/ahmad_shaheen
+Quran Recitation - Abdullah Al-Mousa|Arabic|Islamic|https://backup.qurango.net/radio/abdullah_almousa
+Quran Recitation - Abdullah Al-Khalaf|Arabic|Islamic|https://backup.qurango.net/radio/abdullah_alkhalaf
+Quran Recitation - Majed Al-Zamil|Arabic|Islamic|https://backup.qurango.net/radio/majed_alzamel
+Quran Recitation - Nasser Alosfor|Arabic|Islamic|https://backup.qurango.net/radio/nasser_alosfor
+Quran Recitation - Ahmad Deban|Arabic|Islamic|https://backup.qurango.net/radio/ahmad_deban
+Quran Recitation - Muhammad Abu Sneina|Arabic|Islamic|https://backup.qurango.net/radio/sneineh
+Quran Recitation - Mohammed Al-Amin Qeniwa|Arabic|Islamic|https://backup.qurango.net/radio/qeniwa
+Quran Recitation - Abdulrahman Alshahhat|Arabic|Islamic|https://backup.qurango.net/radio/a_alshahhat
+Quran Recitation - Abdulaziz Sheim|Arabic|Islamic|https://backup.qurango.net/radio/a_sheim
+Quran Recitation - Saleh Al-Habdan|Arabic|Islamic|https://backup.qurango.net/radio/saleh_alhabdan
+Quran Recitation - Abdullah Albuajan|Arabic|Islamic|https://backup.qurango.net/radio/buajan
+Quran Recitation - Ahmad Talib bin Humaid|Arabic|Islamic|https://backup.qurango.net/radio/a_binhameed
+Quran Recitation - Bader Alturki|Arabic|Islamic|https://backup.qurango.net/radio/bader
+Quran Recitation - Hazza Al-Balushi|Arabic|Islamic|https://backup.qurango.net/radio/hazza
+Quran Recitation - Noreen Mohammed Siddiq|Arabic|Islamic|https://backup.qurango.net/radio/nourin_siddig
+Quran translation into Spanish|Spanish|Islamic|https://backup.qurango.net/radio/translation_quran_spanish_afs
+Quran translation into Albanian|Albanian|Islamic|https://backup.qurango.net/radio/translation_quran_albanian
+Quran translation into German|German|Islamic|https://backup.qurango.net/radio/translation_quran_german
+Quran translation into Amazigh|Amazigh|Islamic|https://backup.qurango.net/radio/translation_quran_tamazight
+Quran translation into Portuguese|Portuguese|Islamic|https://backup.qurango.net/radio/translation_quran_portuguese
+Quran translation into Bosnian|Bosnian|Islamic|https://backup.qurango.net/radio/translation_quran_bosnia
+Quran translation into Turkish|Turkish|Islamic|https://backup.qurango.net/radio/translation_quran_turkish
+Quran translation into Russian|Russian|Islamic|https://backup.qurango.net/radio/translation_quran_Russia
+Quran translation into Chinese|Chinese|Islamic|https://backup.qurango.net/radio/translation_quran_chinese
+Quran translation into Persian|Persian|Islamic|https://backup.qurango.net/radio/translation_quran_farsi
+Quran translation into French|French|Islamic|https://backup.qurango.net/radio/translation_quran_french
+Quran translation into Kurdish|Kurdish|Islamic|https://backup.qurango.net/radio/translation_quran_kurdish
+Quran translation into Hungarian|Hungarian|Islamic|https://backup.qurango.net/radio/translation_quran_hungarian
+Quran translation into Greek|Greek|Islamic|https://backup.qurango.net/radio/translation_quran_greek
+Translation of the meanings of the Quran in Hausa|Hausa|Islamic|https://backup.qurango.net/radio/Translation_Quran_Hausa
+Eid Takbeer|Arabic|Islamic|https://backup.qurango.net/radio/eid
+Sharia Ruqyah|Arabic|Islamic|https://backup.qurango.net/radio/roqiah
+Surah Al-Baqarah - Many Reciters|Arabic|Islamic|https://backup.qurango.net/radio/albaqarah
+Quran Tafseer|Arabic|Islamic|https://backup.qurango.net/radio/tafseer
+Quran Tafseer Summary|Arabic|Islamic|https://backup.qurango.net/radio/mukhtasartafsir
+Tafsir al-Tabari Summary|Arabic|Islamic|https://backup.qurango.net/radio/tabri
+Al-Mulk Surah|Arabic|Islamic|https://backup.qurango.net/radio/Surah_Al-Mulk
+Sahih Muslim|Arabic|Islamic|https://backup.qurango.net/radio/saheh-muslim
+Sahih al-Bukhari|Arabic|Islamic|https://backup.qurango.net/radio/saheh-bokharee
+Stories of the Prophets|Arabic|Islamic|https://backup.qurango.net/radio/alanbiya
+Riyad as-Salihin|Arabic|Islamic|https://backup.qurango.net/radio/riyad
+Tafsir Gharib al-Quran|Arabic|Islamic|https://backup.qurango.net/radio/gareeb-quran
+Al-Shamail al-Muhammadiyah|Arabic|Islamic|https://backup.qurango.net/radio/shmaeel
+Al-Mukhtasar in Interpreting the Noble Quran - Filipino|Filipino|Islamic|https://backup.qurango.net/radio/mokhtasr-filipino
+Izlam 4 Your Spiritual Thirst|Arabic|Islamic|http://66.45.232.133:9998/;
+Inspire FM 105.1|Luton United Kingdom|Islamic|https://listen-inspirefm.sharp-stream.com/inspirefm.mp3
+Radio Dawn 107.6 FM|Nottingham United Kingdom|Islamic|https://radiodawn.radioca.st/stream
+Crescent Radio 97FM|Rochdale United Kingdom|Islamic|http://icecast.commedia.org.uk:8000/crescent.mp3
+Unity FM 93.5|Birmingham United Kingdom|Islamic|http://live.canstream.co.uk:8000/unity.mp3
+Salaam Radio 106.2 FM|Peterborough United Kingdom|Islamic|https://radio.canstream.co.uk:8005/live.mp3
+Taiyabah Masjid Live|Bolton United Kingdom|Islamic|https://taiyabahmbolton.radioca.st/stream
+Masjid Quba London Live|London United Kingdom|Islamic|http://livemasjid.net/masjidequba.mp3
+IANL Islamic Association of North London|London United Kingdom|Islamic|http://live.ianl.org.uk:4016/stream.mp3
+Radio Imaan One|West Midlands United Kingdom|Islamic|https://streaming.radio.co/sdc1941ff2/low
+Radio Ramadhan World|Online United Kingdom|Islamic|https://ramadhan786.radioca.st/stream
+Radio Ramadan Glasgow 87.7 FM|Glasgow United Kingdom|Islamic|https://s2.radio.co/sce5b3016e/listen
+Buzzislam|London United Kingdom|Islamic|http://139.59.200.203:8000/radio.mp3
+Deenagers Youth Radio|San Francisco USA|Islamic|http://104.7.66.64:8003/;
+Islamic Bulletin Lectures|San Francisco USA|Islamic|http://104.7.66.64:8006/;?icy=http
+Eman City Radio|Online USA|Islamic|https://radio.emancity.com/8008/stream
+Madani Channel English Audio|Karachi Pakistan|Islamic|https://audio.madanichannel.tv/listen/english_live/radio.mp3
+Translation of the Quran in Urdu (Quran Uni)|Online Kuwait|Islamic|https://serverkw.quran-uni.com:8006/;
+Translation of the Quran in Punjabi (Quran Uni)|Online Kuwait|Islamic|https://serverkw.quran-uni.com:8140/;
+Translation of the Quran in Pashto (Quran Uni)|Online Kuwait|Islamic|https://serverkw.quran-uni.com:8178/;
+Nida Al-Islam Radio Saudi Arabia|Saudi Arabia|Islamic|https://live.kwikmotion.com/sbrksanedaradiolive/ksanedaradio/chunks.m3u8
+Abu Dhabi Quran Kareem 98.1 FM|United Arab Emirates|Islamic|https://admn-radio-cdn-lb.starzplayarabia.com/out/v1/admn_radio_enc/quran/quran_hls_nd/index.m3u8
+Awwab Quran Radio Abu Dhabi|United Arab Emirates|Islamic|https://awwabradio.com/abudhabi
+Awwab Classic Quran Abu Dhabi|United Arab Emirates|Islamic|https://awwabradio.com/abudhabi-z
+Awwab Quran Radio Ajman|United Arab Emirates|Islamic|https://awwabradio.com/ajman
+Awwab Classic Quran Ajman|United Arab Emirates|Islamic|https://awwabradio.com/ajman-z
+Awwab Quran Radio Sharjah|United Arab Emirates|Islamic|https://awwabradio.com/sharjah
+Awwab Classic Quran Sharjah|United Arab Emirates|Islamic|https://awwabradio.com/sharjah-z
+Awwab Quran Radio Amman|Jordan|Islamic|https://awwabradio.com/amman
+Awwab Classic Quran Amman|Jordan|Islamic|https://awwabradio.com/amman-z
+Awwab Quran Radio Beirut|Lebanon|Islamic|https://awwabradio.com/beirut
+Awwab Classic Quran Beirut|Lebanon|Islamic|https://awwabradio.com/beirut-z
+Awwab Quran Radio Al-Quds Jerusalem|Palestine|Islamic|https://awwabradio.com/quds
+Awwab Classic Quran Al-Quds Jerusalem|Palestine|Islamic|https://awwabradio.com/quds-z
+Diyanet Radyo Turkey|Turkey|Islamic|https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1171d7d2a.smil/playlist.m3u8
+Sawt El-Ghad Quran - Rahat al-Quloob Ramallah|Palestine|Islamic|https://sawtelghad.org/8888/stream
+Radio Renma|Iraq|Islamic|https://radiorenma.b-cdn.net/radio-renma/live.m3u8
+The Salaf Way FM 100.3|Libya|Islamic|https://c14.radioboss.fm:8384/stream
+Medina Coran FM|Morocco|Islamic|https://medinacoran.ice.infomaniak.ch/medinacoran-128.mp3
+Radio Adwaa Quran|Morocco|Islamic|https://stream.zeno.fm/vrrtqsh0x1zuv
+Elibana Tasfia Lectures|Algeria|Islamic|https://radio.elibana.org/radio/8000/tasfia1
+Radio Ben Arous|Tunisia|Islamic|https://stream.zeno.fm/up0ubttt7whvv
+Radio 425 FM 2|Morocco|Islamic|https://stream.zeno.fm/emqjxlmcq1avv
+Rodja Majalengka 93.1 FM|Indonesia|Islamic|https://radioislamindonesia.com/rodja-majalengka.mp3
+Radio Iniislam|Indonesia|Islamic|http://radioonline.iniislam.net:9978/;
+Nusa FM|Indonesia|Islamic|https://stream.zeno.fm/n5tergcf4v8uv
+Akbar FM|Indonesia|Islamic|https://stream.zeno.fm/wqjeh3f97z0vv
+Radio Madani FM|Indonesia|Islamic|https://stream.zeno.fm/fywqozgacksuv
+Gozyasi FM|Turkey|Islamic|http://yayin1.canliyayin.org:8700/;*.mp3
+Ribat FM|Turkey|Islamic|http://yayin1.canliyayin.org:7010/;*.mp3
+MealFM|Turkey|Islamic|https://eu4.fastcast4u.com/proxy/ilahifm/stream
+Muslumanlar FM|Turkey|Islamic|http://radyoserver1.okeylisans.com:7123/stream
+Radyo Tulu|Turkey|Islamic|http://yayin2.canliyayin.org:8248/;*.mp3
+Umut FM|Turkey|Islamic|http://yayin1.canliyayin.org:8888/stream
+Enderun FM|Turkey|Islamic|http://yayin2.canliyayin.org:7052/;*.mp3
+Radyo Fitrat|Turkey|Islamic|http://radyofitrat.radyotvonline.net/
+Sada Quran Radio|Turkey|Islamic|http://icy.aweradio.app/sadaquran/music
+Al-Faruq Purwokerto Banyumas|Indonesia|Islamic|http://alfaruq.radioislam.my.id:12000/;
+Al Husnaa Quran Radio|South Africa|Islamic|https://stream.zeno.fm/pyc8kax6f2zuv
+Quran Radio With Bangla Translation|Bangladesh|Islamic|https://stream.zeno.fm/nuf7pfcwn18uv
+Radio Islam TGX|Guatemala|Islamic|https://stream.zeno.fm/rfrum1a58guvv
+Radio Islam South Africa|South Africa|Islamic|http://listen.radioislam.org.za:8080/radioislam.mp3
+Radio Seerah|United Kingdom|Islamic|https://icecast.maxxwave.co.uk/radioseerah
+Islamic Voice Radio Australia|Australia|Islamic|http://streamer3.rightclickitservices.com:9755/;
+Voice of Islam Australia|Australia|Islamic|http://voiceofislam.appsunder.com:8000/voiceofislam.mp3
+Allahu Akbar Radio|United States|Islamic|http://66.45.232.132:9996/;
+WMDA 93.5 The Memphis Clarion|United States|Islamic|http://www.radioking.com/play/the-memphis-clarion
+PeaceRadio Malayalam|India|Islamic|http://stream.peaceradio.com:8000/high
+Madani Channel Bangla Audio|Karachi Pakistan|Islamic|https://audio.madanichannel.tv/listen/bangla_live/radio.mp3
