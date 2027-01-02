@@ -1,11 +1,11 @@
 # Smart Radio TV
 
-Version 1.0.12. Developed by All Technology Update.
+Version 1.0.34. Developed by All Technology Update.
 
-Radio and Television in one accessible app. Only Pakistan and India. Radio: Pakistan 164, India 1274. Television: Pakistan 103, India 814. All channels are built into the app, and the channel list refreshes automatically once a day from this repository (channels.txt, tv-channels.txt, am-urls.txt). A downloaded list is used only when its channel links still match the built-in list; if the refresh fails or is not trusted, the built-in list keeps working. Favourites stay saved across refreshes.
+Radio and Television in one accessible app. Pakistan radio 223 stations, India 1274, Islamic tab 425 channels, all countries radio and TV inside the Radio and Television tabs, Live Sports in its own tab.
 
-1.0.12 repairs TV playback after 1.0.11: any channel list cached by 1.0.11 is discarded automatically on upgrade. Navigation drawer has no headings; Sleep Timer is one single spinner and App Language is one single item.
+All channels are built into the app. No channel list is kept on GitHub and no channel list is downloaded; this repository only carries the app update file and version information. New channels arrive with app updates.
 
-One compact Country button and one City button, no headings. No search inside country or city list. Outside search searches all channels. AM entry is named simply AM.
+One Play/Pause button only. Update download shows percent with spoken percent every 5 percent for TalkBack.
 
-Update size: 2821310 bytes.
+Update size: 3300765 bytes.
